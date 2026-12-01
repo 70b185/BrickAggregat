@@ -61,6 +61,12 @@
  },
  {
   "date": "2026-12-01",
+  "id": "twill-studio",
+  "what": "release",
+  "detail": "v0.9.1"
+ },
+ {
+  "date": "2026-12-01",
   "id": "tuner",
   "what": "release",
   "detail": "v1.7.0"
@@ -175,6 +181,12 @@
  },
  {
   "date": "2026-12-01",
+  "id": "nxt-retro-tube",
+  "what": "release",
+  "detail": "v2.8.5"
+ },
+ {
+  "date": "2026-12-01",
   "id": "nxpatch-brick-pro",
   "what": "added",
   "detail": ""
@@ -274,6 +286,24 @@
   "id": "jukahubv2",
   "what": "release",
   "detail": "JukaHub-20261201174052"
+ },
+ {
+  "date": "2026-12-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261113070220"
+ },
+ {
+  "date": "2026-12-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261201191128"
+ },
+ {
+  "date": "2026-12-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261201194827"
  },
  {
   "date": "2026-12-01",
@@ -430,6 +460,18 @@
   "id": "amalthea",
   "what": "release",
   "detail": "build-78"
+ },
+ {
+  "date": "2026-12-01",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-85"
+ },
+ {
+  "date": "2026-12-01",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-86"
  },
  {
   "date": "2026-12-01",

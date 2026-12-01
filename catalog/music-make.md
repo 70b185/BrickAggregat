@@ -6,7 +6,7 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Amalthea](https://github.com/nzimas/amalthea) | nzimas | Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines. | - | build-78 | 2026-12-01 | GPL-3.0 |
+| [Amalthea](https://github.com/nzimas/amalthea) | nzimas | Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines. | - | build-86 | 2026-12-01 | GPL-3.0 |
 | [AudreyBrick](https://github.com/KhasMek/AudreyBrick) | KhasMek | Unofficial port of the Audrey II feedback synthesiser; input from file, built-in mic or USB audio interface. KNULLI. | KNULLI | 2026.11.1 | 2026-11-24 | MIT |
 | [brickchord](https://github.com/michaeltietjen/brickchord) | michaeltietjen | Chord machine in the style of the HiChord: chords, virtual-analog synth, strums, arps and drums. Bricklab is its groovebox edition with drum pads and song mode. KNULLI on Brick and Brick Pro. | KNULLI | v0.7.0 | 2026-11-30 | MIT |
 | [BrickPad](https://github.com/obhateion/brickpad) | obhateion | Real-time sampler, synth and clip sequencer for the Brick on KNULLI, played with the d-pad and buttons. | KNULLI | v2.0-alpha.1 | 2026-11-20 | other |
@@ -52,7 +52,7 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [ThorTracker](https://github.com/esko997/thortracker) | esko997 | Controller-first chiptune tracker for NextUI with music export. | NextUI | v1.3.0 | 2026-11-30 | GPL-3.0 |
 | [TrackWerk](https://github.com/kidbee85-beep/TrackWerk) | kidbee85-beep | Music studio: tracker sequencing, synthesis, sampling and performance effects (formerly Pocket Tracker Extreme). Android handhelds and the Brick/Hammer with KNULLI. | KNULLI | v1.3.0-smartpro-test | 2026-11-23 | GPL-3.0 |
 | [TrimFX](https://github.com/sydilaxe/Trimui-Trimfx-dev) | sydilaxe | Multi-effects engine with USB audio in/out, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro. | muOS | v0.4.7 | 2026-11-18 | GPL-3.0 |
-| [Twill Studio](https://github.com/LiminalKid/TwillStudio) | LiminalKid | Piano-roll groovebox: eight tracks written note by note with the d-pad. NextUI pak. | NextUI, KNULLI, PortMaster | v0.9.0 | 2026-11-30 | GPL-3.0 |
+| [Twill Studio](https://github.com/LiminalKid/TwillStudio) | LiminalKid | Piano-roll groovebox: eight tracks written note by note with the d-pad. NextUI pak. | NextUI, KNULLI, PortMaster | v0.9.1 | 2026-12-01 | GPL-3.0 |
 | [4TRKmini](https://jasonbmusic.itch.io/4trk-mini) | JasonB | Four-track recorder and tracker with MIDI in, Launchpad workflow and audio/mic recording. itch.io download, no public source. | NextUI, KNULLI, PortMaster | - | - | no licence (no source) |
 | [BrickSlicer LE](https://strangeunits.gumroad.com/l/brickslicer-le) | Strange Units | Pocket slicer and glitch groovebox: record, slice, play and export samples. Gumroad download, no public source. | - | - | - | no licence (no source) |
 | [BRIXEQ](https://github.com/boorch/brixeq-pak) | boorch | Tracker-style sequencer pak for NextUI. | NextUI | v1.9.0 | 2026-07-17 | no licence (no source) |

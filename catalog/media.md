@@ -12,7 +12,7 @@ Video, TV, readers, galleries.
 | [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding | NextUI | v1.2.0 | 2026-11-26 | MIT |
 | [MPV for Trimui Brick](https://github.com/gabrie/MPV-for-Trimui-Brick) | gabrie | Standalone video Player supports DLNA for Trimui Brick original system | CrossMix, Stock OS | v1.0 | 2026-10-27 | GPL-3.0 |
 | [NXT Retro BookNest](https://github.com/SpringThong/NXT-Retro-BookNest) | SpringThong |  | - | v1.4 | 2026-11-01 | no licence (no source) |
-| [NXT Retro Tube](https://github.com/SpringThong/NXT-Retro-Tube) | SpringThong |  | - | v2.8.3 | 2026-11-26 | no licence |
+| [NXT Retro Tube](https://github.com/SpringThong/NXT-Retro-Tube) | SpringThong |  | - | v2.8.5 | 2026-11-26 | no licence |
 | [pocketplex](https://github.com/sleepdebt/pocketplex) | sleepdebt | Lightweight text-first Plex client for Linux retro handhelds | - | - | 2026-10-28 | no licence |
 | [SDLReader](https://github.com/Helaas/SDLReader-brick) | Helaas | A cross-platform document reader for PDF, CBZ, CBR, MOBI and EPUB files, built with SDL2 and MuPDF, supporting embedded devices like Trimui Brick and desktop platforms. | NextUI | v2.5.3 | 2026-11-04 | AGPL-3.0 |
 | [TIKTOK TRIMUI BRICK PRO   CAC LOAI MULTI FW Stock OS .... ](https://github.com/cau2abcnb-rgb/TIKTOK-TRIMUI-BRICK-PRO---CAC-LOAI-MULTI-FW-Stock-OS-....-) | cau2abcnb-rgb | APP XEM TIKTOK CHUẨN -CHUẢN STOCK OS - OS MIX - CROSSMIX - NEXUI - CHO A E HƯỞNG THU | CrossMix, Stock OS | TIKOTK | 2026-11-18 | no licence (no source) |

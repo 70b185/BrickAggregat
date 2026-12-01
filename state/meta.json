@@ -1877,15 +1877,15 @@
   "fork": false
  },
  "https://github.com/LiminalKid/TwillStudio": {
-  "head": "aa601c87b5f9232a2a16bb08881564a4f835c583",
-  "last_commit": "2026-11-30",
+  "head": "8d6cb648d950cf02249582dac78c9730576f48b9",
+  "last_commit": "2026-12-01",
   "files": 390,
   "code_files": 236,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "pak": {
    "name": "Twill Studio",
-   "version": "v0.9.0",
+   "version": "v0.9.1",
    "type": "TOOL",
    "description": "A piano-roll groovebox: write songs note by note with the d-pad on eight tracks, with twenty-four synth engines and a sampler, then arrange, mix and render them to WAV or stems. Songs and samples are kept in TwillStudio/ on the SD card, outside the pak.",
    "author": "Liminal Kid",
@@ -1895,16 +1895,16 @@
   },
   "has_pak_dir": false,
   "tags": [
-   "v0.7.1",
    "v0.7.2",
    "v0.8.0",
    "v0.8.1",
-   "v0.9.0"
+   "v0.9.0",
+   "v0.9.1"
   ],
   "description": "A music making app for handheld D-Pad devices.",
   "script_files": 18,
   "binary_files": 0,
-  "tagset": "41326c34a692",
+  "tagset": "0c2e01668211",
   "tags_all": [
    "v0.2.0",
    "v0.2.1",
@@ -1919,12 +1919,13 @@
    "v0.7.2",
    "v0.8.0",
    "v0.8.1",
-   "v0.9.0"
+   "v0.9.0",
+   "v0.9.1"
   ],
   "checked": "2026-12-01",
   "stars": 15,
   "created": "2026-11-15",
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-01",
   "fork": false
  },
  "https://github.com/Lin0u0/NextUI-NothingClock-Pak": {
@@ -2180,7 +2181,7 @@
    "v6.15.0"
   ],
   "description": "NextUI is a custom OS based of MinUI with many additional features!",
-  "stars": 1089,
+  "stars": 1091,
   "created": "2025-01-24",
   "script_files": 187,
   "binary_files": 0,
@@ -2621,7 +2622,7 @@
   ],
   "checked": "2026-11-24",
   "description": "Chiptune tracker for handheld consoles like Anbernic RG35xx",
-  "stars": 144,
+  "stars": 145,
   "created": "2025-03-24",
   "pushed": "2026-11-25",
   "fork": false
@@ -3124,7 +3125,7 @@
    "2026-11-28_2050"
   ],
   "description": "New PortMaster repo",
-  "stars": 434,
+  "stars": 435,
   "created": "2023-12-10",
   "script_files": 1599,
   "binary_files": 2558,
@@ -3192,7 +3193,7 @@
    "2026-11-28_2050"
   ],
   "checked": "2026-12-01",
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-01",
   "fork": false
  },
  "https://github.com/PortsMaster/gptokeyb2": {
@@ -3908,13 +3909,13 @@
   "binary_files": 2,
   "license": null,
   "has_pak_dir": false,
-  "tagset": "5fc99b20b87b",
+  "tagset": "60140c00c6a8",
   "tags": [
-   "v2.6",
    "v2.7",
    "v2.8",
    "v2.8.2",
-   "v2.8.3"
+   "v2.8.3",
+   "v2.8.5"
   ],
   "tags_all": [
    "v2.0",
@@ -3929,7 +3930,8 @@
    "v2.7",
    "v2.8",
    "v2.8.2",
-   "v2.8.3"
+   "v2.8.3",
+   "v2.8.5"
   ],
   "checked": "2026-12-01",
   "description": null,
@@ -11629,29 +11631,27 @@
   "fork": true
  },
  "https://github.com/jukaLang/JukaHubV2": {
-  "head": "0af8a9342a2d560f2c1706b8004c2f5ab4e4ef03",
+  "head": "6582b1b4ef66c217e1e8307ab0df90df2e2be18a",
   "last_commit": "2026-12-01",
-  "files": 3038,
-  "code_files": 2470,
+  "files": 3043,
+  "code_files": 2475,
   "license_file": "LICENSE",
   "license": "AGPL-3.0",
   "has_pak_dir": false,
   "tags": [
-   "JukaHub-20261201045901",
-   "JukaHub-20261201125918",
    "JukaHub-20261201130951",
    "JukaHub-20261201133150",
-   "JukaHub-20261201174052"
+   "JukaHub-20261201174052",
+   "JukaHub-20261201191128",
+   "JukaHub-20261201194827"
   ],
   "description": "Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer",
   "stars": 11,
   "created": "2025-01-02",
   "script_files": 53,
   "binary_files": 2,
-  "tagset": "edcb86c4b9b4",
+  "tagset": "2c03bcec7ff0",
   "tags_all": [
-   "JukaHub-20261113211722",
-   "JukaHub-20261114034229",
    "JukaHub-20261114064322",
    "JukaHub-20261114185008",
    "JukaHub-20261114215558",
@@ -11709,7 +11709,9 @@
    "JukaHub-20261201125918",
    "JukaHub-20261201130951",
    "JukaHub-20261201133150",
-   "JukaHub-20261201174052"
+   "JukaHub-20261201174052",
+   "JukaHub-20261201191128",
+   "JukaHub-20261201194827"
   ],
   "checked": "2026-12-01",
   "pushed": "2026-12-01",
@@ -11865,7 +11867,7 @@
    "20260511"
   ],
   "description": "Custom Linux based firmware for handheld devices",
-  "stars": 373,
+  "stars": 371,
   "created": "2025-09-12",
   "script_files": 156,
   "binary_files": 405,
@@ -13806,22 +13808,22 @@
   "fork": false
  },
  "https://github.com/nzimas/amalthea": {
-  "head": "b9116ad5b2770be3bb72a62948833717b6784e76",
+  "head": "5441e168c70f02857abe22d43fd8358e4486adc5",
   "last_commit": "2026-12-01",
-  "files": 1120,
-  "code_files": 901,
+  "files": 1155,
+  "code_files": 929,
   "script_files": 20,
   "binary_files": 0,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "has_pak_dir": false,
-  "tagset": "894526299e77",
+  "tagset": "ed9a4b128d97",
   "tags": [
-   "build-72",
-   "build-73",
    "build-74",
    "build-77",
-   "build-78"
+   "build-78",
+   "build-85",
+   "build-86"
   ],
   "tags_all": [
    "build-36",
@@ -13834,7 +13836,9 @@
    "build-73",
    "build-74",
    "build-77",
-   "build-78"
+   "build-78",
+   "build-85",
+   "build-86"
   ],
   "checked": "2026-12-01",
   "description": "Amalthea: a custom Linux distribution that replaces the TRIMUI Brick's firmware with three musical instruments: a generative tracker, an effect rack and a living effect network for the M-VAVE FM-1.",
@@ -14005,7 +14009,7 @@
   "fork": false
  },
  "https://github.com/paiheulevrai/Choochootracker": {
-  "head": "37b7717bf1d447115594f744b38a1f7df10fea98",
+  "head": "e93b4478ec22ec744475a568f70ae1afb10baa6b",
   "last_commit": "2026-12-01",
   "files": 3052,
   "code_files": 1283,
@@ -15856,7 +15860,7 @@
   "fork": false
  },
  "https://github.com/tarikbc/ZyperOS": {
-  "head": "cb0a38181e71d8244958b81c331b5e9b2781ca06",
+  "head": "efc28ef9667d023df5e78cb0bcd206684ca2f8a6",
   "last_commit": "2026-12-01",
   "files": 3706,
   "code_files": 1513,

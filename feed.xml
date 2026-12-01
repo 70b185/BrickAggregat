@@ -76,6 +76,13 @@
     <summary>Piano-roll groovebox: eight tracks written note by note with the d-pad. NextUI pak.</summary>
   </entry>
   <entry>
+    <title>Twill Studio: release v0.9.1</title>
+    <link href="https://github.com/LiminalKid/TwillStudio"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-twill-studio-release-v0.9.1</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Piano-roll groovebox: eight tracks written note by note with the d-pad. NextUI pak.</summary>
+  </entry>
+  <entry>
     <title>Tuner: release v1.7.0</title>
     <link href="https://github.com/evolver79/nextui-tuner-pak"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-01-tuner-release-v1.7.0</id>
@@ -209,6 +216,13 @@
     <summary></summary>
   </entry>
   <entry>
+    <title>NXT Retro Tube: release v2.8.5</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-Tube"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-nxt-retro-tube-release-v2.8.5</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
     <title>NX Redux Patch (Russian): new in the index</title>
     <link href="https://github.com/byMr712/NXPatch-TrimuiBrickPro"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-01-nxpatch-brick-pro-added-</id>
@@ -328,6 +342,27 @@
     <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
   </entry>
   <entry>
+    <title>JukaHubV2: release JukaHub-20261113070220</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-jukahubv2-release-JukaHub-20261113070220</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
+    <title>JukaHubV2: release JukaHub-20261201191128</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-jukahubv2-release-JukaHub-20261201191128</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
+    <title>JukaHubV2: release JukaHub-20261201194827</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-jukahubv2-release-JukaHub-20261201194827</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
     <title>JellyfinBrick: new in the index</title>
     <link href="https://github.com/Shizzle904/JellyfinBrick"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-01-jellyfinbrick-added-</id>
@@ -389,40 +424,5 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-01-dronage-zero-added-</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Ambient drone workstation with large-text views; shares its project format with Dronage Terminal. NextUI.</summary>
-  </entry>
-  <entry>
-    <title>Decent Sampler: new in the index</title>
-    <link href="https://github.com/DecentSamples/decent-sampler-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-decent-sampler-added-</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Official beta of the Decent Sampler player as a NextUI pak: USB and Bluetooth MIDI keyboards, library store on the device. The repo has no source.</summary>
-  </entry>
-  <entry>
-    <title>Chronicle: new in the index</title>
-    <link href="https://github.com/ronaxdevil/chronicle"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-chronicle-added-</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Gaming Journal, Save Historian &amp; Cloud Backup for muOS</summary>
-  </entry>
-  <entry>
-    <title>ChooChooTracker: release diagnostic-android-input-v1.0.26</title>
-    <link href="https://github.com/paiheulevrai/Choochootracker"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-choochootracker-release-diagnostic-android-input-v1.0.26</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Multi-engine tracker that started as a ChipNomad fork: sound chips, synths, samples. NextUI pak.</summary>
-  </entry>
-  <entry>
-    <title>CheevoScraper: release v1.0.0</title>
-    <link href="https://github.com/Pobega/nextui-cheevoscraper-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-cheevoscraper-release-v1.0.0</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>A NextUI Tool Pak that pre-downloads RetroAchievements cache and badges for offline play</summary>
-  </entry>
-  <entry>
-    <title>BrickTape Sampler: release v1.14.0-beta</title>
-    <link href="https://github.com/Bhang01/bricktape-sampler"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-bricktape-sampler-release-v1.14.0-beta</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>64-pad sampler with chopping, multiband effects, USB audio and on-device stem separation. KNULLI.</summary>
   </entry>
 </feed>
