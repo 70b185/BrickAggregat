@@ -2,12 +2,13 @@
 
 Emulator paks and cores.
 
-60 entries, generated 2026-11-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+62 entries, generated 2026-12-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [advanced_drastic](https://github.com/trngaje/advanced_drastic) | trngaje |  | - | rocknix_rgds | 2026-11-01 | no licence (scripts) |
 | [Arduboy](https://github.com/amayer5125/nextui-arduboy-pak) | amayer5125 | A NextUI Pak for playing Arduboy games via a Libretro core | NextUI | 0.2.0 | 2026-10-13 | MIT (scripts) |
+| [armGBA pak](https://github.com/bmpriest/nextui-armgba-pak) | bmpriest | armGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy | NextUI | v1.1.0 | 2026-11-29 | MIT |
 | [CrossMix OS DC](https://github.com/kantonin/CrossMix-OS_DC) | kantonin | Performance Launcher for Dreamcast flycast standalone | CrossMix | - | 2026-11-17 | no licence (scripts) |
 | [Discrete Integrated Circuit Emulator (DICE)](https://github.com/tsolfan/dice-libretro-nextui) | tsolfan | DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.  dice-libretro is a Libretro port of DICE, to run in RetroArch. | NextUI | v1.0.0 | 2026-11-05 | GPL-3.0 |
 | [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.2.8 | 2026-11-24 | GPL-2.0 |
@@ -21,6 +22,7 @@ Emulator paks and cores.
 | [Gamate](https://github.com/evolver79/nextui-gamate-pak) | evolver79 | Gamate (Bit Corporation, 1990) emulator pak for NextUI, with its own libretro core | NextUI | v1.0.0 | 2026-11-22 | MIT |
 | [Game & Watch (MAME)](https://github.com/usasha/nextui-gw-mame-pak) | usasha | Native standalone MAME 0.223 for Game & Watch on TrimUI Brick / Smart Pro (NextUI). G&W-only build with performance patches; bundled 56-game NextUI menu artwork (.media) and readable display names (map.txt). Requires your own MAME romset zips in Roms/Game & Watch MAME (GW_MAME)/ and matching MAME case-artwork zips in its .artwork/ subfolder. | NextUI | v0.2.0 | 2026-11-23 | no licence |
 | [Game&Watch](https://github.com/pawndev/Game-Watch-NextUI) | pawndev | Trying to run Game & Watch game on my EDC retro-doodad | NextUI, MinUI | v1.0.3 | 2026-09-17 | Zlib (scripts) |
+| [Gamebuino Classic pak](https://github.com/wil-low/nextui-gbuc-pak) | wil-low | NextUI Gamebuino Classic Pak | NextUI | v1.0.0 | 2026-11-29 | MIT (scripts) |
 | [Gametank](https://github.com/Sundownersport/nextui-gametank-pak) | Sundownersport | GameTankEmulator standalone pak for NextUI (aarch64) | NextUI, spruce | v1.0.1 | 2026-10-10 | MIT (scripts) |
 | [GPGX (Genesis Plus GX)](https://github.com/Helaas/nextui-gppx-pak) | Helaas | Genesis Plus GX libretro core for Sega Genesis/Mega Drive, Master System, Game Gear, SG-1000, and Sega/Mega CD. | NextUI | v1.1.0 | 2026-09-10 | MIT (scripts) |
 | [J2ME](https://github.com/reesque/J2ME-Pak) | reesque | Pak packaging for freeJ2ME on Pak Store | NextUI, MinUI, PortMaster | v1.6.2 | 2026-09-09 | no licence (scripts) |
@@ -49,7 +51,6 @@ Emulator paks and cores.
 | [Supervision](https://github.com/evolver79/nextui-supervision-pak) | evolver79 | Watara Supervision emulator pak for NextUI (Potator core) | NextUI | v1.0.0 | 2026-11-13 | MIT (scripts) |
 | [Tekken 3 recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3) | tyrannotorus | Deadstation 1 - Tekken 3 Recomp | NextUI | 1.3.1 | 2026-11-07 | other |
 | [TIC-80](https://github.com/amayer5125/nextui-tic-80-pak) | amayer5125 | A NextUI Pak for playing TIC-80 games via a Libretro core | NextUI | 0.5.0 | 2026-10-13 | MIT (scripts) |
-| [trimui game and watch](https://github.com/usasha/trimui_game_and_watch) | usasha |  | NextUI | - | 2026-08-30 | GPL-2.0 |
 | [Tsugaru (FM TOWNS) handheld](https://github.com/Ca-h9j9n/Tsugaru-ARM64-Handheld) | Ca-h9j9n | Unofficial ARM64 handheld build of the Tsugaru FM TOWNS emulator with controller support and KNULLI integration. | PortMaster | v1.2 | 2026-11-08 | no licence |
 | [vector trimui](https://github.com/escoman/vector-trimui) | escoman |  | - | godot-8b8 | 2026-10-12 | no licence |
 | [Vectrex](https://github.com/evolver79/nextui-vectrex-pak) | evolver79 | Vectrex emulator pak for NextUI (vecx core built for NextUI) | NextUI | v1.0.0 | 2026-11-13 | MIT |
@@ -64,5 +65,6 @@ Emulator paks and cores.
 | [ScummVM](https://github.com/laesetuc/minui-scummvm) | laesetuc | ScummVM emulator for NextUI. | NextUI, MinUI | 0.3.0 | 2025-12-17 | MIT (scripts) |
 | [Sega Saturn (YabaSanshiro)](https://github.com/SouthwestDivineFist/SS-pak) | SouthwestDivineFist | Yaba Sanshiro standalone emulator for Sega Saturn | NextUI | 1.9.1 | 2026-04-05 | MIT (no source) |
 | [SMSU (Genesis Plus GX)](https://github.com/SkyZ0ro/Trimui-Brick-GMD) | SkyZ0ro | Genesis-Plus-GX for NextUI | NextUI | v1.1.1 | 2025-08-30 | BSD-3-Clause (scripts) |
+| [trimui game and watch](https://github.com/usasha/trimui_game_and_watch) | usasha |  | NextUI | - | 2026-08-30 | GPL-2.0 |
 | [WonderSwan Color (beetle)](https://github.com/alecrem/Trimui-Brick-WSC) | alecrem | WSC.pak — Bandai WonderSwan / WonderSwan Color for the Trimui Brick (NextUI) | NextUI | v1.0.0 | 2026-06-26 | GPL-2.0 (scripts) |
 | [Zelda Classic](https://github.com/cobaltgit/Zelda-Classic-MinUI) | cobaltgit | MinUI pak for Zelda Classic v2.10 | NextUI, MinUI | v1.0.0 | 2025-07-19 | GPL-3.0 (scripts) |

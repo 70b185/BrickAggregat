@@ -47,3 +47,4 @@ Keys used in the knowledge pages. Dates are when we read them.
 | `{picotracker-trimui}` | [Jarodwr/picotracker-advance-trimui](https://github.com/Jarodwr/picotracker-advance-trimui) | 2026-11-24 |
 | `{m8c-brickpro-stock}` | [mauSuaza/m8c-trimui-brick-pro: README](https://github.com/mauSuaza/m8c-trimui-brick-pro) | 2026-11-25 |
 | `{m8c-brickpro-nextui}` | [Aalenberg/m8c-trimui-brick-pro-nextui: README](https://github.com/Aalenberg/m8c-trimui-brick-pro-nextui) | 2026-11-25 |
+| `{audreybrick-notes}` | [KhasMek/AudreyBrick: docs/PLATFORM_NOTES.md](https://github.com/KhasMek/AudreyBrick/blob/main/docs/PLATFORM_NOTES.md) | 2026-12-01 |

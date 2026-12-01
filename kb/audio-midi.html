@@ -62,6 +62,8 @@ a USB source (an M8) rather than the USB headphone adapter; one port therefore p
 and bridges audio with <code>arecord</code>/<code>aplay</code>. The built-in headphone output had audible noise and clicks even with
 nothing playing, cause unknown <code>[hw]</code> <a class="src" href="SOURCES.html#m8c-brickpro-nextui">[m8c-brickpro-nextui]</a>.</p>
 <p>SideB prefers a USB DAC whenever the system exposes it as an ALSA card <code>[hw]</code> <a class="src" href="SOURCES.html#sideb">[sideb]</a>.</p>
+<p><strong>Rear USB port on KNULLI (Brick)</strong>: a knulli-linux change merged into the development branch on 2026-11-08 enables the
+rear port and USB audio support in the kernel; stable builds may not have it yet <code>[doc]</code> <a class="src" href="SOURCES.html#audreybrick-notes">[audreybrick-notes]</a>.</p>
 <h2>Latency and buffers</h2>
 <ul>
 <li>Opening a USB interface <strong>directly through <code>plughw:CARD=&lt;id&gt;</code></strong> (skipping <code>dmix</code>/<code>dsnoop</code> and PipeWire) took

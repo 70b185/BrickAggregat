@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-11-25'
+checked: '2026-12-01'
 projects:
 - id: m8c-brick-pro-stock
   name: m8c for Brick Pro (stock OS)
@@ -5721,3 +5721,271 @@ projects:
   devices:
   - brick
   added: '2026-11-24'
+- id: kikoerubrick
+  name: KikoeruBrick
+  author: Shizzle904
+  category: music-play
+  repo: https://github.com/Shizzle904/KikoeruBrick
+  runs_on:
+  - stock
+  devices: &id001
+  - brick
+  note: Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.
+  added: '2026-12-01'
+- id: pocket-rocket
+  name: Pocket Rocket
+  author: ZootedandRebooted
+  category: music-make
+  repo: https://github.com/ZootedandRebooted/Pocket-Rocket
+  runs_on:
+  - knulli
+  devices: &id002
+  - brick-pro
+  note: Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and
+    docs, not the source.
+  added: '2026-12-01'
+- id: fez
+  name: FEZ
+  author: jonphilpott
+  category: music-make
+  repo: https://github.com/jonphilpott/fez
+  runs_on:
+  - nextui
+  - minui
+  - stock
+  - knulli
+  devices: *id001
+  note: Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also
+    on desktop.
+  added: '2026-12-01'
+- id: audreybrick
+  name: AudreyBrick
+  author: KhasMek
+  category: music-make
+  repo: https://github.com/KhasMek/AudreyBrick
+  runs_on:
+  - knulli
+  devices: *id001
+  note: Unofficial port of the Audrey II feedback synthesiser; input from file, built-in mic or USB audio interface. KNULLI.
+  added: '2026-12-01'
+- id: dronage-zero
+  name: Dronage Zero
+  author: boorch
+  category: music-make
+  repo: https://github.com/boorch/dronage-zero-pak
+  runs_on:
+  - nextui
+  devices: *id001
+  note: Ambient drone workstation with large-text views; shares its project format with Dronage Terminal. NextUI.
+  pak_store:
+    name: Dronage Zero
+    categories:
+    - Miscellaneous Tools
+    - Media
+  added: '2026-12-01'
+- id: decent-sampler
+  name: Decent Sampler
+  author: DecentSamples
+  category: music-make
+  repo: https://github.com/DecentSamples/decent-sampler-pak
+  runs_on:
+  - nextui
+  devices: *id001
+  note: 'Official beta of the Decent Sampler player as a NextUI pak: USB and Bluetooth MIDI keyboards, library store on the device.
+    The repo has no source.'
+  added: '2026-12-01'
+- id: jellyfinbrick
+  name: JellyfinBrick
+  author: Shizzle904
+  category: media
+  repo: https://github.com/Shizzle904/JellyfinBrick
+  runs_on:
+  - stock
+  devices: *id001
+  added: '2026-12-01'
+- id: tailscalebrick
+  name: TailscaleBrick
+  author: Shizzle904
+  category: app
+  repo: https://github.com/Shizzle904/TailscaleBrick
+  runs_on:
+  - stock
+  devices: *id001
+  added: '2026-12-01'
+- id: usbaudiobrick
+  name: UsbAudioBrick
+  author: Shizzle904
+  category: app
+  repo: https://github.com/Shizzle904/UsbAudioBrick
+  runs_on:
+  - stock
+  devices: *id001
+  note: Syncs system volume to USB-C DACs and adds a system-wide 10-band ALSA equaliser. Stock OS.
+  added: '2026-12-01'
+- id: brick-ps5-remote-play
+  name: Brick PS5 Remote Play
+  author: ZootedandRebooted
+  category: app
+  repo: https://github.com/ZootedandRebooted/Brick-PS5-Remote-Play
+  runs_on:
+  - knulli
+  devices: *id002
+  added: '2026-12-01'
+- id: trimhack
+  name: Trimhack
+  author: sydilaxe
+  category: port
+  repo: https://github.com/sydilaxe/Trimui-Trimhack-dev
+  runs_on:
+  - muos
+  devices:
+  - brick
+  - brick-hammer
+  - brick-pro
+  added: '2026-12-01'
+- id: sas3-recompiled
+  name: SAS3 Recompiled
+  author: EECREME97
+  category: port
+  repo: https://github.com/EECREME97/SAS3-Recompiled
+  runs_on:
+  - nx-redux
+  devices: *id001
+  added: '2026-12-01'
+- id: axiomfold
+  name: AXIOM // FOLD
+  author: Gvrzizo
+  category: port
+  repo: https://github.com/Gvrzizo/axiomfold
+  runs_on:
+  - stock
+  devices: *id002
+  added: '2026-12-01'
+- id: hookshot-sdl2
+  name: Hookshot
+  author: JakobGSvendsen
+  category: port
+  repo: https://github.com/JakobGSvendsen/hookshot-sdl2
+  runs_on:
+  - stock
+  devices:
+  - brick
+  - brick-pro
+  added: '2026-12-01'
+- id: tu-tien-lo
+  name: Tu Tien Lo
+  author: hoanggghck
+  category: port
+  repo: https://github.com/hoanggghck/game-tu-tien
+  runs_on:
+  - portmaster
+  devices:
+  - brick
+  - brick-pro
+  added: '2026-12-01'
+- id: nt-theme
+  name: NT Theme
+  author: nhuthangl24
+  category: theme
+  repo: https://github.com/nhuthangl24/NT-Theme
+  runs_on:
+  - stock
+  devices: *id002
+  added: '2026-12-01'
+- id: armgba-pak
+  name: armGBA pak
+  author: bmpriest
+  category: emulator
+  repo: https://github.com/bmpriest/nextui-armgba-pak
+  runs_on:
+  - nextui
+  devices: &id003
+  - brick
+  - smart-pro
+  added: '2026-12-01'
+- id: gbuc-pak
+  name: Gamebuino Classic pak
+  author: wil-low
+  category: emulator
+  repo: https://github.com/wil-low/nextui-gbuc-pak
+  runs_on:
+  - nextui
+  devices: *id003
+  pak_store:
+    name: Gamebuino Classic
+    categories:
+    - Emulators
+  links:
+    source: https://github.com/wil-low/gamebuino-classic-libretro
+  added: '2026-12-01'
+- id: nxpatch-brick-pro
+  name: NX Redux Patch (Russian)
+  author: byMr712
+  category: app
+  repo: https://github.com/byMr712/NXPatch-TrimuiBrickPro
+  runs_on:
+  - nx-redux
+  devices: *id002
+  added: '2026-12-01'
+- id: hhha
+  name: Handheld Home Assistant
+  author: marek-nereca
+  category: app
+  repo: https://github.com/marek-nereca/hhha
+  runs_on:
+  - nextui
+  - minui
+  devices: *id001
+  added: '2026-12-01'
+- id: chronicle
+  name: Chronicle
+  author: ronaxdevil
+  category: app
+  repo: https://github.com/ronaxdevil/chronicle
+  runs_on:
+  - muos
+  devices: *id003
+  added: '2026-12-01'
+- id: gamescreentranslator
+  name: GameScreenTranslator
+  author: gianghamk-hash
+  category: app
+  repo: https://github.com/gianghamk-hash/GameScreenTranslator-PortMaster
+  runs_on:
+  - stock
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  added: '2026-12-01'
+- id: gammaos-next
+  name: GammaOS Next
+  author: TheGammaSqueeze
+  category: os
+  repo: https://github.com/TheGammaSqueeze/GammaOSNext
+  runs_on: []
+  devices: *id001
+  note: Android distribution for handhelds with a GammaOS Nano release for the TrimUI Brick.
+  added: '2026-12-01'
+- id: zero-kernel-source
+  name: MinUI Zero kernel source
+  author: Zero-Labs-CFW
+  category: dev
+  repo: https://github.com/Zero-Labs-CFW/zero-kernel-source
+  runs_on: []
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: GPL source of the Linux 4.9 kernel that MinUI Zero ships, with patches, config and build scripts.
+  added: '2026-12-01'
+- id: enclosure-brickhammer-m8
+  name: M8 enclosure for Brick Hammer
+  author: korsakov
+  category: guide
+  repo: https://github.com/korsakov/Enclosure-BrickHammer-M8
+  runs_on: []
+  devices:
+  - brick-hammer
+  note: Printable case that mounts a Teensy 4.1 running M8 Headless on the back of the Brick Hammer.
+  added: '2026-12-01'

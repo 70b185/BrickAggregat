@@ -32,6 +32,9 @@ nothing playing, cause unknown `[hw]` {m8c-brickpro-nextui}.
 
 SideB prefers a USB DAC whenever the system exposes it as an ALSA card `[hw]` {sideb}.
 
+**Rear USB port on KNULLI (Brick)**: a knulli-linux change merged into the development branch on 2026-11-08 enables the
+rear port and USB audio support in the kernel; stable builds may not have it yet `[doc]` {audreybrick-notes}.
+
 ## Latency and buffers
 
 - Opening a USB interface **directly through `plughw:CARD=<id>`** (skipping `dmix`/`dsnoop` and PipeWire) took

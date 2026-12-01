@@ -426,3 +426,49 @@ ignore:
   reason: fork of mauSuaza/m8c-trimui-brick-pro without changes of its own
 - repo: https://github.com/PatttF/m8c-trimui-brick-pro
   reason: fork of mauSuaza/m8c-trimui-brick-pro without changes of its own
+- repo: https://github.com/Araib-Shafiq/knulli-tailscale
+  reason: general KNULLI install script, not about TrimUI
+- repo: https://github.com/mashimorox3/TrimuiSmartProS-FastTransfer
+  reason: Smart Pro S only
+- repo: https://github.com/mashimorox3/TrimuiSmartProS-PortDownloader
+  reason: Smart Pro S only
+- repo: https://github.com/tradaonline/jini-games
+  reason: Smart Pro S only
+- repo: https://github.com/murilonetworks/trimui-manager
+  reason: desktop manager for the Smart Pro only
+- repo: https://github.com/Multisoft1978/Fujitsu-FM-7-FM77AV-TG5040-TG5050
+  reason: built for the Smart Pro only
+- repo: https://github.com/Multisoft1978/Fujitsu-FM-Towns-Marty
+  reason: built for the Smart Pro only
+- repo: https://github.com/9mirmarzia9-gif/LED-trimui
+  reason: no description
+- repo: https://github.com/9mirmarzia9-gif/TrimUI-LED
+  reason: empty repository
+- repo: https://github.com/cau2abcnb-rgb/ONE-ALL-TRIMUI
+  reason: no description
+- repo: https://github.com/diamondsam11311-dev/brick-apps
+  reason: no content beyond a one-line README
+- repo: https://github.com/byMr712/byMr712
+  reason: profile page
+- repo: https://github.com/Shadowix84/Dotcleaner-Multi-Software
+  reason: general SD card cleaner, not about TrimUI
+- repo: https://github.com/Smallcapi/Capas_API
+  reason: data files for another app, no software for the device
+- repo: https://github.com/PitiBatou/TortOS-Installer
+  reason: fork for the Anbernic RG ARC-S only
+- repo: https://github.com/PitiBatou/diatom
+  reason: fork for the Anbernic RG ARC-S only
+- repo: https://github.com/everlastingfarewell/StellarFishery
+  reason: academic graphics project, not about TrimUI
+- repo: https://github.com/packtryer-design/nextui-music-player-packtryer-edition
+  reason: copy of nborodikhin/nextui-music-player with one cosmetic commit
+- repo: https://github.com/wil-low/gamebuino-classic-libretro
+  reason: core source of the listed Gamebuino Classic pak
+- url: https://www.youtube.com/watch?v=-AxVZSnua7U
+  reason: video of listed grosserd5 apps on another device
+- url: https://www.youtube.com/watch?v=ZUKqTPCt_J4
+  reason: video of listed grosserd5 apps on another device
+- url: https://www.youtube.com/watch?v=XfXoTgajnHk
+  reason: video of a listed app (BrickTape Sampler)
+- url: https://www.youtube.com/watch?v=F5a7T3Nrmzw
+  reason: video about a plugin for other hardware
