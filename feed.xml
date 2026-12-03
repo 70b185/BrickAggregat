@@ -136,7 +136,7 @@
     <link href="https://github.com/Shizzle904/PowerTunerBrick"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-03-powertunerbrick-added-</id>
     <updated>2026-12-03T00:00:00Z</updated>
-    <summary></summary>
+    <summary>Native C99 + SDL2 power telemetry, CPU underclock/undervolt &amp; thermal tuner, USB OTG control and transparent PC-style OSD for Trimui Brick (TG3040 / Allwinner A133P)</summary>
   </entry>
   <entry>
     <title>pocket-ui: release v0.8.2</title>
@@ -181,6 +181,13 @@
     <summary>Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and docs, not the source.</summary>
   </entry>
   <entry>
+    <title>Pocket Rocket: release ota-20261203135514-2026.12.03.135514</title>
+    <link href="https://github.com/ZootedandRebooted/Pocket-Rocket"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-pocket-rocket-release-ota-20261203135514-2026.12.03.135514</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and docs, not the source.</summary>
+  </entry>
+  <entry>
     <title>ParaBrick 3D: new in the index</title>
     <link href="https://github.com/RanderDouble/ParaBrick3D"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-03-parabrick3d-added-</id>
@@ -213,7 +220,7 @@
     <link href="https://github.com/Ccalibur/NFSHP2-aarch64"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-03-nfshp2-aarch64-added-</id>
     <updated>2026-12-03T00:00:00Z</updated>
-    <summary></summary>
+    <summary>Native 64-bit (aarch64) port of Need for Speed: Hot Pursuit 2 (PS2) for TrimUI Brick (Spruce OS) &amp; PortMaster handhelds</summary>
   </entry>
   <entry>
     <title>N64Bench: release v0.2.0</title>
@@ -268,6 +275,13 @@
     <title>KikoeruBrick: release v1.4.1</title>
     <link href="https://github.com/Shizzle904/KikoeruBrick"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-03-kikoerubrick-release-v1.4.1</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.</summary>
+  </entry>
+  <entry>
+    <title>KikoeruBrick: release v1.4.2</title>
+    <link href="https://github.com/Shizzle904/KikoeruBrick"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-kikoerubrick-release-v1.4.2</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.</summary>
   </entry>
@@ -388,7 +402,7 @@
     <link href="https://github.com/Pobega/nextui-armn64-pak"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-03-armn64-pak-added-</id>
     <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Nintendo 64 (armN64) libretro pak for NextUI</summary>
+    <summary>armN64 (Nintendo 64) emulator pak for NextUI</summary>
   </entry>
   <entry>
     <title>Amalthea: release build-105</title>
@@ -410,19 +424,5 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-03-amalthea-release-build-111</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines.</summary>
-  </entry>
-  <entry>
-    <title>1Retro Sync: release v0.12.3</title>
-    <link href="https://github.com/one-retro/1retro-nextui"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-1retro-sync-release-v0.12.3</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>NextUI Pak Store publishing repo</summary>
-  </entry>
-  <entry>
-    <title>ZyperOS: release v1.1.1-rc.4</title>
-    <link href="https://github.com/tarikbc/ZyperOS"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-01-zyperos-release-v1.1.1-rc.4</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>A fast, light firmware for the GKD Pixel 2 that plays your whole retro library: forty systems, PortMaster ports, and your music, audiobooks and videos.</summary>
   </entry>
 </feed>

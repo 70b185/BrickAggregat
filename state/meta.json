@@ -467,7 +467,12 @@
   "tags_all": [
    "v1.0.0-aarch64"
   ],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "Native 64-bit (aarch64) port of Need for Speed: Hot Pursuit 2 (PS2) for TrimUI Brick (Spruce OS) & PortMaster handhelds",
+  "stars": 0,
+  "created": "2026-12-02",
+  "pushed": "2026-12-02",
+  "fork": true
  },
  "https://github.com/CharlexH/SideB": {
   "head": "322102f44642fa11eb3ee335383e96b2e2f1e688",
@@ -542,7 +547,12 @@
    "v1.0.0",
    "v1.0.1"
   ],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "A cassette deck for Music Assistant, on the TrimUI Brick handheld (KNULLI)",
+  "stars": 4,
+  "created": "2026-12-03",
+  "pushed": "2026-12-03",
+  "fork": false
  },
  "https://github.com/Companion-cube77/trimui-physics-sim": {
   "head": "b47e60fec5281b35fd387cf55edd32bbaf9047c1",
@@ -556,7 +566,12 @@
   "tagset": "da39a3ee5e6b",
   "tags": [],
   "tags_all": [],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-02",
+  "pushed": "2026-12-02",
+  "fork": false
  },
  "https://github.com/CreatonDevelopment/RetroHero-App": {
   "head": "e5c8101170fc5458230f251d09f9babf07252c25",
@@ -644,7 +659,7 @@
   ],
   "checked": "2026-11-28",
   "description": "A fast, optimized YouTube client for retro gaming handhelds",
-  "stars": 7,
+  "stars": 8,
   "created": "2026-11-22",
   "pushed": "2026-11-27",
   "fork": false
@@ -2202,7 +2217,7 @@
    "v0.60"
   ],
   "description": "Slot. for the TrimUI Brick: a Game Boy–focused GB/GBC/GBA frontend on stock firmware.",
-  "stars": 46,
+  "stars": 45,
   "created": "2026-10-12",
   "script_files": 33,
   "binary_files": 18,
@@ -2741,7 +2756,12 @@
   "tagset": "da39a3ee5e6b",
   "tags": [],
   "tags_all": [],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "OCKM TRKR — native macOS sampler/tracker with Braids and Plaits synths",
+  "stars": 0,
+  "created": "2026-11-23",
+  "pushed": "2026-12-01",
+  "fork": false
  },
  "https://github.com/OlexiMakee/linux-portable-groovebox": {
   "head": "a4cb765d0a9cb24601009b34f92df703c5bc4f1d",
@@ -2914,7 +2934,12 @@
    "v0.1.0-poc.1",
    "v0.1.0-poc.2"
   ],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "armN64 (Nintendo 64) emulator pak for NextUI",
+  "stars": 0,
+  "created": "2026-12-02",
+  "pushed": "2026-12-02",
+  "fork": false
  },
  "https://github.com/Pobega/nextui-cheevoscraper-pak": {
   "head": "e7aef20af8e83a128e4f7ae2fa4aa3674e24913d",
@@ -3454,7 +3479,12 @@
   "tagset": "da39a3ee5e6b",
   "tags": [],
   "tags_all": [],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": null,
+  "stars": 0,
+  "created": "2026-11-30",
+  "pushed": "2026-11-30",
+  "fork": false
  },
  "https://github.com/Sanssssssssssssssss/trimui-brick-skill": {
   "head": "1baeb6155296df147e1e0e6b730ed7559c2894a8",
@@ -3554,8 +3584,8 @@
   "fork": false
  },
  "https://github.com/Shizzle904/KikoeruBrick": {
-  "head": "2a442ad24bdb207a4097f8f780097680e0d11bd8",
-  "last_commit": "2026-12-02",
+  "head": "9f37233508f69919d69476b759c937134af174db",
+  "last_commit": "2026-12-04",
   "files": 35,
   "code_files": 19,
   "script_files": 2,
@@ -3563,24 +3593,26 @@
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "has_pak_dir": false,
-  "tagset": "fc8df2e132a9",
+  "tagset": "34db957a5a09",
   "tags": [
    "v1.2.0",
    "v1.3.0",
    "v1.4.0",
-   "v1.4.1"
+   "v1.4.1",
+   "v1.4.2"
   ],
   "tags_all": [
    "v1.2.0",
    "v1.3.0",
    "v1.4.0",
-   "v1.4.1"
+   "v1.4.1",
+   "v1.4.2"
   ],
   "checked": "2026-12-03",
   "description": "Native C99 + SDL2 Kikoeru (ASMR) LAN & offline audio player for Trimui Brick (Stock OS)",
   "stars": 1,
   "created": "2026-11-26",
-  "pushed": "2026-12-02",
+  "pushed": "2026-12-03",
   "fork": false
  },
  "https://github.com/Shizzle904/PowerTunerBrick": {
@@ -3600,7 +3632,12 @@
   "tags_all": [
    "v1.0.0"
   ],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "Native C99 + SDL2 power telemetry, CPU underclock/undervolt & thermal tuner, USB OTG control and transparent PC-style OSD for Trimui Brick (TG3040 / Allwinner A133P)",
+  "stars": 0,
+  "created": "2026-12-03",
+  "pushed": "2026-12-03",
+  "fork": false
  },
  "https://github.com/Shizzle904/SonataBrick": {
   "head": "f1344c3e11871200ba7c3c9056c948bc7d904736",
@@ -3627,7 +3664,12 @@
    "v1.1.2",
    "v1.1.3"
   ],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "SonataBrick - TrimUI Brick (TG3040) Hi-Res music player (Hard Fork of Vibe) featuring UsbAudioBrick 32-bit/native-rate passthrough, EVIOCGRAB power-key & S3 protection, adaptive loudness LED VU, EcoMode, folder cover fallback & Chinese two-column UI.",
+  "stars": 0,
+  "created": "2026-12-02",
+  "pushed": "2026-12-03",
+  "fork": false
  },
  "https://github.com/Shizzle904/TailscaleBrick": {
   "head": "bb5dbabf8e9cd22f56b20eace39754074dbd9391",
@@ -4697,24 +4739,26 @@
   "binary_files": 0,
   "license": null,
   "has_pak_dir": false,
-  "tagset": "a4880476b223",
+  "tagset": "ec4d93dbfd77",
   "tags": [
    "ota-stable",
    "v1.0.0",
    "ota-20261202120440-2026.12.02.120440",
-   "ota-20261202192849-2026.12.02.192849"
+   "ota-20261202192849-2026.12.02.192849",
+   "ota-20261203135514-2026.12.03.135514"
   ],
   "tags_all": [
    "ota-stable",
    "v1.0.0",
    "ota-20261202120440-2026.12.02.120440",
-   "ota-20261202192849-2026.12.02.192849"
+   "ota-20261202192849-2026.12.02.192849",
+   "ota-20261203135514-2026.12.03.135514"
   ],
   "checked": "2026-12-03",
   "description": "Pocket Rocket: portable beatmaking, screenshots, and installation guides.",
   "stars": 0,
   "created": "2026-11-29",
-  "pushed": "2026-12-02",
+  "pushed": "2026-12-03",
   "fork": false
  },
  "https://github.com/aaaldo/brick-controller": {
@@ -6888,7 +6932,7 @@
   "fork": false
  },
  "https://github.com/chaochao0808/nx-handheld-CN": {
-  "head": "2820afbd79e0543549416cac5e9fd78e7115483a",
+  "head": "1f1007793dca93ef89d83f3c2927463ec7ee4179",
   "last_commit": "2026-12-03",
   "files": 3511,
   "code_files": 1669,
@@ -6900,7 +6944,12 @@
   "tagset": "da39a3ee5e6b",
   "tags": [],
   "tags_all": [],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-03",
+  "pushed": "2026-12-03",
+  "fork": false
  },
  "https://github.com/chiotas/cartwright": {
   "head": "d45adbf0b8320a8ce80f071e72fa4a6a89fbaf94",
@@ -7128,7 +7177,12 @@
    "v2.1.1",
    "v2.2.0"
   ],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "Tracker based on WT32-SC01 Plus and teensy 4.1",
+  "stars": 14,
+  "created": "2026-10-06",
+  "pushed": "2026-12-03",
+  "fork": false
  },
  "https://github.com/dennougorilla/nextui-favorite-toggle": {
   "head": "8d2a3d0e7a2c7a053ea79a8d256538fe7ec024e0",
@@ -8268,7 +8322,12 @@
   "tagset": "da39a3ee5e6b",
   "tags": [],
   "tags_all": [],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": "The project for academic assessment of Computer graphics",
+  "stars": 0,
+  "created": "2026-11-24",
+  "pushed": "2026-11-27",
+  "fork": false
  },
  "https://github.com/evolver79/nextui-dotui": {
   "head": "edf03cfd75939edcbff7d8f2f11a3d8227b3781e",
@@ -9371,7 +9430,12 @@
   "tagset": "da39a3ee5e6b",
   "tags": [],
   "tags_all": [],
-  "checked": "2026-12-03"
+  "checked": "2026-12-03",
+  "description": null,
+  "stars": 1,
+  "created": "2026-11-30",
+  "pushed": "2026-12-02",
+  "fork": false
  },
  "https://github.com/imrmnabil/LeapOS": {
   "head": "0f8265a41870badbdb8c8e5b233e5fad4a3ffc6a",
@@ -13253,7 +13317,7 @@
   "fork": false
  },
  "https://github.com/mxmgorin/retsurf": {
-  "head": "85850c8685383363215384ddae4667d49ae516a8",
+  "head": "a5bbc1cf75f7ecefe58d888e345466b41e7a6c7a",
   "last_commit": "2026-12-03",
   "files": 446,
   "code_files": 235,
@@ -13464,8 +13528,8 @@
   "fork": false
  },
  "https://github.com/nborodikhin/nextui-music-player": {
-  "head": "e0f6e81ee404e8ba1d6c92aea718dff2756c622b",
-  "last_commit": "2026-12-01",
+  "head": "f58b6a0089e65bf2e945270a61ea13e0a36a6936",
+  "last_commit": "2026-12-03",
   "files": 905,
   "code_files": 858,
   "license_file": "LICENSE",
@@ -14068,8 +14132,8 @@
   "fork": true
  },
  "https://github.com/nx-redux/nx-redux-docs": {
-  "head": "7aa06fa513ade6798c9991305e4ef9016ce4a905",
-  "last_commit": "2026-12-02",
+  "head": "0f834b6116989c6f362c747912126074cb4724d2",
+  "last_commit": "2026-12-03",
   "files": 527,
   "code_files": 10,
   "license": null,
@@ -14087,22 +14151,22 @@
   "fork": false
  },
  "https://github.com/nzimas/amalthea": {
-  "head": "81d6301f6155e5d022351ecc1a7193c05e4d155e",
+  "head": "571046641f2b77b65cf41699f3dc1f528f39ea34",
   "last_commit": "2026-12-03",
-  "files": 1173,
+  "files": 1175,
   "code_files": 939,
   "script_files": 20,
   "binary_files": 0,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "has_pak_dir": false,
-  "tagset": "ccef5f81f416",
+  "tagset": "a93cd715fa61",
   "tags": [
-   "build-97",
    "build-100",
    "build-105",
    "build-108",
-   "build-111"
+   "build-111",
+   "build-113"
   ],
   "tags_all": [
    "build-36",
@@ -14131,7 +14195,8 @@
    "build-100",
    "build-105",
    "build-108",
-   "build-111"
+   "build-111",
+   "build-113"
   ],
   "checked": "2026-12-03",
   "description": "Amalthea: a custom Linux distribution that replaces the TRIMUI Brick's firmware with three musical instruments: a generative tracker, an effect rack and a living effect network for the M-VAVE FM-1.",
@@ -15793,7 +15858,7 @@
    "v4.6.0"
   ],
   "description": "Custom software for a variety of Miyoo, TrimUI, and Anbernic handhelds - and then some.",
-  "stars": 746,
+  "stars": 747,
   "created": "2024-08-04",
   "script_files": 359,
   "binary_files": 517,
@@ -16459,7 +16524,7 @@
    "archive/pokedaisy-parity-9506907"
   ],
   "description": "A fast CFW with advanced music player features, for an ever-growing list of handhelds",
-  "stars": 38,
+  "stars": 39,
   "created": "2026-09-27",
   "script_files": 113,
   "binary_files": 27,

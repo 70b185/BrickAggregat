@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-Desk",
+  "title": "SpringThong/NXT-Retro-Desk",
+  "desc": "",
+  "date": "2026-12-03",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-Music",
+  "title": "SpringThong/NXT-Retro-Music",
+  "desc": "",
+  "date": "2026-12-03",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ }
+]

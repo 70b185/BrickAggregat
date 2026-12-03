@@ -32,7 +32,7 @@ Emulator paks and cores.
 | [N64](https://github.com/Pobega/nextui-mupen64plus-rearmed-pak) | Pobega | Nintendo 64 (Mupen64Plus-ReARMed) GLES libretro pak for NextUI (tg5040 & h700) | NextUI | 0.1.0 | 2026-11-21 | GPL-2.0 (scripts) |
 | [NEC PC Engine SuperGrafx](https://github.com/tsolfan/beetle-supergrafx-libretro-nextui) | tsolfan | Standalone port of Mednafen PCE Fast to libretro. This one only emulates a SuperGrafx TG-16. | NextUI | v1.0.0 | 2026-11-05 | GPL-2.0 |
 | [Neo Geo CD](https://github.com/tsolfan/neocd_libretro-nextui) | tsolfan | Neo Geo CD emulator for minarch | NextUI | v1.0.0 | 2026-11-05 | LGPL-3.0 |
-| [Nintendo 64 (armN64)](https://github.com/Pobega/nextui-armn64-pak) | Pobega | Nintendo 64 (armN64) libretro pak for NextUI | NextUI | 0.1.0 | 2026-12-02 | GPL-2.0 (scripts) |
+| [Nintendo 64 (armN64)](https://github.com/Pobega/nextui-armn64-pak) | Pobega | armN64 (Nintendo 64) emulator pak for NextUI | NextUI | 0.1.0 | 2026-12-02 | GPL-2.0 (scripts) |
 | [Nintendo 64 (mupen64plus)](https://github.com/josegonzalez/minui-n64-pak) | josegonzalez | A MinUI Emu pak for N64 | NextUI, MinUI | 0.9.0 | 2026-10-23 | MIT |
 | [Nintendo 64 (ParaLLEl N64)](https://github.com/Pobega/nextui-parallel-n64-pak) | Pobega | Nintendo 64 (ParaLLEl N64) GLES3 libretro pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
 | [Nintendo DS (DraStic)](https://github.com/josegonzalez/minui-nintendo-ds-pak) | josegonzalez | A MinUI Emu Pak for Nintendo DS | NextUI, MinUI | 0.15.2 | 2026-11-25 | MIT (scripts) |

@@ -18,7 +18,7 @@ PortMaster, ports and original games.
 | [Hookshot](https://github.com/JakobGSvendsen/hookshot-sdl2) | JakobGSvendsen |  | Stock OS | - | 2026-12-02 | no licence |
 | [Hoppy Road for TrimUI Brick](https://github.com/harmbasi/Hoppy-Road-for-TrimUI-Brick) | harmbasi | Hoppy Road for TrimUI Brick | - | - | 2026-11-06 | no licence |
 | [Jagged Alliance 2 (ja2-3ds)](https://github.com/infosecanalyst-creator/ja2-3ds) | infosecanalyst-creator | Jagged Alliance 2 for the New 3DS: dual-screen JA2 Stracciatella port with stylus play, info dashboard and built-in manual. Requires your own JA2 Gold data. | NextUI | - | 2026-11-27 | other |
-| [Need for Speed Hot Pursuit 2 (aarch64)](https://github.com/Ccalibur/NFSHP2-aarch64) | Ccalibur |  | spruce, PortMaster | v1.0.0-aarch64 | 2026-12-02 | GPL-3.0 |
+| [Need for Speed Hot Pursuit 2 (aarch64)](https://github.com/Ccalibur/NFSHP2-aarch64) | Ccalibur | Native 64-bit (aarch64) port of Need for Speed: Hot Pursuit 2 (PS2) for TrimUI Brick (Spruce OS) & PortMaster handhelds | spruce, PortMaster | v1.0.0-aarch64 | 2026-12-02 | GPL-3.0 |
 | [NewPalTrimuiBrick](https://github.com/Majirefy/NewPalTrimuiBrick) | Majirefy | MacNewPal engine port for TrimUI TG5040 / NX Redux (BYOD, no game data) | NextUI, NX Redux, PortMaster | v1.0.2 | 2026-11-26 | no licence (scripts) |
 | [NextUI Stones](https://github.com/kodabey/NextUI-Stones-Pak) | kodabey | A game of Go for Trimui Brick handhelds | NextUI | v1.0 | 2026-10-10 | MIT |
 | [OpenRCT2 Pocket](https://github.com/keewhi/openrct2-pocket) | keewhi | RollerCoaster Tycoon 2 rebuilt to play like a handheld game. A controller-first OpenRCT2 build for Linux and Android devices. | - | brick-explorer-proof1 | 2026-11-25 | GPL-3.0 |
