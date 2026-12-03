@@ -24,6 +24,7 @@ from common import STATE, TODAY, load_json, ls_remote, projects, read_repo, writ
 META = STATE / "meta.json"
 EVENTS = STATE / "changes.json"
 REVIEWED = STATE / "reviewed.txt"
+TAG_WINDOW = 60  # tags kept per repo in meta.json (tags_all)
 
 
 def tagset(tags):
@@ -58,8 +59,15 @@ def check(entry, old):
     new["tagset"] = ts
     alltags = sorted(rem["tags"], key=version_key)
     new["tags"] = alltags[-5:]
-    added = sorted(set(rem["tags"]) - set(old.get("tags_all", [])), key=version_key) if old.get("tags_all") is not None else []
-    new["tags_all"] = alltags[-60:]
+    window = old.get("tags_all")
+    if window is None or ts == old.get("tagset"):  # first look, or only HEAD moved: no new tags
+        added = []
+    else:
+        added = sorted(set(rem["tags"]) - set(window), key=version_key)
+        if len(window) >= TAG_WINDOW:  # tags older than the stored window are not new, only forgotten
+            floor = min(version_key(t) for t in window)
+            added = [t for t in added if version_key(t) > floor]
+    new["tags_all"] = alltags[-TAG_WINDOW:]
     if old.get("head"):  # not the first look
         for t in added[-3:]:
             ev.append({"what": "release", "detail": t})

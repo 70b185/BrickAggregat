@@ -2,7 +2,7 @@
 
 Themes, overlays, shaders, fonts, LEDs.
 
-21 entries, generated 2026-12-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+21 entries, generated 2026-12-03 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,9 +13,8 @@ Themes, overlays, shaders, fonts, LEDs.
 | [nextui community overlays](https://github.com/LoveRetro/nextui-community-overlays) | LoveRetro | A collection of community-created overlays for various emulators. | NextUI | - | 2026-11-22 | no licence (no source) |
 | [NT Theme](https://github.com/nhuthangl24/NT-Theme) | nhuthangl24 | NT Theme Store & Custom Themes for TrimUI Brick Pro (Stock OS) | Stock OS | v1.3.4 | 2026-11-29 | no licence (no source) |
 | [PT SkyWalker541 shader](https://github.com/SkyWalker541/PT-SkyWalker541) | SkyWalker541 | A rebuild of my pixel transparency shader, focused on low-power devices. | - | v2.1.0 | 2026-11-20 | MIT |
-| [PyUI Themes](https://github.com/spruceUI/PyUI-Themes) | spruceUI | A collection of community-authored themes compatible with PyUI-based OSes | NextUI, spruce | 1 | 2026-11-23 | no licence |
+| [PyUI Themes](https://github.com/spruceUI/PyUI-Themes) | spruceUI | A collection of community-authored themes compatible with PyUI-based OSes | NextUI, spruce | 1 | 2026-12-02 | no licence |
 | [Status LED](https://github.com/apommel/nextui-status-led-pak) | apommel | NextUI Pak to control a device status LED (currently Miyoo Flip only) | NextUI | v1.0.0 | 2026-10-24 | MIT |
-| [TrimUI Brick Pro Noir Theme](https://github.com/meobeodihoc-ship-it/TrimUI-Brick-Pro-Noir-Theme) | meobeodihoc-ship-it | Noir Atelier theme for TrimUI Brick Pro Stock OS | Stock OS | v1.0 | 2026-09-03 | no licence (no source) |
 | [Aesthetics](https://github.com/redria7/nextui-aesthetics) | redria7 | Download, apply, clear, and export NextUI aesthetic components (themes!) | NextUI | v1.1.0 | 2025-11-03 | MIT |
 | [Bling](https://github.com/ericreinsmidt/nextui-bling) | ericreinsmidt | Theme manager for NextUI on TrimUI handhelds | NextUI | v0.1.0 | 2026-06-19 | MIT |
 | [Fontleroy](https://github.com/ericreinsmidt/nextui-fontleroy) | ericreinsmidt | Font manager for NextUI on TrimUI handheld devices. | NextUI | v0.2.0 | 2026-05-18 | MIT |
@@ -27,3 +26,4 @@ Themes, overlays, shaders, fonts, LEDs.
 | [Shaper](https://github.com/icoreee/nextui-shaper-pak) | icoreee | Choose custom left and right pill caps for NextUI assets. | NextUI | v1.0.1 | 2026-06-07 | no licence |
 | [StockMix better APP icons](https://github.com/djaysan/StockMix-better-APP-icons) | djaysan | App icons that fits better with the dark thems of StockMix for the Trimui Brick | CrossMix | v1.0.8 | 2026-07-08 | no licence (no source) |
 | [TRIMUI BRICK OVERLAYS](https://github.com/NewAnarchyTaunt/TRIMUI-BRICK-OVERLAYS) | NewAnarchyTaunt | Colourful Overlays are here! Lighting if you want a full glowing Trimui brick or feel like your part of an industrial apocalypse. Hope you enjoy them. PLEASE NOTE I HAVE ADDED .CFG FILES FOR NON NEXTUI USERS. . | NextUI | - | 2026-08-12 | no licence (no source) |
+| [TrimUI Brick Pro Noir Theme](https://github.com/meobeodihoc-ship-it/TrimUI-Brick-Pro-Noir-Theme) | meobeodihoc-ship-it | Noir Atelier theme for TrimUI Brick Pro Stock OS | Stock OS | v1.0 | 2026-09-03 | no licence (no source) |

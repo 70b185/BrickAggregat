@@ -62,6 +62,11 @@ a USB source (an M8) rather than the USB headphone adapter; one port therefore p
 and bridges audio with <code>arecord</code>/<code>aplay</code>. The built-in headphone output had audible noise and clicks even with
 nothing playing, cause unknown <code>[hw]</code> <a class="src" href="SOURCES.html#m8c-brickpro-nextui">[m8c-brickpro-nextui]</a>.</p>
 <p>SideB prefers a USB DAC whenever the system exposes it as an ALSA card <code>[hw]</code> <a class="src" href="SOURCES.html#sideb">[sideb]</a>.</p>
+<p><strong>USB DAC volume on the Brick stock OS</strong>: the volume keys act on the built-in card's <code>digital volume</code> control on
+<code>hw:0</code> and do not reach a USB-C DAC. UsbAudioBrick listens for events on that control, watches <code>/dev/snd</code> for
+hot-plugging and copies the 0-20 volume steps onto the DAC's own mixer; dongles without a hardware playback volume get
+software gain instead. Its system-wide EQ is an ALSA <code>extplug</code> that takes over <code>pcm.!hw</code> and <code>pcm.!plughw</code> in
+<code>/etc/asound.conf</code>, keeping the original as <code>asound.conf.orig</code> <code>[doc]</code> <a class="src" href="SOURCES.html#usbaudiobrick">[usbaudiobrick]</a>.</p>
 <p><strong>Rear USB port on KNULLI (Brick)</strong>: a knulli-linux change merged into the development branch on 2026-11-08 enables the
 rear port and USB audio support in the kernel; stable builds may not have it yet <code>[doc]</code> <a class="src" href="SOURCES.html#audreybrick-notes">[audreybrick-notes]</a>.</p>
 <h2>Latency and buffers</h2>

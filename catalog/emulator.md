@@ -2,7 +2,7 @@
 
 Emulator paks and cores.
 
-62 entries, generated 2026-12-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+63 entries, generated 2026-12-03 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Emulator paks and cores.
 | [Discrete Integrated Circuit Emulator (DICE)](https://github.com/tsolfan/dice-libretro-nextui) | tsolfan | DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.  dice-libretro is a Libretro port of DICE, to run in RetroArch. | NextUI | v1.0.0 | 2026-11-05 | GPL-3.0 |
 | [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.2.8 | 2026-11-24 | GPL-2.0 |
 | [Dreamcast (Flycast)](https://github.com/josegonzalez/minui-dreamcast-pak) | josegonzalez | A MinUI Emu pak for Dreamcast | NextUI, MinUI | 0.6.5 | 2026-10-22 | MIT (scripts) |
-| [Dreamcast (Flycastrophe)](https://github.com/Pobega/nextui-flycastrophe-pak) | Pobega | Sega Dreamcast (Flycastrophe) libretro Pak for NextUI | NextUI | 0.1.0 | 2026-11-23 | GPL-2.0 (scripts) |
+| [Dreamcast (Flycastrophe)](https://github.com/Pobega/nextui-flycastrophe-pak) | Pobega | Sega Dreamcast (Flycastrophe) libretro Pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
 | [DSperate](https://github.com/TimeATronics/DSperate) | TimeATronics | DSperate build + patches for the TrimUI Brick (Stock OS) | Stock OS | v0.01 | 2026-09-19 | GPL-3.0 |
 | [dsperate-lr](https://github.com/thwonp/dsperate-lr) | thwonp | libretro core around DSperate, the Nintendo DS emulator (plorpOS) | - | v3.3.0-lr.1 | 2026-11-04 | GPL-3.0 |
 | [EKA2L1 MiyooFlip](https://github.com/aweigit/EKA2L1-MiyooFlip) | aweigit | This is a port of EKA2L1 for the Linux platform, supporting aarch64 handhelds (Trimui Brick, Miyoo Flip) and x64 Ubuntu | - | v1.1 | 2026-11-01 | GPL-3.0 |
@@ -32,8 +32,9 @@ Emulator paks and cores.
 | [N64](https://github.com/Pobega/nextui-mupen64plus-rearmed-pak) | Pobega | Nintendo 64 (Mupen64Plus-ReARMed) GLES libretro pak for NextUI (tg5040 & h700) | NextUI | 0.1.0 | 2026-11-21 | GPL-2.0 (scripts) |
 | [NEC PC Engine SuperGrafx](https://github.com/tsolfan/beetle-supergrafx-libretro-nextui) | tsolfan | Standalone port of Mednafen PCE Fast to libretro. This one only emulates a SuperGrafx TG-16. | NextUI | v1.0.0 | 2026-11-05 | GPL-2.0 |
 | [Neo Geo CD](https://github.com/tsolfan/neocd_libretro-nextui) | tsolfan | Neo Geo CD emulator for minarch | NextUI | v1.0.0 | 2026-11-05 | LGPL-3.0 |
+| [Nintendo 64 (armN64)](https://github.com/Pobega/nextui-armn64-pak) | Pobega | Nintendo 64 (armN64) libretro pak for NextUI | NextUI | 0.1.0 | 2026-12-02 | GPL-2.0 (scripts) |
 | [Nintendo 64 (mupen64plus)](https://github.com/josegonzalez/minui-n64-pak) | josegonzalez | A MinUI Emu pak for N64 | NextUI, MinUI | 0.9.0 | 2026-10-23 | MIT |
-| [Nintendo 64 (ParaLLEl N64)](https://github.com/Pobega/nextui-parallel-n64-pak) | Pobega | Nintendo 64 (ParaLLEl N64) GLES3 libretro pak for NextUI | NextUI | 0.1.0 | 2026-11-23 | GPL-2.0 (scripts) |
+| [Nintendo 64 (ParaLLEl N64)](https://github.com/Pobega/nextui-parallel-n64-pak) | Pobega | Nintendo 64 (ParaLLEl N64) GLES3 libretro pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
 | [Nintendo DS (DraStic)](https://github.com/josegonzalez/minui-nintendo-ds-pak) | josegonzalez | A MinUI Emu Pak for Nintendo DS | NextUI, MinUI | 0.15.2 | 2026-11-25 | MIT (scripts) |
 | [Nintendo DS (DSperate)](https://github.com/josegonzalez/minui-nintendo-dsperate-pak) | josegonzalez | Runs DSperate in standalone mode for the specified rom | NextUI, MinUI | 0.2.0 | 2026-10-24 | MIT |
 | [PICO-8](https://github.com/josegonzalez/minui-pico-8-pak) | josegonzalez | A pak wrapping PICO-8, a fantasy video game console | NextUI, MinUI | 0.13.0 | 2026-10-24 | MIT |

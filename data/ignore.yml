@@ -458,8 +458,6 @@ ignore:
   reason: fork for the Anbernic RG ARC-S only
 - repo: https://github.com/PitiBatou/diatom
   reason: fork for the Anbernic RG ARC-S only
-- repo: https://github.com/everlastingfarewell/StellarFishery
-  reason: academic graphics project, not about TrimUI
 - repo: https://github.com/packtryer-design/nextui-music-player-packtryer-edition
   reason: copy of nborodikhin/nextui-music-player with one cosmetic commit
 - repo: https://github.com/wil-low/gamebuino-classic-libretro
@@ -472,3 +470,19 @@ ignore:
   reason: video of a listed app (BrickTape Sampler)
 - url: https://www.youtube.com/watch?v=F5a7T3Nrmzw
   reason: video about a plugin for other hardware
+- repo: https://github.com/Companion-cube77/powder-toy-trimui
+  reason: muOS build for the Smart Pro only, not a music app
+- repo: https://github.com/rob-nrv/1screen-convert
+  reason: desktop ROM converter, not software for the device
+- repo: https://github.com/josegonzalez/libretro-image-matching-server
+  reason: server backend for artwork scrapers, not software for the device
+- repo: https://github.com/AfricaEE112/soh-nextui-h700
+  reason: NextUI pak for Anbernic H700 devices only (other device)
+- repo: https://github.com/PitiBatou/TortOS
+  reason: RikuGame fork of TortOS for the Anbernic RG ARC-S (other device)
+- url: https://placebo-yue.itch.io/pokemon-snap-port
+  reason: general PortMaster port, not specific to the Brick
+- url: https://www.youtube.com/watch?v=i4OEGHHG7fg
+  reason: video of listed grosserd5 apps (shared file player, stick mode)
+- url: https://www.youtube.com/watch?v=qo2vE4zVqds
+  reason: video of AXT Slicer (listed by its Gumroad page)

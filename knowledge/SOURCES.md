@@ -48,3 +48,7 @@ Keys used in the knowledge pages. Dates are when we read them.
 | `{m8c-brickpro-stock}` | [mauSuaza/m8c-trimui-brick-pro: README](https://github.com/mauSuaza/m8c-trimui-brick-pro) | 2026-11-25 |
 | `{m8c-brickpro-nextui}` | [Aalenberg/m8c-trimui-brick-pro-nextui: README](https://github.com/Aalenberg/m8c-trimui-brick-pro-nextui) | 2026-11-25 |
 | `{audreybrick-notes}` | [KhasMek/AudreyBrick: docs/PLATFORM_NOTES.md](https://github.com/KhasMek/AudreyBrick/blob/main/docs/PLATFORM_NOTES.md) | 2026-12-01 |
+| `{usbaudiobrick}` | [Shizzle904/UsbAudioBrick: README](https://github.com/Shizzle904/UsbAudioBrick) | 2026-12-03 |
+| `{tailscalebrick}` | [Shizzle904/TailscaleBrick: README](https://github.com/Shizzle904/TailscaleBrick) | 2026-12-03 |
+| `{kikoerubrick}` | [Shizzle904/KikoeruBrick: README](https://github.com/Shizzle904/KikoeruBrick) | 2026-12-03 |
+| `{stellarfishery}` | [everlastingfarewell/StellarFishery: docs/brick.md](https://github.com/everlastingfarewell/StellarFishery/blob/HEAD/docs/brick.md) | 2026-12-03 |

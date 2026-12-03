@@ -32,6 +32,12 @@ nothing playing, cause unknown `[hw]` {m8c-brickpro-nextui}.
 
 SideB prefers a USB DAC whenever the system exposes it as an ALSA card `[hw]` {sideb}.
 
+**USB DAC volume on the Brick stock OS**: the volume keys act on the built-in card's `digital volume` control on
+`hw:0` and do not reach a USB-C DAC. UsbAudioBrick listens for events on that control, watches `/dev/snd` for
+hot-plugging and copies the 0-20 volume steps onto the DAC's own mixer; dongles without a hardware playback volume get
+software gain instead. Its system-wide EQ is an ALSA `extplug` that takes over `pcm.!hw` and `pcm.!plughw` in
+`/etc/asound.conf`, keeping the original as `asound.conf.orig` `[doc]` {usbaudiobrick}.
+
 **Rear USB port on KNULLI (Brick)**: a knulli-linux change merged into the development branch on 2026-11-08 enables the
 rear port and USB audio support in the kernel; stable builds may not have it yet `[doc]` {audreybrick-notes}.
 

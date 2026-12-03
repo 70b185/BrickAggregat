@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-01'
+checked: '2026-12-03'
 projects:
 - id: m8c-brick-pro-stock
   name: m8c for Brick Pro (stock OS)
@@ -5728,7 +5728,7 @@ projects:
   repo: https://github.com/Shizzle904/KikoeruBrick
   runs_on:
   - stock
-  devices: &id001
+  devices:
   - brick
   note: Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.
   added: '2026-12-01'
@@ -5739,7 +5739,7 @@ projects:
   repo: https://github.com/ZootedandRebooted/Pocket-Rocket
   runs_on:
   - knulli
-  devices: &id002
+  devices:
   - brick-pro
   note: Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and
     docs, not the source.
@@ -5754,7 +5754,8 @@ projects:
   - minui
   - stock
   - knulli
-  devices: *id001
+  devices:
+  - brick
   note: Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also
     on desktop.
   added: '2026-12-01'
@@ -5765,7 +5766,8 @@ projects:
   repo: https://github.com/KhasMek/AudreyBrick
   runs_on:
   - knulli
-  devices: *id001
+  devices:
+  - brick
   note: Unofficial port of the Audrey II feedback synthesiser; input from file, built-in mic or USB audio interface. KNULLI.
   added: '2026-12-01'
 - id: dronage-zero
@@ -5775,7 +5777,8 @@ projects:
   repo: https://github.com/boorch/dronage-zero-pak
   runs_on:
   - nextui
-  devices: *id001
+  devices:
+  - brick
   note: Ambient drone workstation with large-text views; shares its project format with Dronage Terminal. NextUI.
   pak_store:
     name: Dronage Zero
@@ -5790,7 +5793,8 @@ projects:
   repo: https://github.com/DecentSamples/decent-sampler-pak
   runs_on:
   - nextui
-  devices: *id001
+  devices:
+  - brick
   note: 'Official beta of the Decent Sampler player as a NextUI pak: USB and Bluetooth MIDI keyboards, library store on the device.
     The repo has no source.'
   added: '2026-12-01'
@@ -5801,7 +5805,8 @@ projects:
   repo: https://github.com/Shizzle904/JellyfinBrick
   runs_on:
   - stock
-  devices: *id001
+  devices:
+  - brick
   added: '2026-12-01'
 - id: tailscalebrick
   name: TailscaleBrick
@@ -5810,7 +5815,8 @@ projects:
   repo: https://github.com/Shizzle904/TailscaleBrick
   runs_on:
   - stock
-  devices: *id001
+  devices:
+  - brick
   added: '2026-12-01'
 - id: usbaudiobrick
   name: UsbAudioBrick
@@ -5819,7 +5825,8 @@ projects:
   repo: https://github.com/Shizzle904/UsbAudioBrick
   runs_on:
   - stock
-  devices: *id001
+  devices:
+  - brick
   note: Syncs system volume to USB-C DACs and adds a system-wide 10-band ALSA equaliser. Stock OS.
   added: '2026-12-01'
 - id: brick-ps5-remote-play
@@ -5829,7 +5836,8 @@ projects:
   repo: https://github.com/ZootedandRebooted/Brick-PS5-Remote-Play
   runs_on:
   - knulli
-  devices: *id002
+  devices:
+  - brick-pro
   added: '2026-12-01'
 - id: trimhack
   name: Trimhack
@@ -5850,7 +5858,8 @@ projects:
   repo: https://github.com/EECREME97/SAS3-Recompiled
   runs_on:
   - nx-redux
-  devices: *id001
+  devices:
+  - brick
   added: '2026-12-01'
 - id: axiomfold
   name: AXIOM // FOLD
@@ -5859,7 +5868,8 @@ projects:
   repo: https://github.com/Gvrzizo/axiomfold
   runs_on:
   - stock
-  devices: *id002
+  devices:
+  - brick-pro
   added: '2026-12-01'
 - id: hookshot-sdl2
   name: Hookshot
@@ -5890,7 +5900,8 @@ projects:
   repo: https://github.com/nhuthangl24/NT-Theme
   runs_on:
   - stock
-  devices: *id002
+  devices:
+  - brick-pro
   added: '2026-12-01'
 - id: armgba-pak
   name: armGBA pak
@@ -5899,7 +5910,7 @@ projects:
   repo: https://github.com/bmpriest/nextui-armgba-pak
   runs_on:
   - nextui
-  devices: &id003
+  devices:
   - brick
   - smart-pro
   added: '2026-12-01'
@@ -5910,7 +5921,9 @@ projects:
   repo: https://github.com/wil-low/nextui-gbuc-pak
   runs_on:
   - nextui
-  devices: *id003
+  devices:
+  - brick
+  - smart-pro
   pak_store:
     name: Gamebuino Classic
     categories:
@@ -5925,7 +5938,8 @@ projects:
   repo: https://github.com/byMr712/NXPatch-TrimuiBrickPro
   runs_on:
   - nx-redux
-  devices: *id002
+  devices:
+  - brick-pro
   added: '2026-12-01'
 - id: hhha
   name: Handheld Home Assistant
@@ -5935,7 +5949,8 @@ projects:
   runs_on:
   - nextui
   - minui
-  devices: *id001
+  devices:
+  - brick
   added: '2026-12-01'
 - id: chronicle
   name: Chronicle
@@ -5944,7 +5959,9 @@ projects:
   repo: https://github.com/ronaxdevil/chronicle
   runs_on:
   - muos
-  devices: *id003
+  devices:
+  - brick
+  - smart-pro
   added: '2026-12-01'
 - id: gamescreentranslator
   name: GameScreenTranslator
@@ -5964,7 +5981,8 @@ projects:
   category: os
   repo: https://github.com/TheGammaSqueeze/GammaOSNext
   runs_on: []
-  devices: *id001
+  devices:
+  - brick
   note: Android distribution for handhelds with a GammaOS Nano release for the TrimUI Brick.
   added: '2026-12-01'
 - id: zero-kernel-source
@@ -5989,3 +6007,152 @@ projects:
   - brick-hammer
   note: Printable case that mounts a Teensy 4.1 running M8 Headless on the back of the Brick Hammer.
   added: '2026-12-01'
+- id: brick-tapedeck
+  name: Tape Deck
+  author: Clinteastman
+  category: music-play
+  repo: https://github.com/Clinteastman/brick-tapedeck
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  note: Cassette-deck style remote and player for a Music Assistant server, with the LEDs following the album art.
+    KNULLI port, tested on a Brick Pro.
+  added: '2026-12-03'
+- id: sonatabrick
+  name: SonataBrick
+  author: Shizzle904
+  category: music-play
+  repo: https://github.com/Shizzle904/SonataBrick
+  runs_on:
+  - stock
+  devices:
+  - brick
+  note: Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI. Stock OS; with
+    UsbAudioBrick installed it sends 32-bit audio at the file's own sample rate to a USB-C DAC.
+  added: '2026-12-03'
+- id: ockmtrkr
+  name: OCKM TRKR
+  author: OCKM-STUDIO
+  category: music-make
+  repo: https://github.com/OCKM-STUDIO/OCKMTRKR
+  runs_on:
+  - knulli
+  note: Beta tracker and sampler for the Mac and KNULLI handhelds with Mutable Instruments synths built in and USB MIDI
+    out with clock. Built for the Anbernic RG40XXV; the Brick is named as likely to work but untested.
+  added: '2026-12-03'
+- url: https://grosserd5.gumroad.com/l/axt
+  id: axt-slicer
+  name: AXT Drum Slicer
+  author: grosserd5
+  category: music-make
+  runs_on:
+  - knulli
+  devices:
+  - brick-pro
+  - brick
+  note: Drum slicer that cuts a loop, the microphone or a file into steps played like a sequencer, up to four tracks.
+    KNULLI on the Brick Pro (stick-free mode for the Brick); MIDI in, clock and Bluetooth MIDI, USB audio input.
+    Gumroad download, no public source.
+  links:
+    video: https://www.youtube.com/watch?v=qo2vE4zVqds
+  added: '2026-12-03'
+- id: nx-handheld-cn
+  name: NX Redux (Simplified Chinese)
+  author: chaochao0808
+  category: os
+  repo: https://github.com/chaochao0808/nx-handheld-CN
+  runs_on: []
+  devices: []
+  note: Fork of NX Redux that adds a Simplified Chinese interface through a lookup table at draw time.
+  added: '2026-12-03'
+- id: armn64-pak
+  name: Nintendo 64 (armN64)
+  author: Pobega
+  category: emulator
+  repo: https://github.com/Pobega/nextui-armn64-pak
+  runs_on:
+  - nextui
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  added: '2026-12-03'
+- id: nfshp2-aarch64
+  name: Need for Speed Hot Pursuit 2 (aarch64)
+  author: Ccalibur
+  category: port
+  repo: https://github.com/Ccalibur/NFSHP2-aarch64
+  runs_on:
+  - spruce
+  - portmaster
+  devices:
+  - brick
+  added: '2026-12-03'
+- id: splashbox
+  name: SplashBox
+  author: Companion-cube77
+  category: app
+  repo: https://github.com/Companion-cube77/trimui-physics-sim
+  runs_on:
+  - stock
+  - crossmix
+  - nextui
+  - minui
+  devices:
+  - smart-pro
+  added: '2026-12-03'
+- id: hexhaven
+  name: Hexhaven
+  author: imperfect-jade
+  category: port
+  repo: https://github.com/imperfect-jade/CG-Project
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  added: '2026-12-03'
+- id: parabrick3d
+  name: ParaBrick 3D
+  author: RanderDouble
+  category: port
+  repo: https://github.com/RanderDouble/ParaBrick3D
+  runs_on: []
+  devices:
+  - brick-pro
+  added: '2026-12-03'
+- id: stellarfishery
+  name: StellarFishery
+  author: everlastingfarewell
+  category: dev
+  repo: https://github.com/everlastingfarewell/StellarFishery
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: Student ocean-simulation project with a CPU-rendered handheld demo for the Brick Pro stock OS; its notes record
+    the PowerVR limits it ran into.
+  added: '2026-12-03'
+- id: d-trk
+  name: D-TRK
+  author: deemonoise
+  category: music-make
+  repo: https://github.com/deemonoise/D-TRK
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: 16-track tracker with its own synth engine, first built as ESP32/Teensy hardware; the Brick port runs on KNULLI,
+    opens the sound card through ALSA directly and can record from the built-in microphone.
+  added: '2026-12-03'
+- id: powertunerbrick
+  name: PowerTunerBrick
+  author: Shizzle904
+  category: app
+  repo: https://github.com/Shizzle904/PowerTunerBrick
+  runs_on:
+  - stock
+  devices:
+  - brick
+  added: '2026-12-03'

@@ -27,5 +27,11 @@ Notes:
 - **NextUI switches the CPU governor to `performance`** before any pak and resets it after; tools that do not need
   it should call `governor.sh powersave` or `auto` {nextui-paks}.
 - **Root everywhere**: apps can write sysfs, use `SCHED_FIFO` and `mlockall` `[hw]` {tbr-hw}.
+- **Stock OS has no CA certificates** in `/etc/ssl/certs`, so TLS clients fail unless the app brings its own
+  `cacert.pem` `[doc]` {tailscalebrick}. Boot scripts placed in `/mnt/SDCARD/System/starts/` run at startup
+  `[doc]` {tailscalebrick} {usbaudiobrick}.
+- **Screen off on the stock OS**: one app turns the display off with an ioctl on `/dev/disp` rather than through
+  the framebuffer `[doc]` {kikoerubrick}.
+- **Brick Pro (TG4040) internal storage**: `/mnt/UDISK`, mounted as ext4 `[hw]` {stellarfishery}.
 - **KNULLI on the Brick Pro**: as of November 2026 one developer reports that KNULLI's public Brick image shows
   white stripes on the Brick Pro's screen, so their M8 client targets the stock OS instead `[doc]` {m8c-brickpro-stock}.

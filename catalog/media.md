@@ -2,23 +2,23 @@
 
 Video, TV, readers, galleries.
 
-23 entries, generated 2026-12-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+23 entries, generated 2026-12-03 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Gallery Pak](https://github.com/josegonzalez/minui-gallery-pak) | josegonzalez | A MinUI app that starts a viewing Gallery for your Screenshots | NextUI, MinUI | 0.5.0 | 2026-09-27 | MIT (scripts) |
 | [Immich Sync](https://github.com/amn-96/nextui-immich-screenshot-sync) | amn-96 | Immich viewer and screenshot sync utility NextUI pak. | NextUI, muOS | v1.3.0 | 2026-10-29 | MIT |
 | [JellyfinBrick](https://github.com/Shizzle904/JellyfinBrick) | Shizzle904 | Native C99 + SDL2 + GLES2 Jellyfin video & offline client for Trimui Brick (Stock OS) | Stock OS | v1.2.0 | 2026-11-28 | GPL-3.0 |
-| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding | NextUI | v1.2.0 | 2026-11-26 | MIT |
+| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding | NextUI | v1.3.0 | 2026-12-02 | MIT |
 | [MPV for Trimui Brick](https://github.com/gabrie/MPV-for-Trimui-Brick) | gabrie | Standalone video Player supports DLNA for Trimui Brick original system | CrossMix, Stock OS | v1.0 | 2026-10-27 | GPL-3.0 |
 | [NXT Retro BookNest](https://github.com/SpringThong/NXT-Retro-BookNest) | SpringThong |  | - | v1.4 | 2026-11-01 | no licence (no source) |
-| [NXT Retro Tube](https://github.com/SpringThong/NXT-Retro-Tube) | SpringThong |  | - | v2.8.5 | 2026-11-26 | no licence |
+| [NXT Retro Tube](https://github.com/SpringThong/NXT-Retro-Tube) | SpringThong |  | - | v2.8.6 | 2026-11-26 | no licence |
 | [pocketplex](https://github.com/sleepdebt/pocketplex) | sleepdebt | Lightweight text-first Plex client for Linux retro handhelds | - | - | 2026-10-28 | no licence |
 | [SDLReader](https://github.com/Helaas/SDLReader-brick) | Helaas | A cross-platform document reader for PDF, CBZ, CBR, MOBI and EPUB files, built with SDL2 and MuPDF, supporting embedded devices like Trimui Brick and desktop platforms. | NextUI | v2.5.3 | 2026-11-04 | AGPL-3.0 |
 | [TIKTOK TRIMUI BRICK PRO   CAC LOAI MULTI FW Stock OS .... ](https://github.com/cau2abcnb-rgb/TIKTOK-TRIMUI-BRICK-PRO---CAC-LOAI-MULTI-FW-Stock-OS-....-) | cau2abcnb-rgb | APP XEM TIKTOK CHUẨN -CHUẢN STOCK OS - OS MIX - CROSSMIX - NEXUI - CHO A E HƯỞNG THU | CrossMix, Stock OS | TIKOTK | 2026-11-18 | no licence (no source) |
 | [trimui port](https://github.com/dragonflylee/trimui-port) | dragonflylee | port wiliwili to trimui/knulli | KNULLI | tg5040 | 2026-11-22 | no licence |
 | [TubeHero](https://github.com/CreatonDevelopment/TubeHero) | CreatonDevelopment | A fast, optimized YouTube client for retro gaming handhelds | Stock OS, NextUI, NX Redux, spruce | v0.8.0 | 2026-11-24 | no licence (no source) |
-| [Tuner](https://github.com/evolver79/nextui-tuner-pak) | evolver79 | Free TV for NextUI on the TrimUI Brick and Smart Pro: Pluto TV, Samsung TV Plus, iptv-org and your own M3U and Xtream playlists, with a TV guide and hardware decoding | NextUI | v1.7.0 | 2026-11-29 | MIT |
+| [Tuner](https://github.com/evolver79/nextui-tuner-pak) | evolver79 | Free TV for NextUI on the TrimUI Brick and Smart Pro: Pluto TV, Samsung TV Plus, iptv-org and your own M3U and Xtream playlists, with a TV guide and hardware decoding | NextUI | v1.8.0 | 2026-12-02 | MIT |
 | [UAPlay](https://github.com/famiclone/UAPlay-trimui) | famiclone | Україномовний відеокаталог фільмів, серіалів, мультфільмів та аніме (SDL2 + libmpv) | NextUI | 0.5.1 | 2026-11-16 | no licence |
 | [wiliwili nextui](https://github.com/4fuu/wiliwili-nextui) | 4fuu | wiliwili (Bilibili client) adapted for NextUI on TrimUI Brick Pro / tg5040. Fork of xfangfang/wiliwili v1.6.0 (GPLv3). | NextUI | nextui-tg5040-v1.6.1 | 2026-11-22 | GPL-3.0 |
 | [ytc](https://github.com/christopher-roelofs/ytc) | christopher-roelofs | An anonymous/unauthenticated YouTube client | - | hwdec-v1 | 2026-10-27 | other |

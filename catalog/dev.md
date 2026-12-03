@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-53 entries, generated 2026-12-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+54 entries, generated 2026-12-03 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-11-12 | MIT |
 | [Developer](https://github.com/josegonzalez/minui-developer-pak) | josegonzalez | A MinUi app that keeps the screen awake for development purposes. | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [diatom](https://github.com/ericreinsmidt/diatom) | ericreinsmidt | Minimal libretro frontend for ~1 GB ARM handhelds, driven over a Unix socket; the emulator behind TortOS. | - | tortos-v2.0.0 | 2026-11-30 | MPL-2.0 |
-| [Dot UI](https://github.com/evolver79/nextui-dotui) | evolver79 | Dot, the shared C/SDL2 UI of the Kino, Musicdisk, Tuner and Speed paks. | - | - | 2026-11-26 | MIT |
+| [Dot UI](https://github.com/evolver79/nextui-dotui) | evolver79 | Dot, the shared C/SDL2 UI of the Kino, Musicdisk, Tuner and Speed paks. | - | - | 2026-12-02 | MIT |
 | [gptokeyb2](https://github.com/PortsMaster/gptokeyb2) | PortsMaster | GamePad TO Key Board v2 | - | 2026.10.05-1355 | 2026-10-05 | GPL-2.0 |
 | [Handkit](https://github.com/code-beans/handkit) | code-beans | Developer kit for native SDL3 apps: pinned Zig/Clang toolchain (glibc 2.33), PowerVR/Mali backends, helper library, .pak packaging. Tested on the Brick Pro with NextUI. | - | v0.4.0 | 2026-11-15 | MIT |
 | [inkcell](https://github.com/mcereal/inkcell) | mcereal | C17 UI toolkit for d-pad-first small screens, drawing to a framebuffer or a desktop window. | - | - | 2026-11-30 | MIT |
@@ -32,13 +32,14 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [minui presenter](https://github.com/josegonzalez/minui-presenter) | josegonzalez | Message and presentation screens for shell-based paks. | - | 0.14.0 | 2026-10-23 | MIT |
 | [minui progress](https://github.com/mikecosentino/minui-progress) | mikecosentino | A real progress bar for MinUI and NextUI paks, driven from a file | - | - | 2026-10-12 | MIT |
 | [MinUI Zero kernel source](https://github.com/Zero-Labs-CFW/zero-kernel-source) | Zero-Labs-CFW | GPL source of the Linux 4.9 kernel that MinUI Zero ships, with patches, config and build scripts. | - | ship10 | 2026-11-25 | GPL-2.0 (no source) |
-| [N64Bench](https://github.com/Pobega/nextui-n64-bench-pak) | Pobega | Automated Nintendo 64 benchmark Tool Pak for NextUI (tg5040, tg5050, h700) | - | 0.1.1 | 2026-11-29 | GPL-2.0 |
+| [N64Bench](https://github.com/Pobega/nextui-n64-bench-pak) | Pobega | Automated Nintendo 64 benchmark Tool Pak for NextUI (tg5040, tg5050, h700) | - | 0.3.0 | 2026-12-02 | GPL-2.0 |
 | [NextUI minput forked](https://github.com/GERALTdTATUI/NextUI-minput-forked) | GERALTdTATUI | Custom version of NextUI's native input monitor (aka NextUI hardware tester) that enables Joystick monitoring on Trimui Smart PRO | - | V1.0 | 2026-11-08 | other |
 | [nextui-app-sdk](https://github.com/4fuu/nextui-app-sdk) | 4fuu | Framework-agnostic app integration SDK for NextUI: app<->system cooperation contract (HOME overlay hosting, volume/brightness HUD, sleep/wake handshake, battery/status) over the devserv protocol. Independent of Apostrophe/borealis. | - | - | 2026-11-19 | MIT |
 | [plastron](https://github.com/ericreinsmidt/plastron) | ericreinsmidt | a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2 | - | brick-linux-4.9.191-base | 2026-12-01 | GPL-3.0 |
 | [PocketLAB](https://github.com/saivishnu2299/pocketlab) | saivishnu2299 | Create mini apps for your Brick Pro with your coding agent. | - | v1.1.0 | 2026-11-30 | MIT |
 | [Report](https://github.com/josegonzalez/minui-report-pak) | josegonzalez | A MinUI app that generates a report on the device for development purposes | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [Restart ADB](https://github.com/Pobega/adbd-restart-pak) | Pobega | NextUI tool pak that brings adb back on Anbernic H700 devices running BaseOS, without a reboot | - | v0.1.1 | 2026-10-16 | MIT (scripts) |
+| [StellarFishery](https://github.com/everlastingfarewell/StellarFishery) | everlastingfarewell | Student ocean-simulation project with a CPU-rendered handheld demo for the Brick Pro stock OS; its notes record the PowerVR limits it ran into. | Stock OS | - | 2026-11-27 | Apache-2.0 |
 | [trimui brick cartridge assets](https://github.com/jkingston/trimui-brick-cartridge-assets) | jkingston | Production cartridge and optical-disc assets for TrimUI Brick firmware | - | v0.2.2 | 2026-11-05 | MIT |
 | [TrimUI Brick emulator](https://github.com/imrmnabil/trimui-brick-emu) | imrmnabil | Runs the Brick's stock system on a Linux PC, for testing without the device. | - | v0.1.1 | 2026-11-11 | GPL-2.0 |
 | [TrimUI Brick resources (audio apps)](https://github.com/sydilaxe/Trimui-Brick-Resources) | sydilaxe | Hardware notes for audio apps on Brick, Hammer and Brick Pro: audio path, buffers, USB audio/MIDI, LEDs, input, sysfs paths, with confidence tags and drop-in C code. | - | - | 2026-11-15 | no licence |
