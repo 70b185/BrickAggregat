@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-32 entries, generated 2026-12-03 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+32 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Music, radio, podcast and audiobook players.
 | [Rockbox Classic Revival](https://github.com/sharuru3501/rockbox-classic-revival-brick) | sharuru3501 | Rockbox + Classic Revival theme optimised for the TrimUI Brick (Knulli): 640x480, CJK fonts, perspective cover art | KNULLI, PortMaster | - | 2026-10-25 | other |
 | [SonataBrick](https://github.com/Shizzle904/SonataBrick) | Shizzle904 | Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI. Stock OS; with UsbAudioBrick installed it sends 32-bit audio at the file's own sample rate to a USB-C DAC. | Stock OS | v1.1.3 | 2026-12-04 | GPL-3.0 |
 | [StoryBoy](https://github.com/abhi5794/StoryBoy) | abhi5794 | Audiobook player for SBC game consoles like the Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TRIMUI Brick/Hammer, and TRIMUI Smart Pro/S | NextUI, spruce | - | 2026-11-08 | GPL-3.0 |
-| [Tape Deck](https://github.com/Clinteastman/brick-tapedeck) | Clinteastman | Cassette-deck style remote and player for a Music Assistant server, with the LEDs following the album art. KNULLI port, tested on a Brick Pro. | KNULLI | v1.0.1 | 2026-12-03 | MIT |
+| [Tape Deck](https://github.com/Clinteastman/brick-tapedeck) | Clinteastman | Cassette-deck style remote and player for a Music Assistant server, with the LEDs following the album art. KNULLI port, tested on a Brick Pro. | KNULLI | v1.1.0 | 2026-12-03 | MIT |
 | [Trimpod Classic](https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak) | tyrannotorus | iPod Classic style player with MilkDrop visualisations; USB-C and Bluetooth audio. | NextUI | v1.0.16 | 2026-11-24 | no licence |
 | [TrimUI Music Player & Scrobbler](https://github.com/ExpandedPlum/trimui-brick-music-player-with-scrobbling-pak) | ExpandedPlum | A TrimUI Brick app wrapping the built-in Music Player app for MinUI - Trying to add LastFM scrobbling | NextUI, MinUI | 0.4.2 | 2026-10-11 | MIT (scripts) |
 | [Truepod](https://github.com/duyquang6/truepod) | duyquang6 | Bit-perfect hi-res player for the Brick Pro (tested to 88.2 kHz). | spruce, Stock OS | v2026.10.03 | 2026-10-03 | other (no source) |

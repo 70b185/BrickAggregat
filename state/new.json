@@ -1,5 +1,99 @@
 [
  {
+  "url": "https://github.com/kal558/newvegas-smart-pro",
+  "title": "kal558/newvegas-smart-pro",
+  "desc": "Fallout: New Vegas running natively on the TrimUI Smart Pro, from your own copy of the game (a port of New Vitas)",
+  "date": "2026-12-04",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/henrim3/samplerboy",
+  "title": "henrim3/samplerboy",
+  "desc": "",
+  "date": "2026-12-04",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/websanya/muos-neoretro",
+  "title": "websanya/muos-neoretro",
+  "desc": "NeoRetro Dark & Light — multi-resolution showcase theme (5 screens) & smart on-device Companion Pack for muOS Andromeda 2606.0+.",
+  "date": "2026-12-04",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "topic:trimui",
+   "topic:trimui-brick"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=8l3Vie5VBo4",
+  "title": "Gaming Handheld Beat Making is a REAL THING! TrimUI Brick Pro",
+  "desc": "channel Ave Mcree",
+  "date": "2026-12-04",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick synth"
+  ]
+ },
+ {
+  "url": "https://github.com/brittonr/trimui-brick-nixos",
+  "title": "brittonr/trimui-brick-nixos",
+  "desc": "",
+  "date": "2026-12-03",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/laomou/MRG-Player",
+  "title": "laomou/MRG-Player",
+  "desc": "MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive.",
+  "date": "2026-12-03",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "topic:trimui",
+   "topic:trimui-brick"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-BrickTok",
+  "title": "SpringThong/NXT-Retro-BrickTok",
+  "desc": "",
+  "date": "2026-12-03",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-GamePad",
+  "title": "SpringThong/NXT-Retro-GamePad",
+  "desc": "",
+  "date": "2026-12-03",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
   "url": "https://github.com/SpringThong/NXT-Retro-Desk",
   "title": "SpringThong/NXT-Retro-Desk",
   "desc": "",
@@ -19,6 +113,17 @@
   "links": [],
   "found_by": [
    "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/quanganhn/retro-chiaki",
+  "title": "quanganhn/retro-chiaki",
+  "desc": "PS4 / PS5 / PS5 Pro Remote Play client for Anbernic devices on H700 chip. Tested on RG34XXSP (720×480) but should work on 640x480 either, packaged for muOS and PortMaster. KNULLI compatibility hasn't been tested yet. ",
+  "date": "2026-12-03",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "knulli (forks)"
   ]
  }
 ]

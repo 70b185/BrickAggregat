@@ -1485,5 +1485,185 @@
   "id": "pocket-rocket",
   "what": "release",
   "detail": "ota-20261203135514-2026.12.03.135514"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pakman",
+  "what": "commits",
+  "detail": "last commit 2026-12-03"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204001426"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204022630"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204112136"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "nx-redux-docs",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "ozma",
+  "what": "release",
+  "detail": "v0.9.6"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "mosaik-cfw",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "internal",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "spruceos",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "portmaster-gui",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.8.3"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "brick-parts-0.8.3"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.8.3-android.1"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-tunnel",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-controller",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.1-smartpro.start.1"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.1-smartpro.start.2"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.1-smartpro.start.3"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jawaka",
+  "what": "commits",
+  "detail": "last commit 2026-12-03"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "retroshelf",
+  "what": "release",
+  "detail": "v0.8.2"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "weather-pak",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "am2arm",
+  "what": "release",
+  "detail": "v1.6.4"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-115"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-123"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261203224500-2026.12.03.224500"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.17"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.18"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.19"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "nxpatch-brick-pro",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "brick-tapedeck",
+  "what": "release",
+  "detail": "v1.1.0"
  }
 ]

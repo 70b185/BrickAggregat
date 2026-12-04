@@ -1,5 +1,119 @@
 [
  {
+  "date": "2026-12-04",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.1-smartpro.start.1"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.1-smartpro.start.2"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.1-smartpro.start.3"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "retroshelf",
+  "what": "release",
+  "detail": "v0.8.2"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.8.3"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "brick-parts-0.8.3"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.8.3-android.1"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261203224500-2026.12.03.224500"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "ozma",
+  "what": "release",
+  "detail": "v0.9.6"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204001426"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204022630"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204112136"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.17"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.18"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.19"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "brick-tapedeck",
+  "what": "release",
+  "detail": "v1.1.0"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-115"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-123"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "am2arm",
+  "what": "release",
+  "detail": "v1.6.4"
+ },
+ {
   "date": "2026-12-03",
   "id": "zyperos",
   "what": "release",
@@ -1084,119 +1198,5 @@
   "id": "brickchord",
   "what": "release",
   "detail": "v0.5.1-portmaster"
- },
- {
-  "date": "2026-11-28",
-  "id": "brickchord",
-  "what": "release",
-  "detail": "v0.6.0"
- },
- {
-  "date": "2026-11-28",
-  "id": "brickchord",
-  "what": "release",
-  "detail": "v0.7.0"
- },
- {
-  "date": "2026-11-28",
-  "id": "brick-controller",
-  "what": "release",
-  "detail": "v1.2.0"
- },
- {
-  "date": "2026-11-28",
-  "id": "boombrick-b-side",
-  "what": "release",
-  "detail": "v0.7.7"
- },
- {
-  "date": "2026-11-28",
-  "id": "boombrick-b-side",
-  "what": "release",
-  "detail": "v0.7.8"
- },
- {
-  "date": "2026-11-28",
-  "id": "boombrick-b-side",
-  "what": "release",
-  "detail": "v0.7.9"
- },
- {
-  "date": "2026-11-28",
-  "id": "argon",
-  "what": "release",
-  "detail": "ds-pre-v4"
- },
- {
-  "date": "2026-11-28",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-56"
- },
- {
-  "date": "2026-11-28",
-  "id": "am2arm",
-  "what": "release",
-  "detail": "v1.6.3-launcher-beta.1"
- },
- {
-  "date": "2026-11-25",
-  "id": "woof-nextui",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-11-25",
-  "id": "uipod",
-  "what": "release",
-  "detail": "v0.9.1"
- },
- {
-  "date": "2026-11-25",
-  "id": "uipod",
-  "what": "release",
-  "detail": "v0.9.2"
- },
- {
-  "date": "2026-11-25",
-  "id": "uipod",
-  "what": "release",
-  "detail": "v0.10.0"
- },
- {
-  "date": "2026-11-25",
-  "id": "twill-studio",
-  "what": "release",
-  "detail": "v0.7.1"
- },
- {
-  "date": "2026-11-25",
-  "id": "trimui-brick-kernel",
-  "what": "back online",
-  "detail": ""
- },
- {
-  "date": "2026-11-25",
-  "id": "trimpod-classic",
-  "what": "release",
-  "detail": "pak.json v1.0.16"
- },
- {
-  "date": "2026-11-25",
-  "id": "retroshelf",
-  "what": "release",
-  "detail": "v0.7.0"
- },
- {
-  "date": "2026-11-25",
-  "id": "retroshelf",
-  "what": "release",
-  "detail": "v0.7.1"
- },
- {
-  "date": "2026-11-25",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "brick-parts-0.7.1"
  }
 ]

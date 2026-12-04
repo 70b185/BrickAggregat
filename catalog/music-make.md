@@ -2,11 +2,11 @@
 
 Instruments, trackers, sequencers, samplers, effects and M8 clients.
 
-65 entries, generated 2026-12-03 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+65 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Amalthea](https://github.com/nzimas/amalthea) | nzimas | Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines. | - | build-113 | 2026-12-03 | GPL-3.0 |
+| [Amalthea](https://github.com/nzimas/amalthea) | nzimas | Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines. | - | build-123 | 2026-12-04 | GPL-3.0 |
 | [AudreyBrick](https://github.com/KhasMek/AudreyBrick) | KhasMek | Unofficial port of the Audrey II feedback synthesiser; input from file, built-in mic or USB audio interface. KNULLI. | KNULLI | 2026.11.1 | 2026-11-24 | MIT |
 | [brickchord](https://github.com/michaeltietjen/brickchord) | michaeltietjen | Chord machine in the style of the HiChord: chords, virtual-analog synth, strums, arps and drums. Bricklab is its groovebox edition with drum pads and song mode. KNULLI on Brick and Brick Pro. | KNULLI | v0.7.0 | 2026-11-30 | MIT |
 | [BrickPad](https://github.com/obhateion/brickpad) | obhateion | Real-time sampler, synth and clip sequencer for the Brick on KNULLI, played with the d-pad and buttons. | KNULLI | v2.0-alpha.1 | 2026-11-20 | other |
@@ -23,7 +23,7 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [Dronage Terminal](https://github.com/boorch/dronage-terminal-pak) | boorch | Drone instrument, NextUI port of Dronage Terminal. | NextUI | v3.5.1 | 2026-11-26 | no licence (no source) |
 | [Dronage Zero](https://github.com/boorch/dronage-zero-pak) | boorch | Ambient drone workstation with large-text views; shares its project format with Dronage Terminal. NextUI. | NextUI | v3.5.1 | 2026-11-26 | no licence (no source) |
 | [EUCLIDTRACK](https://github.com/boorch/euclidtrack-pak) | boorch | Four-track euclidean sequencer, each track with its own synth voice and effects. NextUI pak. | NextUI | v2.4.0 | 2026-12-02 | no licence (no source) |
-| [FEZ](https://github.com/jonphilpott/fez) | jonphilpott | Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop. | NextUI, MinUI, Stock OS, KNULLI | v0.5.13 | 2026-12-02 | MIT |
+| [FEZ](https://github.com/jonphilpott/fez) | jonphilpott | Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop. | NextUI, MinUI, Stock OS, KNULLI | v0.5.19 | 2026-12-03 | MIT |
 | [GrainBrick](https://github.com/ETRNLIAM/GrainBrick) | ETRNLIAM | Granular ambient instrument with a physical-modelling resonator (ORBIX), live input mode and MIDI learn/clock. Developed on the original Brick with KNULLI. | KNULLI | v2.0.0-beta.2 | 2026-11-17 | no licence (no source) |
 | [HI5](https://github.com/sydilaxe/Trimui-Hi5-dev) | sydilaxe | HI5 drum/groove app with clock out, Wi-Fi tempo sync between units and USB MIDI clock. muOS. | muOS | v0.7.0 | 2026-11-15 | MIT |
 | [Jaffedrone](https://github.com/sydilaxe/Trimui-Jaffedrone-dev) | sydilaxe | Five-string drone instrument. muOS on Brick, Hammer and Brick Pro. | muOS | v0.8.1 | 2026-11-20 | no licence |
@@ -38,10 +38,10 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [mgba-midisync](https://github.com/Ayagi3678/mgba-midisync) | Ayagi3678 | mGBA libretro fork that syncs LSDj and FMS to USB MIDI clock through the link port. | NextUI, KNULLI | v0.1.6 | 2026-10-09 | MPL-2.0 |
 | [Mutable Dreams (handheld)](https://github.com/kidbee85-beep/mutable-dreams-handheld) | kidbee85-beep | Generative 'garden of sound' with Mutable Instruments based voices; handheld spin-off of Mutable Dreams for the FM-1. | KNULLI | v1.7.0-rc1-gkd350hultra | 2026-11-27 | GPL-3.0 |
 | [OCKM TRKR](https://github.com/OCKM-STUDIO/OCKMTRKR) | OCKM-STUDIO | Beta tracker and sampler for the Mac and KNULLI handhelds with Mutable Instruments synths built in and USB MIDI out with clock. Built for the Anbernic RG40XXV; the Brick is named as likely to work but untested. | KNULLI | - | 2026-12-01 | MIT |
-| [OZMA](https://github.com/Manticorees/OZMA) | Manticorees | Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for Brick firmwares and other handhelds. | NextUI, MinUI, KNULLI, muOS, CrossMix, spruce, Stock OS | v0.9.5 | 2026-11-25 | no licence (no source) |
+| [OZMA](https://github.com/Manticorees/OZMA) | Manticorees | Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for Brick firmwares and other handhelds. | NextUI, MinUI, KNULLI, muOS, CrossMix, spruce, Stock OS | v0.9.6 | 2026-12-04 | no licence (no source) |
 | [picoTracker Advance (TrimUI)](https://github.com/Jarodwr/picotracker-advance-trimui) | Jarodwr | picoTracker Advance firmware run through a thin SDL wrapper. Smart Pro on NextUI (tg5040). | NextUI | v0.1.0 | 2026-11-18 | GPL-3.0 |
 | [Pocket Euclidean](https://github.com/ijnekenamay/PocketEuclidean) | ijnekenamay | C++17 groovebox: eight-track euclidean sequencer, WAV sampler and swappable synth voices, for desktops and handhelds. Early, unfinished. | - | v0.3.0 | 2026-11-01 | no licence |
-| [Pocket Rocket](https://github.com/ZootedandRebooted/Pocket-Rocket) | ZootedandRebooted | Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and docs, not the source. | KNULLI | ota-20261203135514-2026.12.03.135514 | 2026-12-02 | no licence (no source) |
+| [Pocket Rocket](https://github.com/ZootedandRebooted/Pocket-Rocket) | ZootedandRebooted | Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and docs, not the source. | KNULLI | ota-20261203224500-2026.12.03.224500 | 2026-12-02 | no licence (no source) |
 | [pocketpads](https://github.com/prone/pocketpads) | prone | 16-pad sample sequencer with MIDI via the ALSA sequencer. Written for the Smart Pro on KNULLI (same platform as the Brick). | KNULLI | v0.5 | 2026-11-26 | MIT |
 | [PocketTracker](https://github.com/vandaltwist/pockettracker) | vandaltwist | Tracker inspired by the M8 and LGPT, for TrimUI handhelds. | - | - | 2026-11-06 | GPL-3.0 |
 | [PolyBrik](https://github.com/boorch/polybrik-public) | boorch | Polyend Tracker Community Edition running on the Brick and Brick Pro under NextUI. No MIDI, USB audio or audio input yet. | NextUI | v1.0.0 | 2026-11-05 | MIT |

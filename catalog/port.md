@@ -2,12 +2,12 @@
 
 PortMaster, ports and original games.
 
-41 entries, generated 2026-12-03 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+41 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [0rbe](https://github.com/mandresve/0rbe) | mandresve | 0RBE is an original orbital chain shooter for the Trimui Brick / Brick Pro | NextUI, MinUI, NX Redux, PortMaster | - | 2026-11-24 | no licence (no source) |
-| [AM2ARM](https://github.com/PatchDev-AM2ARM/AM2ARM) | PatchDev-AM2ARM | AM2ARM — The unified AM2R launcher for Android and Linux. | - | v1.6.3-launcher-beta.1 | 2026-11-25 | MIT |
+| [AM2ARM](https://github.com/PatchDev-AM2ARM/AM2ARM) | PatchDev-AM2ARM | AM2ARM — The unified AM2R launcher for Android and Linux. | - | v1.6.4 | 2026-12-03 | MIT |
 | [AXIOM // FOLD](https://github.com/Gvrzizo/axiomfold) | Gvrzizo |  | Stock OS | - | 2026-11-26 | no licence |
 | [Crossmix Puzzle Arcade](https://github.com/Hatdagger/Crossmix-Puzzle-Arcade) | Hatdagger |  | CrossMix | v0.10.0 | 2026-11-23 | no licence |
 | [Cuphead for NextUI](https://github.com/nightmoon-kill/portmaster-cuphead-For-NextUI) | nightmoon-kill | Cuphead (and The Delicious Last Course) for PortMaster handhelds. Bring your own GOG macOS copy; the port converts it on the handheld. No game files included. | NextUI, PortMaster | nextui-2026.10.31 | 2026-10-31 | MIT |
@@ -24,7 +24,7 @@ PortMaster, ports and original games.
 | [OpenRCT2 Pocket](https://github.com/keewhi/openrct2-pocket) | keewhi | RollerCoaster Tycoon 2 rebuilt to play like a handheld game. A controller-first OpenRCT2 build for Linux and Android devices. | - | brick-explorer-proof1 | 2026-11-25 | GPL-3.0 |
 | [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble |  | - | - | 2026-11-30 | no licence |
 | [Portmaster](https://github.com/ben16w/minui-portmaster) | ben16w | A PortMaster Emu Pack for MinUI and NextUI that includes everything needed out of the box, no additional software required. | NextUI, MinUI, PortMaster | 2.15.0 | 2026-11-25 | MIT |
-| [PortMaster](https://github.com/PortsMaster/PortMaster-GUI) | PortsMaster | PortMaster: installs and launches game ports on most firmwares, the Brick's included. | PortMaster | 2026.11.17-0700 | 2026-12-02 | MIT |
+| [PortMaster](https://github.com/PortsMaster/PortMaster-GUI) | PortsMaster | PortMaster: installs and launches game ports on most firmwares, the Brick's included. | PortMaster | 2026.11.17-0700 | 2026-12-04 | MIT |
 | [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-11-28_2050 | 2026-12-01 | MIT |
 | [Ports and Free Games (spruceOS)](https://github.com/spruceUI/Ports-and-Free-Games) | spruceUI | Free Games and Apps for spruceOS | spruce | test7 | 2026-10-24 | no licence |
 | [redemption liar](https://github.com/gopherbone/redemption-liar) | gopherbone | Run your own retail copy of Redemption: Liar (GP2X Wiz) on a Mortar TrimUI Brick. No game data included. | - | - | 2026-11-02 | GPL-2.0 |
