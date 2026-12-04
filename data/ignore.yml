@@ -487,7 +487,7 @@ ignore:
 - url: https://www.youtube.com/watch?v=qo2vE4zVqds
   reason: video of AXT Slicer (listed by its Gumroad page)
 - repo: https://github.com/kal558/newvegas-smart-pro
-  reason: Smart Pro only (a PS Vita port of Fallout: New Vegas)
+  reason: Smart Pro only (a PS Vita port of Fallout New Vegas)
 - repo: https://github.com/JuggyMcNutty/deusex-launcher
   reason: Smart Pro only, launcher for another project
 - repo: https://github.com/kida7/apk-store

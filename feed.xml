@@ -27,6 +27,27 @@
     <summary>A fast, light firmware for the GKD Pixel 2 that plays your whole retro library: forty systems, PortMaster ports, and your music, audiobooks and videos.</summary>
   </entry>
   <entry>
+    <title>TrimFX: release v0.5.0</title>
+    <link href="https://github.com/sydilaxe/Trimui-Trimfx-dev"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-trimui-trimfx-release-v0.5.0</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Multi-effects engine with USB audio in/out, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro.</summary>
+  </entry>
+  <entry>
+    <title>NixOS on the TrimUI Brick: new in the index</title>
+    <link href="https://github.com/brittonr/trimui-brick-nixos"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-trimui-brick-nixos-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering.</summary>
+  </entry>
+  <entry>
+    <title>Samplerboy: new in the index</title>
+    <link href="https://github.com/henrim3/samplerboy"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-samplerboy-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Early SDL3 starting point for a Brick sampler: WAV soundmaker with chopping; sequencer and mixer pages are placeholders.</summary>
+  </entry>
+  <entry>
     <title>retroshelf tracker: release v0.8.2</title>
     <link href="https://github.com/retroshelf-org/linux"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-04-retroshelf-release-v0.8.2</id>
@@ -69,6 +90,69 @@
     <summary>Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for Brick firmwares and other handhelds.</summary>
   </entry>
   <entry>
+    <title>NXT Retro Music: new in the index</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-Music"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-nxt-retro-music-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only.</summary>
+  </entry>
+  <entry>
+    <title>NXT Retro GamePad: new in the index</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-GamePad"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-nxt-retro-gamepad-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>NXT Retro Desk: new in the index</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-Desk"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-nxt-retro-desk-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>NXT Retro BrickTok: new in the index</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-BrickTok"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-nxt-retro-bricktok-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>NX Redux Patch (Russian): release v1.2</title>
+    <link href="https://github.com/byMr712/NXPatch-TrimuiBrickPro"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-nxpatch-brick-pro-release-v1.2</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Патч NX Redux на портативную консоль Trimui Brick Pro, расширяющий прошивку.</summary>
+  </entry>
+  <entry>
+    <title>Netplay: release v1.3.0</title>
+    <link href="https://github.com/bmpriest/retro-netplay"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-netplay-release-v1.3.0</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Rewritten Netplay.pak to avoid drop-in patches, working with shims and stubs</summary>
+  </entry>
+  <entry>
+    <title>Netplay: release v1.3.1</title>
+    <link href="https://github.com/bmpriest/retro-netplay"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-netplay-release-v1.3.1</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Rewritten Netplay.pak to avoid drop-in patches, working with shims and stubs</summary>
+  </entry>
+  <entry>
+    <title>NeoRetro: new in the index</title>
+    <link href="https://github.com/websanya/muos-neoretro"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-muos-neoretro-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>NeoRetro Dark &amp; Light — multi-resolution showcase theme (5 native resolutions) &amp; smart on-device Companion Pack for muOS Andromeda 2606.0+.</summary>
+  </entry>
+  <entry>
+    <title>MRG Player: new in the index</title>
+    <link href="https://github.com/laomou/MRG-Player"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-mrg-player-added-</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive.</summary>
+  </entry>
+  <entry>
     <title>JukaHubV2: release JukaHub-20261204001426</title>
     <link href="https://github.com/jukaLang/JukaHubV2"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204001426</id>
@@ -86,6 +170,20 @@
     <title>JukaHubV2: release JukaHub-20261204112136</title>
     <link href="https://github.com/jukaLang/JukaHubV2"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204112136</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
+    <title>JukaHubV2: release JukaHub-20261204163312</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204163312</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
+    <title>JukaHubV2: release JukaHub-20261204180309</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204180309</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
   </entry>
@@ -109,6 +207,20 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-04-fez-release-v0.5.19</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
+  </entry>
+  <entry>
+    <title>FEZ: release v0.5.20</title>
+    <link href="https://github.com/jonphilpott/fez"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-fez-release-v0.5.20</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
+  </entry>
+  <entry>
+    <title>ChooChooTracker: release v1.0.27-beta</title>
+    <link href="https://github.com/paiheulevrai/Choochootracker"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-choochootracker-release-v1.0.27-beta</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Multi-engine tracker that started as a ChipNomad fork: sound chips, synths, samples. NextUI pak.</summary>
   </entry>
   <entry>
     <title>Tape Deck: release v1.1.0</title>
@@ -312,117 +424,5 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-03-pocket-rocket-release-ota-20261202192849-2026.12.02.192849</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and docs, not the source.</summary>
-  </entry>
-  <entry>
-    <title>Pocket Rocket: release ota-20261203135514-2026.12.03.135514</title>
-    <link href="https://github.com/ZootedandRebooted/Pocket-Rocket"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-pocket-rocket-release-ota-20261203135514-2026.12.03.135514</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and docs, not the source.</summary>
-  </entry>
-  <entry>
-    <title>ParaBrick 3D: new in the index</title>
-    <link href="https://github.com/RanderDouble/ParaBrick3D"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-parabrick3d-added-</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>OCKM TRKR: new in the index</title>
-    <link href="https://github.com/OCKM-STUDIO/OCKMTRKR"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-ockmtrkr-added-</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Beta tracker and sampler for the Mac and KNULLI handhelds with Mutable Instruments synths built in and USB MIDI out with clock. Built for the Anbernic RG40XXV; the Brick is named as likely to work but untested.</summary>
-  </entry>
-  <entry>
-    <title>NXT Retro Tube: release v2.8.6</title>
-    <link href="https://github.com/SpringThong/NXT-Retro-Tube"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-nxt-retro-tube-release-v2.8.6</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>NX Redux (Simplified Chinese): new in the index</title>
-    <link href="https://github.com/chaochao0808/nx-handheld-CN"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-nx-handheld-cn-added-</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Fork of NX Redux that adds a Simplified Chinese interface through a lookup table at draw time.</summary>
-  </entry>
-  <entry>
-    <title>Need for Speed Hot Pursuit 2 (aarch64): new in the index</title>
-    <link href="https://github.com/Ccalibur/NFSHP2-aarch64"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-nfshp2-aarch64-added-</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Native 64-bit (aarch64) port of Need for Speed: Hot Pursuit 2 (PS2) for TrimUI Brick (Spruce OS) &amp; PortMaster handhelds</summary>
-  </entry>
-  <entry>
-    <title>N64Bench: release v0.2.0</title>
-    <link href="https://github.com/Pobega/nextui-n64-bench-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-n64bench-release-v0.2.0</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Automated Nintendo 64 benchmark Tool Pak for NextUI (tg5040, tg5050, h700)</summary>
-  </entry>
-  <entry>
-    <title>N64Bench: release v0.3.0</title>
-    <link href="https://github.com/Pobega/nextui-n64-bench-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-n64bench-release-v0.3.0</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Automated Nintendo 64 benchmark Tool Pak for NextUI (tg5040, tg5050, h700)</summary>
-  </entry>
-  <entry>
-    <title>Nintendo 64 (ParaLLEl N64): release v0.1.0-poc.5</title>
-    <link href="https://github.com/Pobega/nextui-parallel-n64-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-n64-parallel-release-v0.1.0-poc.5</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Nintendo 64 (ParaLLEl N64) GLES3 libretro pak for NextUI</summary>
-  </entry>
-  <entry>
-    <title>MinUI Zero: release cubexx-test-4</title>
-    <link href="https://github.com/Zero-Labs-CFW/MinUI-Zero"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-minui-zero-release-cubexx-test-4</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>MinUI Zero: Same simple MinUI. Tuned end to end.</summary>
-  </entry>
-  <entry>
-    <title>MinUI Zero: release cubexx-test-5</title>
-    <link href="https://github.com/Zero-Labs-CFW/MinUI-Zero"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-minui-zero-release-cubexx-test-5</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>MinUI Zero: Same simple MinUI. Tuned end to end.</summary>
-  </entry>
-  <entry>
-    <title>Kino – Video Player for SD Card and Jellyfin: release v1.3.0</title>
-    <link href="https://github.com/evolver79/nextui-kino-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-kino-video-player-for-sd-card-and-jellyfin-release-v1.3.0</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding</summary>
-  </entry>
-  <entry>
-    <title>KikoeruBrick: release v1.4.0</title>
-    <link href="https://github.com/Shizzle904/KikoeruBrick"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-kikoerubrick-release-v1.4.0</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.</summary>
-  </entry>
-  <entry>
-    <title>KikoeruBrick: release v1.4.1</title>
-    <link href="https://github.com/Shizzle904/KikoeruBrick"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-kikoerubrick-release-v1.4.1</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.</summary>
-  </entry>
-  <entry>
-    <title>KikoeruBrick: release v1.4.2</title>
-    <link href="https://github.com/Shizzle904/KikoeruBrick"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-kikoerubrick-release-v1.4.2</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261202220349</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-03-jukahubv2-release-JukaHub-20261202220349</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
   </entry>
 </feed>

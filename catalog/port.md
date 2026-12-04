@@ -25,7 +25,7 @@ PortMaster, ports and original games.
 | [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble |  | - | - | 2026-11-30 | no licence |
 | [Portmaster](https://github.com/ben16w/minui-portmaster) | ben16w | A PortMaster Emu Pack for MinUI and NextUI that includes everything needed out of the box, no additional software required. | NextUI, MinUI, PortMaster | 2.15.0 | 2026-11-25 | MIT |
 | [PortMaster](https://github.com/PortsMaster/PortMaster-GUI) | PortsMaster | PortMaster: installs and launches game ports on most firmwares, the Brick's included. | PortMaster | 2026.11.17-0700 | 2026-12-04 | MIT |
-| [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-11-28_2050 | 2026-12-01 | MIT |
+| [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-11-28_2050 | 2026-12-04 | MIT |
 | [Ports and Free Games (spruceOS)](https://github.com/spruceUI/Ports-and-Free-Games) | spruceUI | Free Games and Apps for spruceOS | spruce | test7 | 2026-10-24 | no licence |
 | [redemption liar](https://github.com/gopherbone/redemption-liar) | gopherbone | Run your own retail copy of Redemption: Liar (GP2X Wiz) on a Mortar TrimUI Brick. No game data included. | - | - | 2026-11-02 | GPL-2.0 |
 | [RetroHero](https://github.com/CreatonDevelopment/RetroHero-App) | CreatonDevelopment |  | - | v0.9.2 | 2026-11-23 | no licence |
@@ -33,7 +33,7 @@ PortMaster, ports and original games.
 | [SlotGame PortMaster](https://github.com/byMr712/SlotGame-PortMaster) | byMr712 | Слоты, «21» (блэкджек), покер и рулетка - изначально созданы для поддержки в рамках PortMaster на консоли Trimui Brick (Pro). | PortMaster | - | 2026-11-14 | Apache-2.0 |
 | [Snake for TrimUI Brick](https://github.com/harmbasi/Snake-for-TrimUI-Brick) | harmbasi | Snake Game for the TrimUI Brick | - | - | 2026-11-05 | no licence |
 | [tianshujie 4.0 trimui brick port](https://github.com/iceman0220045901/tianshujie-4.0-trimui-brick-port) | iceman0220045901 | 天书劫4.0 原味强化版在 TrimUI Brick 的移植记录：fbdev 直写、缩放与遮罩、输入链路、BGM/音效、立绘固定框、内置攻略修复 | PortMaster | v1.0.0 | 2026-11-11 | MIT |
-| [Trimhack](https://github.com/sydilaxe/Trimui-Trimhack-dev) | sydilaxe |  | muOS | v0.2.0 | 2026-12-01 | no licence |
+| [Trimhack](https://github.com/sydilaxe/Trimui-Trimhack-dev) | sydilaxe |  | muOS | v0.2.0 | 2026-12-04 | no licence |
 | [trimui apps](https://github.com/jmjoy/trimui-apps) | jmjoy |  | - | - | 2026-10-14 | other |
 | [Trimui Brick calculator project](https://github.com/Strike-20123/Trimui-Brick-calculator-project) | Strike-20123 | Just a tiny project to create a functionable calculater GUI | - | - | 2026-09-21 | no licence |
 | [TrimUI Brick Ports](https://github.com/Hkattelu/TrimUI-Brick-Ports) | Hkattelu | TrimUI Brick ports, source code and community testing builds. | - | ddd-v0.1.6-test | 2026-11-26 | MIT |

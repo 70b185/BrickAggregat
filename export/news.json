@@ -19,6 +19,24 @@
  },
  {
   "date": "2026-12-04",
+  "id": "trimui-trimfx",
+  "what": "release",
+  "detail": "v0.5.0"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "trimui-brick-nixos",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "id": "samplerboy",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
   "id": "retroshelf",
   "what": "release",
   "detail": "v0.8.2"
@@ -55,6 +73,60 @@
  },
  {
   "date": "2026-12-04",
+  "id": "nxt-retro-music",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "id": "nxt-retro-gamepad",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "id": "nxt-retro-desk",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "id": "nxt-retro-bricktok",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "id": "nxpatch-brick-pro",
+  "what": "release",
+  "detail": "v1.2"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "netplay",
+  "what": "release",
+  "detail": "v1.3.0"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "netplay",
+  "what": "release",
+  "detail": "v1.3.1"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "muos-neoretro",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "id": "mrg-player",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
   "id": "jukahubv2",
   "what": "release",
   "detail": "JukaHub-20261204001426"
@@ -73,6 +145,18 @@
  },
  {
   "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204163312"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204180309"
+ },
+ {
+  "date": "2026-12-04",
   "id": "fez",
   "what": "release",
   "detail": "v0.5.17"
@@ -88,6 +172,18 @@
   "id": "fez",
   "what": "release",
   "detail": "v0.5.19"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.20"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "choochootracker",
+  "what": "release",
+  "detail": "v1.0.27-beta"
  },
  {
   "date": "2026-12-04",
@@ -1102,101 +1198,5 @@
   "id": "newpaltrimuibrick",
   "what": "release",
   "detail": "v1.0.0"
- },
- {
-  "date": "2026-11-28",
-  "id": "newpaltrimuibrick",
-  "what": "release",
-  "detail": "v1.0.1"
- },
- {
-  "date": "2026-11-28",
-  "id": "newpaltrimuibrick",
-  "what": "release",
-  "detail": "v1.0.2"
- },
- {
-  "date": "2026-11-28",
-  "id": "newpaltrimuibrick",
-  "what": "licence",
-  "detail": "GPL-3.0 -> None"
- },
- {
-  "date": "2026-11-28",
-  "id": "mutable-dreams-handheld",
-  "what": "release",
-  "detail": "v1.7.0-rc1-gkd350hultra"
- },
- {
-  "date": "2026-11-28",
-  "id": "minui-zero",
-  "what": "release",
-  "detail": "cubexx-test-1"
- },
- {
-  "date": "2026-11-28",
-  "id": "minui-power-control",
-  "what": "release",
-  "detail": "4.0.0"
- },
- {
-  "date": "2026-11-28",
-  "id": "kino-video-player-for-sd-card-and-jellyfin",
-  "what": "release",
-  "detail": "v1.2.0"
- },
- {
-  "date": "2026-11-28",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261128052702"
- },
- {
-  "date": "2026-11-28",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261128054653"
- },
- {
-  "date": "2026-11-28",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261128061721"
- },
- {
-  "date": "2026-11-28",
-  "id": "dronage-terminal",
-  "what": "release",
-  "detail": "v3.5.1"
- },
- {
-  "date": "2026-11-28",
-  "id": "choochootracker",
-  "what": "release",
-  "detail": "v1.0.26-alpha"
- },
- {
-  "date": "2026-11-28",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.8.0-test4"
- },
- {
-  "date": "2026-11-28",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.8.0-test5"
- },
- {
-  "date": "2026-11-28",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.8.0-test6"
- },
- {
-  "date": "2026-11-28",
-  "id": "brickchord",
-  "what": "release",
-  "detail": "v0.5.1-portmaster"
  }
 ]

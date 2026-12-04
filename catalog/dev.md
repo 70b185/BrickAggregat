@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-54 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+55 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [N64Bench](https://github.com/Pobega/nextui-n64-bench-pak) | Pobega | Automated Nintendo 64 benchmark Tool Pak for NextUI (tg5040, tg5050, h700) | - | 0.3.0 | 2026-12-02 | GPL-2.0 |
 | [NextUI minput forked](https://github.com/GERALTdTATUI/NextUI-minput-forked) | GERALTdTATUI | Custom version of NextUI's native input monitor (aka NextUI hardware tester) that enables Joystick monitoring on Trimui Smart PRO | - | V1.0 | 2026-11-08 | other |
 | [nextui-app-sdk](https://github.com/4fuu/nextui-app-sdk) | 4fuu | Framework-agnostic app integration SDK for NextUI: app<->system cooperation contract (HOME overlay hosting, volume/brightness HUD, sleep/wake handshake, battery/status) over the devserv protocol. Independent of Apostrophe/borealis. | - | - | 2026-11-19 | MIT |
+| [NixOS on the TrimUI Brick](https://github.com/brittonr/trimui-brick-nixos) | brittonr | Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering. | - | - | 2026-12-03 | GPL-2.0 |
 | [plastron](https://github.com/ericreinsmidt/plastron) | ericreinsmidt | a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2 | - | brick-linux-4.9.191-base | 2026-12-01 | GPL-3.0 |
 | [PocketLAB](https://github.com/saivishnu2299/pocketlab) | saivishnu2299 | Create mini apps for your Brick Pro with your coding agent. | - | v1.1.0 | 2026-11-30 | MIT |
 | [Report](https://github.com/josegonzalez/minui-report-pak) | josegonzalez | A MinUI app that generates a report on the device for development purposes | - | 0.11.0 | 2026-09-27 | MIT (scripts) |

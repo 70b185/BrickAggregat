@@ -1,16 +1,16 @@
 # Catalogue
 
-Generated from `data/projects.yml` (checked 2026-12-03). Do not edit by hand.
+Generated from `data/projects.yml` (checked 2026-12-04). Do not edit by hand.
 
 | List | What | Entries |
 | --- | --- | --- |
-| [Make music](music-make.md) | Instruments, trackers, sequencers, samplers, effects and M8 clients | 65 |
-| [Listen](music-play.md) | Music, radio, podcast and audiobook players | 32 |
+| [Make music](music-make.md) | Instruments, trackers, sequencers, samplers, effects and M8 clients | 66 |
+| [Listen](music-play.md) | Music, radio, podcast and audiobook players | 33 |
 | [Firmware](os.md) | Custom firmwares, launchers and frontends | 49 |
-| [Apps & tools](app.md) | Stores, system tools, network, sync, ROM management and everything else on the device | 139 |
-| [Emulators](emulator.md) | Emulator paks and cores | 63 |
+| [Apps & tools](app.md) | Stores, system tools, network, sync, ROM management and everything else on the device | 141 |
+| [Emulators](emulator.md) | Emulator paks and cores | 64 |
 | [Games & ports](port.md) | PortMaster, ports and original games | 41 |
-| [Video & reading](media.md) | Video, TV, readers, galleries | 23 |
-| [Look](theme.md) | Themes, overlays, shaders, fonts, LEDs | 21 |
-| [Developer](dev.md) | Toolchains, SDKs, UI libraries, kernels, research notes | 54 |
+| [Video & reading](media.md) | Video, TV, readers, galleries | 24 |
+| [Look](theme.md) | Themes, overlays, shaders, fonts, LEDs | 22 |
+| [Developer](dev.md) | Toolchains, SDKs, UI libraries, kernels, research notes | 55 |
 | [Guides & companions](guide.md) | Guides, docs, installers and companion apps on a computer or phone | 26 |

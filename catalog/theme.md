@@ -2,7 +2,7 @@
 
 Themes, overlays, shaders, fonts, LEDs.
 
-21 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+22 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Themes, overlays, shaders, fonts, LEDs.
 | [authentic shaders](https://github.com/pvaibhav/authentic-shaders) | pvaibhav | Authentic reflective-LCD shaders and bezel overlays for Game Boy, GBC and GBA on NextUI | NextUI | v1.0.0 | 2026-11-02 | GPL-3.0 |
 | [es theme xmb psp](https://github.com/barretstorck/es-theme-xmb-psp) | barretstorck | A PSP XMB-style theme for batocera-emulationstation, built and tuned for Knulli on the TrimUI Brick. Twelve PSP-month colorsets, an animated XMB wave, three gamelist styles and five tuned aspect ratios. | KNULLI | - | 2026-09-12 | other |
 | [gb overlays trimui brick](https://github.com/anhaeh/gb-overlays-trimui-brick) | anhaeh | Gameboy overlays for trimui brick | NextUI, NX Redux | - | 2026-09-14 | GPL-3.0 (no source) |
+| [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | NeoRetro Dark & Light — multi-resolution showcase theme (5 native resolutions) & smart on-device Companion Pack for muOS Andromeda 2606.0+. | muOS | v1.0.0 | 2026-12-04 | MIT |
 | [nextui community overlays](https://github.com/LoveRetro/nextui-community-overlays) | LoveRetro | A collection of community-created overlays for various emulators. | NextUI | - | 2026-11-22 | no licence (no source) |
 | [NT Theme](https://github.com/nhuthangl24/NT-Theme) | nhuthangl24 | NT Theme Store & Custom Themes for TrimUI Brick Pro (Stock OS) | Stock OS | v1.3.4 | 2026-11-29 | no licence (no source) |
 | [PT SkyWalker541 shader](https://github.com/SkyWalker541/PT-SkyWalker541) | SkyWalker541 | A rebuild of my pixel transparency shader, focused on low-power devices. | - | v2.1.0 | 2026-11-20 | MIT |

@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-32 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+33 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ Music, radio, podcast and audiobook players.
 | [Music Player (nlkcodenew)](https://github.com/nlkcodenew/Music-Player) | nlkcodenew | Self-contained music player for the Brick Pro stock OS: WAV/MP3/OGG/FLAC/OPUS, Google Drive streaming. | Stock OS, spruce | v1.21.9 | 2026-10-26 | MIT |
 | [Musicdisk – Module Player](https://github.com/evolver79/nextui-musicdisk-pak) | evolver79 | MOD/S3M/XM/IT module player with pattern view and per-channel scopes. NextUI. | NextUI | v0.2.0 | 2026-11-24 | MIT |
 | [Navidrome](https://github.com/AntonyKor/navidrome-client-pak) | AntonyKor | Navidrome/Subsonic client for NextUI. | NextUI | v0.1.0 | 2026-10-24 | no licence |
+| [NXT Retro Music](https://github.com/SpringThong/NXT-Retro-Music) | SpringThong | Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only. | Stock OS, NextUI, NX Redux | v2.5.3 | 2026-12-03 | GPL-3.0 |
 | [Rockbox (hi-res fork)](https://github.com/fanium/rockbox) | fanium | high resolution for GKD Pixel 2, trimui brick | NextUI | 4.0.92 | 2026-09-19 | no licence |
 | [Rockbox Classic Revival](https://github.com/sharuru3501/rockbox-classic-revival-brick) | sharuru3501 | Rockbox + Classic Revival theme optimised for the TrimUI Brick (Knulli): 640x480, CJK fonts, perspective cover art | KNULLI, PortMaster | - | 2026-10-25 | other |
 | [SonataBrick](https://github.com/Shizzle904/SonataBrick) | Shizzle904 | Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI. Stock OS; with UsbAudioBrick installed it sends 32-bit audio at the file's own sample rate to a USB-C DAC. | Stock OS | v1.1.3 | 2026-12-04 | GPL-3.0 |

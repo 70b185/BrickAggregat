@@ -2,7 +2,7 @@
 
 Emulator paks and cores.
 
-63 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+64 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Emulator paks and cores.
 | [Magnavox Odyssey 2/Philips Videopac](https://github.com/tsolfan/libretro-o2em-nextui) | tsolfan | Port of O2EM to the libretro API, an Odyssey 2 / VideoPac emulator. | NextUI | v1.0.0 | 2026-11-07 | other |
 | [Mega Duck](https://github.com/evolver79/nextui-megaduck-pak) | evolver79 | Mega Duck / Cougar Boy emulator pak for NextUI (SameDuck core) | NextUI | v1.0.1 | 2026-11-20 | MIT (scripts) |
 | [mkxp for NextUI](https://github.com/almighty-atlas/nextui-mkxp) | almighty-atlas |  | NextUI | - | 2026-10-29 | no licence |
+| [MRG Player](https://github.com/laomou/MRG-Player) | laomou | MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive. | Stock OS | v0.1.10 | 2026-12-03 | no licence |
 | [N64](https://github.com/Pobega/nextui-mupen64plus-rearmed-pak) | Pobega | Nintendo 64 (Mupen64Plus-ReARMed) GLES libretro pak for NextUI (tg5040 & h700) | NextUI | 0.1.0 | 2026-11-21 | GPL-2.0 (scripts) |
 | [NEC PC Engine SuperGrafx](https://github.com/tsolfan/beetle-supergrafx-libretro-nextui) | tsolfan | Standalone port of Mednafen PCE Fast to libretro. This one only emulates a SuperGrafx TG-16. | NextUI | v1.0.0 | 2026-11-05 | GPL-2.0 |
 | [Neo Geo CD](https://github.com/tsolfan/neocd_libretro-nextui) | tsolfan | Neo Geo CD emulator for minarch | NextUI | v1.0.0 | 2026-11-05 | LGPL-3.0 |
