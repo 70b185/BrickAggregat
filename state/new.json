@@ -11,6 +11,17 @@
   ]
  },
  {
+  "url": "https://github.com/JuggyMcNutty/deusex-launcher",
+  "title": "JuggyMcNutty/deusex-launcher",
+  "desc": "DXLauncher, a launcher for Deus Ex on DXEngine, for Linux, Windows, the TrimUI Smart Pro and the Xbox 360, and the original DeusEx.exe recreated for Linux.",
+  "date": "2026-12-04",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
   "url": "https://github.com/henrim3/samplerboy",
   "title": "henrim3/samplerboy",
   "desc": "",
@@ -24,24 +35,13 @@
  {
   "url": "https://github.com/websanya/muos-neoretro",
   "title": "websanya/muos-neoretro",
-  "desc": "NeoRetro Dark & Light — multi-resolution showcase theme (5 screens) & smart on-device Companion Pack for muOS Andromeda 2606.0+.",
+  "desc": "NeoRetro Dark & Light — multi-resolution showcase theme (5 native resolutions) & smart on-device Companion Pack for muOS Andromeda 2606.0+.",
   "date": "2026-12-04",
   "fork": false,
   "links": [],
   "found_by": [
    "topic:trimui",
    "topic:trimui-brick"
-  ]
- },
- {
-  "url": "https://www.youtube.com/watch?v=8l3Vie5VBo4",
-  "title": "Gaming Handheld Beat Making is a REAL THING! TrimUI Brick Pro",
-  "desc": "channel Ave Mcree",
-  "date": "2026-12-04",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "YouTube: trimui brick synth"
   ]
  },
  {
@@ -69,6 +69,17 @@
    "trimui",
    "topic:trimui",
    "topic:trimui-brick"
+  ]
+ },
+ {
+  "url": "https://github.com/kida7/apk-store",
+  "title": "kida7/apk-store",
+  "desc": "APK Store for TrimUI handhelds: browse, search and download APK/XAPK packages to the APK Installer inbox",
+  "date": "2026-12-03",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
   ]
  },
  {

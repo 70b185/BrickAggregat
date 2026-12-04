@@ -1665,5 +1665,77 @@
   "id": "brick-tapedeck",
   "what": "release",
   "detail": "v1.1.0"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "netplay",
+  "what": "release",
+  "detail": "v1.3.0"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "netplay",
+  "what": "release",
+  "detail": "v1.3.1"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204163312"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261204180309"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "trimui-port",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "choochootracker",
+  "what": "release",
+  "detail": "v1.0.27-beta"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "trimui-trimfx",
+  "what": "release",
+  "detail": "v0.5.0"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "portmaster-new",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "pocket-rocket",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.20"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "trimhack",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "id": "nxpatch-brick-pro",
+  "what": "release",
+  "detail": "v1.2"
  }
 ]

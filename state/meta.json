@@ -551,7 +551,7 @@
   ],
   "checked": "2026-12-04",
   "description": "A cassette deck for Music Assistant, on the TrimUI Brick handheld (KNULLI)",
-  "stars": 11,
+  "stars": 12,
   "created": "2026-12-03",
   "pushed": "2026-12-03",
   "fork": false
@@ -2436,7 +2436,7 @@
    "v4.3.0"
   ],
   "checked": "2026-12-01",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/LoveRetro/nextui-updater-pak": {
@@ -2620,7 +2620,7 @@
    "v0.9.6"
   ],
   "description": "A groovebox for handhelds with clips, a sampler, effects and live performance tools. Free open beta.",
-  "stars": 13,
+  "stars": 14,
   "created": "2026-11-07",
   "tagset": "e2839919b92e",
   "tags_all": [
@@ -3256,9 +3256,9 @@
   "fork": false
  },
  "https://github.com/PortsMaster/PortMaster-New": {
-  "head": "10480071d294c9859426e63a87739476009b6352",
-  "last_commit": "2026-12-01",
-  "files": 151708,
+  "head": "76f7b2fbf54b52fd6414f69ec850fa84d8b30969",
+  "last_commit": "2026-12-04",
+  "files": 151710,
   "code_files": 5775,
   "license_file": "LICENSE",
   "license": "MIT",
@@ -3273,7 +3273,7 @@
   "description": "New PortMaster repo",
   "stars": 438,
   "created": "2023-12-10",
-  "script_files": 1601,
+  "script_files": 1602,
   "binary_files": 2558,
   "tagset": "f3bc4584e196",
   "tags_all": [
@@ -3338,8 +3338,8 @@
    "2026-11-24_1333",
    "2026-11-28_2050"
   ],
-  "checked": "2026-12-03",
-  "pushed": "2026-12-01",
+  "checked": "2026-12-04",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/PortsMaster/gptokeyb2": {
@@ -4130,6 +4130,108 @@
   "pushed": "2026-11-26",
   "fork": false
  },
+ "https://github.com/SpringThong/NXT-Retro-BrickTok": {
+  "head": "2679e90650a59121037b0158f498d0447278091a",
+  "last_commit": "2026-12-04",
+  "files": 1,
+  "code_files": 0,
+  "script_files": 0,
+  "binary_files": 0,
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "4e6e62781b8e",
+  "tags": [
+   "v2.0"
+  ],
+  "tags_all": [
+   "v2.0"
+  ],
+  "checked": "2026-12-04",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-03",
+  "pushed": "2026-12-03",
+  "fork": false
+ },
+ "https://github.com/SpringThong/NXT-Retro-Desk": {
+  "head": "eabdee1fb305ad5a8d4d8fad558fd462eaeeb4ee",
+  "last_commit": "2026-12-03",
+  "files": 309,
+  "code_files": 193,
+  "script_files": 4,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "has_pak_dir": false,
+  "tagset": "0d84f709be0a",
+  "tags": [
+   "v1.5",
+   "v1.6"
+  ],
+  "tags_all": [
+   "v1.5",
+   "v1.6"
+  ],
+  "checked": "2026-12-04",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-03",
+  "pushed": "2026-12-03",
+  "fork": false
+ },
+ "https://github.com/SpringThong/NXT-Retro-GamePad": {
+  "head": "e50fa8f73888e1e74e851471fc8c2540b19305ec",
+  "last_commit": "2026-12-04",
+  "files": 1,
+  "code_files": 0,
+  "script_files": 0,
+  "binary_files": 0,
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "adbc547805b5",
+  "tags": [
+   "v2.8"
+  ],
+  "tags_all": [
+   "v2.8"
+  ],
+  "checked": "2026-12-04",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-03",
+  "pushed": "2026-12-03",
+  "fork": false
+ },
+ "https://github.com/SpringThong/NXT-Retro-Music": {
+  "head": "474ee1b951324e0e543bf77b73148d502339de8c",
+  "last_commit": "2026-12-03",
+  "files": 20,
+  "code_files": 2,
+  "script_files": 0,
+  "binary_files": 1,
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "has_pak_dir": false,
+  "tagset": "9a02aa5edc30",
+  "tags": [
+   "v1.9.7.7",
+   "v2.0.2",
+   "v2.5.2",
+   "v2.5.3"
+  ],
+  "tags_all": [
+   "v1.9.7.7",
+   "v2.0.2",
+   "v2.5.2",
+   "v2.5.3"
+  ],
+  "checked": "2026-12-04",
+  "description": null,
+  "stars": 5,
+  "created": "2026-10-20",
+  "pushed": "2026-12-03",
+  "fork": false
+ },
  "https://github.com/SpringThong/NXT-Retro-Tube": {
   "head": "548bbabf36d240add55a72d4b5d70d4edb05a67a",
   "last_commit": "2026-11-26",
@@ -4736,9 +4838,9 @@
   "fork": false
  },
  "https://github.com/ZootedandRebooted/Pocket-Rocket": {
-  "head": "113d2cfd75187069d5175e5a14e41ca512ef5d25",
-  "last_commit": "2026-12-02",
-  "files": 26,
+  "head": "9475393f909ac09be5cd8aad3b00bf4cd3b837ca",
+  "last_commit": "2026-12-04",
+  "files": 27,
   "code_files": 0,
   "script_files": 0,
   "binary_files": 0,
@@ -4764,7 +4866,7 @@
   "description": "Pocket Rocket: portable beatmaking, screenshots, and installation guides.",
   "stars": 0,
   "created": "2026-11-29",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/aaaldo/brick-controller": {
@@ -6142,17 +6244,17 @@
   "fork": false
  },
  "https://github.com/bmpriest/retro-netplay": {
-  "head": "27e4fae1cd8a323f4a389ec28e24a5838803f99c",
-  "last_commit": "2026-11-29",
-  "files": 950,
-  "code_files": 222,
+  "head": "6d7d8d245632f58c6bc47299da70e51df691f001",
+  "last_commit": "2026-12-04",
+  "files": 747,
+  "code_files": 241,
   "license_file": "LICENSE",
   "license": "MIT",
   "pak": {
    "name": "Netplay",
-   "version": "v1.2.0",
+   "version": "v1.3.1",
    "type": "TOOL",
-   "description": "Two-player shared-screen, linked-console and DS local wireless multiplayer over LAN, and over the internet (beta).",
+   "description": "Multiplayer for two to four handhelds: shared-screen, linked-console and DS local wireless play over LAN, and two-player internet play (beta).",
    "author": "bmpriest",
    "platforms": [
     "tg5040",
@@ -6172,25 +6274,27 @@
    "netplay-beta-5"
   ],
   "description": "Rewritten Netplay.pak to avoid drop-in patches, working with shims and stubs",
-  "script_files": 146,
-  "binary_files": 5,
-  "tagset": "ba0535398bc6",
+  "script_files": 167,
+  "binary_files": 7,
+  "tagset": "7c3d6f69db78",
   "tags_all": [
    "netplay-beta-1",
    "netplay-rc-1",
    "v1.0.0",
    "v1.1.0",
    "v1.2.0",
+   "v1.3.0",
+   "v1.3.1",
    "netplay-beta-2",
    "netplay-beta-3",
    "netplay-beta-4",
    "v4.0.0",
    "netplay-beta-5"
   ],
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "stars": 3,
   "created": "2026-08-05",
-  "pushed": "2026-11-29",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/boorch/brixeq-pak": {
@@ -6575,6 +6679,26 @@
   "pushed": "2026-12-02",
   "fork": false
  },
+ "https://github.com/brittonr/trimui-brick-nixos": {
+  "head": "68bdae8e633e0c2084f76c6d7b33f9bba0453d42",
+  "last_commit": "2026-12-03",
+  "files": 37,
+  "code_files": 13,
+  "script_files": 0,
+  "binary_files": 3,
+  "license_file": "LICENSE",
+  "license": "GPL-2.0",
+  "has_pak_dir": false,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-04",
+  "description": null,
+  "stars": 4,
+  "created": "2026-03-01",
+  "pushed": "2026-12-03",
+  "fork": false
+ },
  "https://github.com/bronzedragon/handheld-link-cores": {
   "head": "f857dc11ef97e02104cdadae9d9611abac2551da",
   "last_commit": "2026-10-29",
@@ -6596,8 +6720,8 @@
   "fork": true
  },
  "https://github.com/byMr712/NXPatch-TrimuiBrickPro": {
-  "head": "9d199defd0bef14de0790fadd1f22e89977d2138",
-  "last_commit": "2026-12-04",
+  "head": "610c9f76b53e2441d26c6f19fa4b164dc3ee24e8",
+  "last_commit": "2026-12-05",
   "files": 60,
   "code_files": 4,
   "script_files": 7,
@@ -6605,14 +6729,16 @@
   "license_file": "LICENSE",
   "license": "Apache-2.0",
   "has_pak_dir": true,
-  "tagset": "9f4e9aeb54f5",
+  "tagset": "91be7cfe04a6",
   "tags": [
    "v1.0",
-   "v1.1"
+   "v1.1",
+   "v1.2"
   ],
   "tags_all": [
    "v1.0",
-   "v1.1"
+   "v1.1",
+   "v1.2"
   ],
   "checked": "2026-12-04",
   "description": "Патч NX Redux на портативную консоль Trimui Brick Pro, расширяющий прошивку.",
@@ -7509,8 +7635,8 @@
   "fork": false
  },
  "https://github.com/dragonflylee/trimui-port": {
-  "head": "8d8a937b2df1a80e6e48c035e332289f3bc0278c",
-  "last_commit": "2026-11-22",
+  "head": "eb6180f74b818461242295a702424d3c9a5f346d",
+  "last_commit": "2026-12-05",
   "files": 20,
   "code_files": 1,
   "license": null,
@@ -7529,8 +7655,8 @@
    "knulli",
    "tg5040"
   ],
-  "checked": "2026-11-24",
-  "pushed": "2026-11-22",
+  "checked": "2026-12-04",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/drewbcdigital/Trimui-To-do.pak": {
@@ -8310,7 +8436,7 @@
    "v1.3.2"
   ],
   "checked": "2026-12-03",
-  "stars": 3,
+  "stars": 4,
   "created": "2026-11-05",
   "pushed": "2026-12-03",
   "fork": false
@@ -9202,6 +9328,25 @@
   "pushed": "2026-11-06",
   "fork": false
  },
+ "https://github.com/henrim3/samplerboy": {
+  "head": "59a54497db571314b7c4e70f6bd727e30087488f",
+  "last_commit": "2026-12-04",
+  "files": 29,
+  "code_files": 21,
+  "script_files": 0,
+  "binary_files": 0,
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-04",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-04",
+  "pushed": "2026-12-04",
+  "fork": false
+ },
  "https://github.com/hoanggghck/game-tu-tien": {
   "head": "0f57e174f3515b62e59600ee861dc8af18a2b7bb",
   "last_commit": "2026-12-02",
@@ -9901,22 +10046,22 @@
   "fork": false
  },
  "https://github.com/jonphilpott/fez": {
-  "head": "ddf232bd799c99aa5e1ba82d6176f7e8d04bfd49",
-  "last_commit": "2026-12-03",
-  "files": 151,
+  "head": "cb4c61d013704a14aa3176cf8784ad49c2df5773",
+  "last_commit": "2026-12-04",
+  "files": 130,
   "code_files": 67,
-  "script_files": 15,
+  "script_files": 9,
   "binary_files": 0,
   "license_file": "LICENSE",
   "license": "MIT",
   "has_pak_dir": false,
-  "tagset": "2c00320115c5",
+  "tagset": "081058a1317e",
   "tags": [
-   "v0.5.15",
    "v0.5.16",
    "v0.5.17",
    "v0.5.18",
-   "v0.5.19"
+   "v0.5.19",
+   "v0.5.20"
   ],
   "tags_all": [
    "v0.1.0",
@@ -9969,7 +10114,8 @@
    "v0.5.16",
    "v0.5.17",
    "v0.5.18",
-   "v0.5.19"
+   "v0.5.19",
+   "v0.5.20"
   ],
   "checked": "2026-12-04",
   "description": "FEZ: Personal Sound Computer: a forth programmable virtual analog synth engine",
@@ -11985,29 +12131,27 @@
   "fork": true
  },
  "https://github.com/jukaLang/JukaHubV2": {
-  "head": "ec429d8fa95e22094685f887e5bc496d169b45c6",
+  "head": "9f39f0e17fcd44742bcf2874194d3202c1d3242b",
   "last_commit": "2026-12-04",
-  "files": 3200,
-  "code_files": 2614,
+  "files": 3209,
+  "code_files": 2622,
   "license_file": "LICENSE",
   "license": "AGPL-3.0",
   "has_pak_dir": false,
   "tags": [
-   "JukaHub-20261203175445",
-   "JukaHub-20261203212651",
    "JukaHub-20261204001426",
    "JukaHub-20261204022630",
-   "JukaHub-20261204112136"
+   "JukaHub-20261204112136",
+   "JukaHub-20261204163312",
+   "JukaHub-20261204180309"
   ],
   "description": "Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer",
-  "stars": 11,
+  "stars": 12,
   "created": "2025-01-02",
-  "script_files": 55,
+  "script_files": 56,
   "binary_files": 5,
-  "tagset": "7cf21d39cfe5",
+  "tagset": "3ecb9a93a7f6",
   "tags_all": [
-   "JukaHub-20261122081333",
-   "JukaHub-20261122224114",
    "JukaHub-20261123060649",
    "JukaHub-20261123154630",
    "JukaHub-20261124014342",
@@ -12065,7 +12209,9 @@
    "JukaHub-20261203212651",
    "JukaHub-20261204001426",
    "JukaHub-20261204022630",
-   "JukaHub-20261204112136"
+   "JukaHub-20261204112136",
+   "JukaHub-20261204163312",
+   "JukaHub-20261204180309"
   ],
   "checked": "2026-12-04",
   "pushed": "2026-12-04",
@@ -12221,7 +12367,7 @@
    "20260511"
   ],
   "description": "Custom Linux based firmware for handheld devices",
-  "stars": 377,
+  "stars": 376,
   "created": "2025-09-12",
   "script_files": 156,
   "binary_files": 405,
@@ -12523,6 +12669,43 @@
   ],
   "checked": "2026-11-24",
   "pushed": "2026-08-30",
+  "fork": false
+ },
+ "https://github.com/laomou/MRG-Player": {
+  "head": "75373bfdff8b3e42f80acd774e411f563da4caec",
+  "last_commit": "2026-12-03",
+  "files": 186,
+  "code_files": 137,
+  "script_files": 8,
+  "binary_files": 0,
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "5d0d40cbf099",
+  "tags": [
+   "v0.1.6",
+   "v0.1.7",
+   "v0.1.8",
+   "v0.1.9",
+   "v0.1.10"
+  ],
+  "tags_all": [
+   "v0.1.0",
+   "v0.1.1",
+   "v0.1.2",
+   "v0.1.3",
+   "v0.1.4",
+   "v0.1.5",
+   "v0.1.6",
+   "v0.1.7",
+   "v0.1.8",
+   "v0.1.9",
+   "v0.1.10"
+  ],
+  "checked": "2026-12-04",
+  "description": "MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive.",
+  "stars": 0,
+  "created": "2026-11-24",
+  "pushed": "2026-12-03",
   "fork": false
  },
  "https://github.com/leow149/trimui-a133-mainline-port": {
@@ -13002,7 +13185,7 @@
    "v0.7.0"
   ],
   "description": "Pocket chord machine for the TrimUI Brick / Brick Pro (KNULLI): HiChord-style chords, analog-VA synth, strums, arps, drums",
-  "stars": 31,
+  "stars": 32,
   "created": "2026-10-31",
   "script_files": 14,
   "binary_files": 0,
@@ -14382,15 +14565,15 @@
   "fork": false
  },
  "https://github.com/paiheulevrai/Choochootracker": {
-  "head": "5ae2889e3d01abbf82af96012ad413d5c883555f",
-  "last_commit": "2026-12-02",
-  "files": 3062,
-  "code_files": 1288,
+  "head": "2555cda582e7e5de1c32c8d2b57baed59c0a4941",
+  "last_commit": "2026-12-04",
+  "files": 3074,
+  "code_files": 1295,
   "license_file": "LICENSE",
   "license": "MIT",
   "pak": {
    "name": "ChooChooTracker",
-   "version": "v1.0.26-alpha",
+   "version": "v1.0.27-beta",
    "type": "TOOL",
    "description": "A portable music tracker combining classic sound chips, modern synth engines and samples.",
    "author": "ChooChooTracker contributors",
@@ -14401,16 +14584,16 @@
   },
   "has_pak_dir": false,
   "tags": [
-   "v1.0.24-alpha",
    "v1.0.25-alpha",
    "diagnostic-android-input-v1.0.26",
    "v1.0.26-alpha",
+   "v1.0.27-beta",
    "miyooports-test-2026-10-06"
   ],
   "description": "Multiengine music tracker for your handheld console and your phone.  Choo choo! ",
   "script_files": 20,
   "binary_files": 36,
-  "tagset": "7b212d4111ff",
+  "tagset": "dab0bf8aea11",
   "tags_all": [
    "v0.1.0-prealpha.1",
    "v0.1.0-prealpha.2",
@@ -14446,12 +14629,13 @@
    "v1.0.25-alpha",
    "diagnostic-android-input-v1.0.26",
    "v1.0.26-alpha",
+   "v1.0.27-beta",
    "miyooports-test-2026-10-06"
   ],
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "stars": 79,
   "created": "2026-08-09",
-  "pushed": "2026-12-02",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/paiheulevrai/Megalist-of-awesome-Portmaster-music-production-apps": {
@@ -15858,7 +16042,7 @@
   "fork": false
  },
  "https://github.com/spruceUI/spruceOS": {
-  "head": "985e1a5f691c383e86c1790dc8ffa8ba6f4540fd",
+  "head": "c7de9fbde06ddeeb4868b1d6aeec076929a31ba1",
   "last_commit": "2026-12-04",
   "files": 14846,
   "code_files": 2999,
@@ -16018,7 +16202,7 @@
    "v0.2.0"
   ],
   "checked": "2026-11-24",
-  "pushed": "2026-11-20",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/sydilaxe/Trimui-Brick-Resources": {
@@ -16049,10 +16233,7 @@
   "license": "MIT",
   "has_pak_dir": false,
   "tags": [
-   "v0.4.0",
    "v0.5.0",
-   "v0.6.0",
-   "v0.6.2",
    "v0.6.3"
   ],
   "description": null,
@@ -16060,16 +16241,13 @@
   "created": "2026-10-27",
   "script_files": 7,
   "binary_files": 0,
-  "tagset": "43f5ff10e779",
+  "tagset": "6a00540a670a",
   "tags_all": [
-   "v0.4.0",
    "v0.5.0",
-   "v0.6.0",
-   "v0.6.2",
    "v0.6.3"
   ],
-  "checked": "2026-11-24",
-  "pushed": "2026-11-21",
+  "checked": "2026-12-04",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/sydilaxe/Trimui-Conduit-dev": {
@@ -16081,10 +16259,7 @@
   "license": "GPL-3.0",
   "has_pak_dir": false,
   "tags": [
-   "v0.7.0",
    "v0.8.0",
-   "v0.9.0",
-   "v0.9.2",
    "v0.9.3"
   ],
   "description": "Sampler/looper for Trimui",
@@ -16092,16 +16267,13 @@
   "created": "2026-11-04",
   "script_files": 7,
   "binary_files": 0,
-  "tagset": "a0a6a734f99a",
+  "tagset": "911915459323",
   "tags_all": [
-   "v0.7.0",
    "v0.8.0",
-   "v0.9.0",
-   "v0.9.2",
    "v0.9.3"
   ],
-  "checked": "2026-11-24",
-  "pushed": "2026-11-20",
+  "checked": "2026-12-04",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/sydilaxe/Trimui-Hi5-dev": {
@@ -16160,7 +16332,7 @@
    "v0.8.1"
   ],
   "checked": "2026-11-24",
-  "pushed": "2026-11-20",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/sydilaxe/Trimui-RadioScan-dev": {
@@ -16185,43 +16357,45 @@
    "v0.7.0"
   ],
   "checked": "2026-11-24",
-  "pushed": "2026-11-16",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/sydilaxe/Trimui-Trimfx-dev": {
-  "head": "8af5e63814073fe0088bad6d3a4788198f6e9318",
-  "last_commit": "2026-11-18",
-  "files": 165,
-  "code_files": 140,
+  "head": "6ab974082e51fc23de3ce6cb2efe912e7e831bb0",
+  "last_commit": "2026-12-04",
+  "files": 169,
+  "code_files": 144,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "has_pak_dir": false,
   "tags": [
    "v0.4.5",
    "v0.4.6",
-   "v0.4.7"
+   "v0.4.7",
+   "v0.5.0"
   ],
   "description": "Trimui MultiFX engine",
   "stars": 1,
   "created": "2026-11-14",
   "script_files": 5,
   "binary_files": 0,
-  "tagset": "f0a795a5f98f",
+  "tagset": "5a058838e68a",
   "tags_all": [
    "v0.4.5",
    "v0.4.6",
-   "v0.4.7"
+   "v0.4.7",
+   "v0.5.0"
   ],
-  "checked": "2026-11-24",
-  "pushed": "2026-11-20",
+  "checked": "2026-12-04",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/sydilaxe/Trimui-Trimhack-dev": {
-  "head": "175ec82574b2f62da78207e5ee5654b2a2c8a2d2",
-  "last_commit": "2026-12-01",
-  "files": 117,
-  "code_files": 99,
-  "script_files": 3,
+  "head": "a3f53759321fd244350b7e98b062e00d51d93bf9",
+  "last_commit": "2026-12-04",
+  "files": 179,
+  "code_files": 106,
+  "script_files": 5,
   "binary_files": 0,
   "license": null,
   "has_pak_dir": false,
@@ -16232,19 +16406,19 @@
   "tags_all": [
    "v0.2.0"
   ],
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "description": null,
   "stars": 0,
   "created": "2026-12-01",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/tarikbc/ZyperOS": {
-  "head": "2f71f72ea39c60b3d522fbb9c10f1ac2657b5097",
+  "head": "3772bf3d7dafbf80f8011e0e1da839ba880c6c80",
   "last_commit": "2026-12-04",
-  "files": 3821,
-  "code_files": 1571,
-  "script_files": 155,
+  "files": 3825,
+  "code_files": 1573,
+  "script_files": 156,
   "binary_files": 86,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
@@ -17639,6 +17813,30 @@
   "checked": "2026-11-24",
   "pushed": "2026-11-13",
   "fork": true
+ },
+ "https://github.com/websanya/muos-neoretro": {
+  "head": "28fc3007024626990f50723ebc2c887465192e0e",
+  "last_commit": "2026-12-04",
+  "files": 82,
+  "code_files": 12,
+  "script_files": 0,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "7ac19ee15755",
+  "tags": [
+   "v1.0.0"
+  ],
+  "tags_all": [
+   "v1.0.0"
+  ],
+  "checked": "2026-12-04",
+  "description": "NeoRetro Dark & Light — multi-resolution showcase theme (5 native resolutions) & smart on-device Companion Pack for muOS Andromeda 2606.0+.",
+  "stars": 1,
+  "created": "2026-12-04",
+  "pushed": "2026-12-04",
+  "fork": false
  },
  "https://github.com/weimingtom/krkrsdl2-miyoo-a30": {
   "head": "c112f4b0b7472419fdab6afd45a288222b2d7c37",

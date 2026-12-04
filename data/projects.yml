@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-03'
+checked: '2026-12-04'
 projects:
 - id: m8c-brick-pro-stock
   name: m8c for Brick Pro (stock OS)
@@ -6156,3 +6156,96 @@ projects:
   devices:
   - brick
   added: '2026-12-03'
+- id: nxt-retro-music
+  name: NXT Retro Music
+  author: SpringThong
+  category: music-play
+  repo: https://github.com/SpringThong/NXT-Retro-Music
+  runs_on:
+  - stock
+  - nextui
+  - nx-redux
+  devices:
+  - brick
+  - brick-hammer
+  - brick-pro
+  note: Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested
+    by its author on the Brick Pro only.
+  added: '2026-12-04'
+- id: nxt-retro-desk
+  name: NXT Retro Desk
+  author: SpringThong
+  category: app
+  repo: https://github.com/SpringThong/NXT-Retro-Desk
+  runs_on:
+  - stock
+  - nx-redux
+  devices:
+  - brick
+  - brick-pro
+  added: '2026-12-04'
+- id: nxt-retro-gamepad
+  name: NXT Retro GamePad
+  author: SpringThong
+  category: app
+  repo: https://github.com/SpringThong/NXT-Retro-GamePad
+  runs_on:
+  - stock
+  - nx-redux
+  devices:
+  - brick-pro
+  added: '2026-12-04'
+- id: nxt-retro-bricktok
+  name: NXT Retro BrickTok
+  author: SpringThong
+  category: media
+  repo: https://github.com/SpringThong/NXT-Retro-BrickTok
+  runs_on:
+  - stock
+  - nx-redux
+  - nextui
+  devices:
+  - brick-pro
+  added: '2026-12-04'
+- id: samplerboy
+  name: Samplerboy
+  author: henrim3
+  category: music-make
+  repo: https://github.com/henrim3/samplerboy
+  runs_on: []
+  devices:
+  - brick
+  note: 'Early SDL3 starting point for a Brick sampler: WAV soundmaker with chopping; sequencer and mixer pages are placeholders.'
+  added: '2026-12-04'
+- id: mrg-player
+  name: MRG Player
+  author: laomou
+  category: emulator
+  repo: https://github.com/laomou/MRG-Player
+  runs_on:
+  - stock
+  devices:
+  - brick
+  - brick-pro
+  added: '2026-12-04'
+- id: trimui-brick-nixos
+  name: NixOS on the TrimUI Brick
+  author: brittonr
+  category: dev
+  repo: https://github.com/brittonr/trimui-brick-nixos
+  runs_on: []
+  devices:
+  - brick
+  note: Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering.
+  added: '2026-12-04'
+- id: muos-neoretro
+  name: NeoRetro
+  author: websanya
+  category: theme
+  repo: https://github.com/websanya/muos-neoretro
+  runs_on:
+  - muos
+  devices:
+  - brick
+  - smart-pro
+  added: '2026-12-04'
