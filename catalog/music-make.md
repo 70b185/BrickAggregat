@@ -2,7 +2,7 @@
 
 Instruments, trackers, sequencers, samplers, effects and M8 clients.
 
-66 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+70 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,14 +30,17 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [Little Piggy Tracker](https://github.com/realBytewav/lgpt-pak) | realBytewav | Little Piggy Tracker packaged as a NextUI pak (Pak Store). | NextUI | v1.6.0-bacon20-nextui.2 | 2026-10-01 | GPL-3.0 (scripts) |
 | [Little Piggy Tracker (upstream)](https://github.com/djdiskmachine/LittleGPTracker) | djdiskmachine | Little Piggy Tracker upstream: the maintained LittleGPTracker fork that the Brick builds come from. | PortMaster | 1.6.0-bacon20 | 2026-10-17 | GPL-3.0 |
 | [Little XM Tracker](https://github.com/yoonsangmin/little-xm-tracker) | yoonsangmin | XM tracker played with the gamepad, on MilkyPlay. Brick with KNULLI. | KNULLI | v1.1.0 | 2026-11-09 | BSD-3-Clause |
+| [m8-headless-trimui](https://github.com/oskar-szulc/m8-headless-trimui) | oskar-szulc | Launcher for m8c with a Teensy-based M8 Headless on the top USB-C port; the bottom port becomes a USB audio gadget for sampling into or recording from the M8, plus Bluetooth phone audio into the M8 and USB MIDI pass-through. | KNULLI, PortMaster | v1.0.0 | 2026-12-04 | MIT |
 | [m8c](https://github.com/laamaa/m8c) | laamaa | Headless client for the Dirtywave M8 tracker; the base of the Brick m8c builds. | PortMaster, KNULLI, muOS | v2.2.3 | 2026-11-12 | MIT |
 | [m8c for Brick (KNULLI)](https://github.com/stephennap/m8c-brick-knulli) | stephennap | m8c binaries for the Brick on KNULLI. | KNULLI, PortMaster | v0.1 | 2026-09-07 | MIT (scripts) |
 | [M8C for Brick Pro (NextUI)](https://github.com/Aalenberg/m8c-trimui-brick-pro-nextui) | Aalenberg | m8c port for the Brick Pro on NextUI; routes the M8's USB audio to the headphone jack or to a USB headphone adapter on a hub. | NextUI | v1.0.0 | 2026-11-25 | no licence |
 | [m8c for Brick Pro (stock OS)](https://github.com/mauSuaza/m8c-trimui-brick-pro) | mauSuaza | m8c packaged as a stock-OS app for the Brick Pro, with an ALSA fix so the M8's USB audio is found. Teensy on the top USB-C port. | Stock OS | v1.1.0 | 2026-11-30 | MIT (scripts) |
 | [m8c headless handheld](https://github.com/null-rot/m8c-headless-handheld) | null-rot | m8c builds for muOS and KNULLI handhelds, with controller cheat sheets. | KNULLI, muOS | m8c-v1.7.10-run2 | 2026-09-06 | MIT |
 | [mgba-midisync](https://github.com/Ayagi3678/mgba-midisync) | Ayagi3678 | mGBA libretro fork that syncs LSDj and FMS to USB MIDI clock through the link port. | NextUI, KNULLI | v0.1.6 | 2026-10-09 | MPL-2.0 |
+| [MKPLAY](https://github.com/monokromomusic/mkplay) | monokromomusic | Single-deck DJ player (alpha) for the Brick on KNULLI, so two Bricks act as two CDJs; BPM and key analysis, key lock, hotcues, loops and pitch. A Python/pygame port plus a browser prototype; source visible, all rights reserved. | KNULLI | - | 2026-12-05 | other |
 | [Mutable Dreams (handheld)](https://github.com/kidbee85-beep/mutable-dreams-handheld) | kidbee85-beep | Generative 'garden of sound' with Mutable Instruments based voices; handheld spin-off of Mutable Dreams for the FM-1. | KNULLI | v1.7.0-rc1-gkd350hultra | 2026-11-27 | GPL-3.0 |
 | [OCKM TRKR](https://github.com/OCKM-STUDIO/OCKMTRKR) | OCKM-STUDIO | Beta tracker and sampler for the Mac and KNULLI handhelds with Mutable Instruments synths built in and USB MIDI out with clock. Built for the Anbernic RG40XXV; the Brick is named as likely to work but untested. | KNULLI | - | 2026-12-01 | MIT |
+| [Orbit Board Controller](https://github.com/AuraframeLabs/orbit-board-controller) | AuraframeLabs | Brick Pro app that plays the Orbit Board FX VST3 effect in FL Studio over the local network from the buttons and sticks; the audio runs in the Windows plugin, which is distributed separately. | Stock OS | - | 2026-12-05 | MIT |
 | [OZMA](https://github.com/Manticorees/OZMA) | Manticorees | Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for Brick firmwares and other handhelds. | NextUI, MinUI, KNULLI, muOS, CrossMix, spruce, Stock OS | v0.9.6 | 2026-12-04 | no licence (no source) |
 | [picoTracker Advance (TrimUI)](https://github.com/Jarodwr/picotracker-advance-trimui) | Jarodwr | picoTracker Advance firmware run through a thin SDL wrapper. Smart Pro on NextUI (tg5040). | NextUI | v0.1.0 | 2026-11-18 | GPL-3.0 |
 | [Pocket Euclidean](https://github.com/ijnekenamay/PocketEuclidean) | ijnekenamay | C++17 groovebox: eight-track euclidean sequencer, WAV sampler and swappable synth voices, for desktops and handhelds. Early, unfinished. | - | v0.3.0 | 2026-11-01 | no licence |
@@ -59,6 +62,7 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [AXT Drum Slicer](https://grosserd5.gumroad.com/l/axt) | grosserd5 | Drum slicer that cuts a loop, the microphone or a file into steps played like a sequencer, up to four tracks. KNULLI on the Brick Pro (stick-free mode for the Brick); MIDI in, clock and Bluetooth MIDI, USB audio input. Gumroad download, no public source. | KNULLI | - | - | no licence (no source) |
 | [BrickSlicer LE](https://strangeunits.gumroad.com/l/brickslicer-le) | Strange Units | Pocket slicer and glitch groovebox: record, slice, play and export samples. Gumroad download, no public source. | - | - | - | no licence (no source) |
 | [BRIXEQ](https://github.com/boorch/brixeq-pak) | boorch | Tracker-style sequencer pak for NextUI. | NextUI | v1.9.0 | 2026-07-17 | no licence (no source) |
+| [ERNTE](https://grosserd5.gumroad.com/l/ernte) | grosserd5 | Listening sampler that turns incoming sound into playable pads, for the Brick (separate RG40XX H build). Gumroad download, no public source. | - | - | - | no licence (no source) |
 | [Grampus](https://github.com/boorch/grampus-pak) | boorch | Grid sequencer after ORCA with built-in polyphonic synth engines. NextUI pak (Pak Store). | NextUI | v1.2.0 | 2026-06-01 | no licence (no source) |
 | [KETTE](https://grosserd5.gumroad.com/l/kette) | grosserd5 | Multi-effects unit for the Brick and Brick Pro: shimmer and convolution reverb, stutter, tape stop, cabinet IRs. Gumroad download, no public source. | - | - | - | no licence (no source) |
 | [LittleGPTracker (Brick fork)](https://github.com/realBytewav/LittleGPTracker) | realBytewav | Little Piggy Tracker (LGPT) fork with a TrimUI Brick build. | - | - | 2026-09-03 | GPL-3.0 |

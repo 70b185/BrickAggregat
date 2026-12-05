@@ -2,7 +2,7 @@
 
 Custom firmwares, launchers and frontends.
 
-49 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+51 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ Custom firmwares, launchers and frontends.
 | [ChaOS](https://github.com/SkyWalker541/ChaOS) | SkyWalker541 | Brick firmware with shaders, overlays, PortMaster, RomM, music and audiobooks. | - | v2.8.7-test | 2026-12-04 | GPL-3.0 |
 | [Crystaline OS](https://github.com/bravenewaiworld/crystaline-os) | bravenewaiworld |  | - | - | 2026-11-18 | GPL-3.0 |
 | [fbui](https://github.com/movsb/fbui) | movsb | A TrimUI frontend alternative. | - | - | 2026-11-27 | no licence |
+| [Game Hub](https://github.com/NguyenPhuDuc307/trimui-game-hub) | NguyenPhuDuc307 | Vietnamese-language game and app launcher in Python/SDL2 for the Brick Pro stock OS, optionally started at boot. | Stock OS | v1.1.0 | 2026-12-05 | MIT |
 | [GammaOS Next](https://github.com/TheGammaSqueeze/GammaOSNext) | TheGammaSqueeze | Android distribution for handhelds with a GammaOS Nano release for the TrimUI Brick. | - | v1.4.4-ANBERNICRGDSPLUS | 2026-10-03 | Apache-2.0 (no source) |
 | [glui](https://github.com/gabilungu/glui) | gabilungu | A simple system for the TrimUI Brick | - | v0.3.2 | 2026-10-15 | other |
 | [Jawaka](https://github.com/Utility-Muffin-Research-Kitchen/Jawaka) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-03 | MIT |
@@ -39,6 +40,7 @@ Custom firmwares, launchers and frontends.
 | [RaineyUI](https://github.com/usfjrain/RaineyUI) | usfjrain | Neon-arcade retro gaming frontend for TrimUI Brick/Smart Pro and Android | - | v0.3.0 | 2026-11-05 | no licence |
 | [SenOS](https://github.com/TrungTruong25/SenOS) | TrungTruong25 |  | - | - | 2026-11-30 | no licence (no source) |
 | [Slot. (Brick)](https://github.com/LordNordyx/Slot-Brick) | LordNordyx | Slot. for the TrimUI Brick: a Game Boy–focused GB/GBC/GBA frontend on stock firmware. | - | v0.60 | 2026-11-19 | GPL-3.0 |
+| [Slotlike](https://github.com/Pobega/nextui-slotlike-pak) | Pobega | NextUI pak that shows a curated NextUI collection as a shelf of cartridges and discs and launches them with NextUI's own emulators. | NextUI | v0.1.0 | 2026-12-04 | MIT |
 | [Specular](https://github.com/bravenewaiworld/specular) | bravenewaiworld |  | - | - | 2026-11-18 | GPL-3.0 |
 | [spruceOS](https://github.com/spruceUI/spruceOS) | spruceUI | SD-card layer over the stock system for Miyoo, TrimUI and Anbernic devices, with its own PyUI frontend. | - | v4.6.0 | 2026-12-04 | MIT |
 | [TortOS](https://github.com/ericreinsmidt/TortOS) | ericreinsmidt | Custom firmware for games, music and audiobooks on the Brick and Brick Hammer, configured on the device itself. Built on plastron. | - | v2.3.0 | 2026-12-01 | GPL-3.0 |

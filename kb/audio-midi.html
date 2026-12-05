@@ -101,6 +101,10 @@ rear port and USB audio support in the kernel; stable builds may not have it yet
   function; a FunctionFS probe bound one isochronous endpoint in one direction but not one each way <code>[hw]</code> <a class="src" href="SOURCES.html#tbr-hw">[tbr-hw]</a>.
   OZMA's README nevertheless describes the bottom port as "sound card + MIDI port" for an iPad <code>[doc]</code> <a class="src" href="SOURCES.html#ozma">[ozma]</a>.
   How is listed in <a href="open-questions.html">open-questions.md</a>.</li>
+<li>On KNULLI (kernel 4.9.191) m8-headless-trimui loads UAC2 gadget modules it builds itself and turns the bottom
+  port into a USB sound card, but <strong>one direction at a time</strong>: a capture module (computer or phone into the Brick) or a
+  playback module (Brick out to the computer), never both. KNULLI's own USB Mode setting has to be off first, and a
+  plain wall charger on that port carries no data <code>[doc]</code> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a>.</li>
 </ul>
 <h2>USB MIDI</h2>
 <ul>
@@ -113,6 +117,9 @@ rear port and USB audio support in the kernel; stable builds may not have it yet
 <li>PolyTracker (KNULLI) supports class-compliant USB MIDI and USB audio out on the host port; PolyBrik (NextUI) does
   not yet <code>[doc]</code> <a class="src" href="SOURCES.html#polytracker">[polytracker]</a> <a class="src" href="SOURCES.html#polybrik">[polybrik]</a>.</li>
 <li>Little Piggy Tracker's MIDI depends on kernel support per firmware <code>[doc]</code> <a class="src" href="SOURCES.html#lgpt">[lgpt]</a>.</li>
+<li>m8-headless-trimui connects every ALSA MIDI device on the top port (through a hub) to the M8 in both directions
+  when m8c starts, and needs a <code>cdc-acm</code> module for the Teensy that it ships for kernel 4.9.191 <code>[doc]</code>
+  <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a>.</li>
 </ul>
 <h2>Syncing without USB</h2>
 <p>HI5 and Columbia Street put the mix in mono on one side of the headphone jack and clock pulses on the other, to

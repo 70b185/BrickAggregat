@@ -74,6 +74,10 @@ All `[hw]` in {tbr-audio}:
   function; a FunctionFS probe bound one isochronous endpoint in one direction but not one each way `[hw]` {tbr-hw}.
   OZMA's README nevertheless describes the bottom port as "sound card + MIDI port" for an iPad `[doc]` {ozma}.
   How is listed in [open-questions.md](open-questions.md).
+- On KNULLI (kernel 4.9.191) m8-headless-trimui loads UAC2 gadget modules it builds itself and turns the bottom
+  port into a USB sound card, but **one direction at a time**: a capture module (computer or phone into the Brick) or a
+  playback module (Brick out to the computer), never both. KNULLI's own USB Mode setting has to be off first, and a
+  plain wall charger on that port carries no data `[doc]` {m8-headless-trimui}.
 
 ## USB MIDI
 
@@ -86,6 +90,9 @@ All `[hw]` in {tbr-audio}:
 - PolyTracker (KNULLI) supports class-compliant USB MIDI and USB audio out on the host port; PolyBrik (NextUI) does
   not yet `[doc]` {polytracker} {polybrik}.
 - Little Piggy Tracker's MIDI depends on kernel support per firmware `[doc]` {lgpt}.
+- m8-headless-trimui connects every ALSA MIDI device on the top port (through a hub) to the M8 in both directions
+  when m8c starts, and needs a `cdc-acm` module for the Teensy that it ships for kernel 4.9.191 `[doc]`
+  {m8-headless-trimui}.
 
 ## Syncing without USB
 

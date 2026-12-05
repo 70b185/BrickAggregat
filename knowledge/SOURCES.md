@@ -52,3 +52,4 @@ Keys used in the knowledge pages. Dates are when we read them.
 | `{tailscalebrick}` | [Shizzle904/TailscaleBrick: README](https://github.com/Shizzle904/TailscaleBrick) | 2026-12-03 |
 | `{kikoerubrick}` | [Shizzle904/KikoeruBrick: README](https://github.com/Shizzle904/KikoeruBrick) | 2026-12-03 |
 | `{stellarfishery}` | [everlastingfarewell/StellarFishery: docs/brick.md](https://github.com/everlastingfarewell/StellarFishery/blob/HEAD/docs/brick.md) | 2026-12-03 |
+| `{m8-headless-trimui}` | [oskar-szulc/m8-headless-trimui: README](https://github.com/oskar-szulc/m8-headless-trimui) | 2026-12-05 |

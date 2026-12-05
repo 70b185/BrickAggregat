@@ -23,9 +23,9 @@ a device, write the answer into the right page with device, firmware version and
 <tbody>
 <tr>
 <td>Q1</td>
-<td><strong>Can the Brick's bottom USB-C port be a sound card and MIDI device for a computer or iPad?</strong> A FunctionFS probe found no USB audio/MIDI gadget in the kernel and could not bind isochronous endpoints both ways; OZMA's README says its Brick plays into an iPad over USB as sound card and MIDI port. Is OZMA using bulk endpoints with its own protocol, a one-way isochronous stream, or something else?</td>
+<td><strong>Can the Brick's bottom USB-C port be a sound card and MIDI device for a computer or iPad?</strong> A FunctionFS probe found no USB audio/MIDI gadget in the kernel and could not bind isochronous endpoints both ways; OZMA's README says its Brick plays into an iPad over USB as sound card and MIDI port. Is OZMA using bulk endpoints with its own protocol, a one-way isochronous stream, or something else? On KNULLI, m8-headless-trimui gets one direction at a time from UAC2 modules it builds for kernel 4.9.191; both ways at once is still unreported.</td>
 <td>Recording a Brick straight into a DAW</td>
-<td><a class="src" href="SOURCES.html#tbr-hw">[tbr-hw]</a> <a class="src" href="SOURCES.html#ozma">[ozma]</a></td>
+<td><a class="src" href="SOURCES.html#tbr-hw">[tbr-hw]</a> <a class="src" href="SOURCES.html#ozma">[ozma]</a> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a></td>
 </tr>
 <tr>
 <td>Q3</td>

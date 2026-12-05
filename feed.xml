@@ -13,6 +13,13 @@
     <summary>A fast, light firmware for the GKD Pixel 2 that plays your whole retro library: forty systems, PortMaster ports, and your music, audiobooks and videos.</summary>
   </entry>
   <entry>
+    <title>Wakapod for NextUI: new in the index</title>
+    <link href="https://github.com/jeremieb/wakapod-clients"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-wakapod-nextui-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the other Wakapod apps. Releases only in this repo.</summary>
+  </entry>
+  <entry>
     <title>UIPod: release v0.13.4</title>
     <link href="https://github.com/famiclone/UIPod"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-05-uipod-release-v0.13.4</id>
@@ -62,6 +69,13 @@
     <summary>HI5 drum/groove app with clock out, Wi-Fi tempo sync between units and USB MIDI clock. muOS.</summary>
   </entry>
   <entry>
+    <title>Game Hub: new in the index</title>
+    <link href="https://github.com/NguyenPhuDuc307/trimui-game-hub"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-trimui-game-hub-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Vietnamese-language game and app launcher in Python/SDL2 for the Brick Pro stock OS, optionally started at boot.</summary>
+  </entry>
+  <entry>
     <title>Conduit: release v0.9.4</title>
     <link href="https://github.com/sydilaxe/Trimui-Conduit-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-05-trimui-conduit-release-v0.9.4</id>
@@ -104,6 +118,13 @@
     <summary>Controller-first chiptune tracker for NextUI with music export.</summary>
   </entry>
   <entry>
+    <title>Slotlike: new in the index</title>
+    <link href="https://github.com/Pobega/nextui-slotlike-pak"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-slotlike-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>NextUI pak that shows a curated NextUI collection as a shelf of cartridges and discs and launches them with NextUI&#x27;s own emulators.</summary>
+  </entry>
+  <entry>
     <title>retroshelf tracker: release v0.8.3</title>
     <link href="https://github.com/retroshelf-org/linux"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-05-retroshelf-release-v0.8.3</id>
@@ -139,6 +160,27 @@
     <summary>Beatmaking workstation (chopping, pads, sequences, arranger, mixer) for the Brick Pro on KNULLI. The repo holds downloads and docs, not the source.</summary>
   </entry>
   <entry>
+    <title>Orbit Board Controller: new in the index</title>
+    <link href="https://github.com/AuraframeLabs/orbit-board-controller"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-orbit-board-controller-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Brick Pro app that plays the Orbit Board FX VST3 effect in FL Studio over the local network from the buttons and sticks; the audio runs in the Windows plugin, which is distributed separately.</summary>
+  </entry>
+  <entry>
+    <title>MKPLAY: new in the index</title>
+    <link href="https://github.com/monokromomusic/mkplay"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-mkplay-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Single-deck DJ player (alpha) for the Brick on KNULLI, so two Bricks act as two CDJs; BPM and key analysis, key lock, hotcues, loops and pitch. A Python/pygame port plus a browser prototype; source visible, all rights reserved.</summary>
+  </entry>
+  <entry>
+    <title>m8-headless-trimui: new in the index</title>
+    <link href="https://github.com/oskar-szulc/m8-headless-trimui"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-m8-headless-trimui-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Launcher for m8c with a Teensy-based M8 Headless on the top USB-C port; the bottom port becomes a USB audio gadget for sampling into or recording from the M8, plus Bluetooth phone audio into the M8 and USB MIDI pass-through.</summary>
+  </entry>
+  <entry>
     <title>Kino – Video Player for SD Card and Jellyfin: release v1.3.1</title>
     <link href="https://github.com/evolver79/nextui-kino-pak"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-05-kino-video-player-for-sd-card-and-jellyfin-release-v1.3.1</id>
@@ -167,6 +209,13 @@
     <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
   </entry>
   <entry>
+    <title>HomeSwitch: new in the index</title>
+    <link href="https://github.com/NOMNLworks/HomeSwitch"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-homeswitch-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>A lightweight HOME button utility for the TrimUI Brick Pro running NextUI.</summary>
+  </entry>
+  <entry>
     <title>Gamebuino Classic pak: release v1.0.1</title>
     <link href="https://github.com/wil-low/nextui-gbuc-pak"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-05-gbuc-pak-release-v1.0.1</id>
@@ -186,6 +235,20 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-05-fez-release-v0.5.22</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
+  </entry>
+  <entry>
+    <title>ERNTE: new in the index</title>
+    <link href="https://grosserd5.gumroad.com/l/ernte"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-ernte-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Listening sampler that turns incoming sound into playable pads, for the Brick (separate RG40XX H build). Gumroad download, no public source.</summary>
+  </entry>
+  <entry>
+    <title>diatom (thangnv1205): new in the index</title>
+    <link href="https://github.com/thangnv1205/diatom"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-diatom-thangnv-added-</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Copy of ericreinsmidt&#x27;s diatom libretro frontend with its own Brick additions (more cores, rewind, scanline and grid filters).</summary>
   </entry>
   <entry>
     <title>ChaOS: release v2.8.5-test</title>
@@ -361,68 +424,5 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-04-nxpatch-brick-pro-release-v1.2</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Патч NX Redux на портативную консоль Trimui Brick Pro, расширяющий прошивку.</summary>
-  </entry>
-  <entry>
-    <title>Netplay: release v1.3.0</title>
-    <link href="https://github.com/bmpriest/retro-netplay"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-netplay-release-v1.3.0</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Rewritten Netplay.pak to avoid drop-in patches, working with shims and stubs</summary>
-  </entry>
-  <entry>
-    <title>Netplay: release v1.3.1</title>
-    <link href="https://github.com/bmpriest/retro-netplay"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-netplay-release-v1.3.1</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Rewritten Netplay.pak to avoid drop-in patches, working with shims and stubs</summary>
-  </entry>
-  <entry>
-    <title>NeoRetro: new in the index</title>
-    <link href="https://github.com/websanya/muos-neoretro"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-muos-neoretro-added-</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>NeoRetro Dark &amp; Light — multi-resolution showcase theme (5 native resolutions) &amp; smart on-device Companion Pack for muOS Andromeda 2606.0+.</summary>
-  </entry>
-  <entry>
-    <title>MRG Player: new in the index</title>
-    <link href="https://github.com/laomou/MRG-Player"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-mrg-player-added-</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive.</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261204001426</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204001426</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261204022630</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204022630</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261204112136</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204112136</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261204163312</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204163312</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261204180309</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-04-jukahubv2-release-JukaHub-20261204180309</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
   </entry>
 </feed>

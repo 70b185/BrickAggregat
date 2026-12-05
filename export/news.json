@@ -7,6 +7,12 @@
  },
  {
   "date": "2026-12-05",
+  "id": "wakapod-nextui",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
   "id": "uipod",
   "what": "release",
   "detail": "v0.13.4"
@@ -49,6 +55,12 @@
  },
  {
   "date": "2026-12-05",
+  "id": "trimui-game-hub",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
   "id": "trimui-conduit",
   "what": "release",
   "detail": "v0.9.4"
@@ -85,6 +97,12 @@
  },
  {
   "date": "2026-12-05",
+  "id": "slotlike",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
   "id": "retroshelf",
   "what": "release",
   "detail": "v0.8.3"
@@ -115,6 +133,24 @@
  },
  {
   "date": "2026-12-05",
+  "id": "orbit-board-controller",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "id": "mkplay",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "id": "m8-headless-trimui",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
   "id": "kino-video-player-for-sd-card-and-jellyfin",
   "what": "release",
   "detail": "v1.3.1"
@@ -139,6 +175,12 @@
  },
  {
   "date": "2026-12-05",
+  "id": "homeswitch",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
   "id": "gbuc-pak",
   "what": "release",
   "detail": "v1.0.1"
@@ -154,6 +196,18 @@
   "id": "fez",
   "what": "release",
   "detail": "v0.5.22"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "ernte",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "id": "diatom-thangnv",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-05",
@@ -1144,59 +1198,5 @@
   "id": "boombrick-b-side",
   "what": "release",
   "detail": "v0.7.10"
- },
- {
-  "date": "2026-12-01",
-  "id": "boombrick-b-side",
-  "what": "release",
-  "detail": "v0.7.11"
- },
- {
-  "date": "2026-12-01",
-  "id": "boombrick-b-side",
-  "what": "release",
-  "detail": "v0.7.12"
- },
- {
-  "date": "2026-12-01",
-  "id": "boombrick",
-  "what": "release",
-  "detail": "v0.7.0"
- },
- {
-  "date": "2026-12-01",
-  "id": "axiomfold",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-01",
-  "id": "audreybrick",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-01",
-  "id": "armgba-pak",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-01",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-74"
- },
- {
-  "date": "2026-12-01",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-77"
- },
- {
-  "date": "2026-12-01",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-78"
  }
 ]

@@ -52,3 +52,7 @@ projects:
   name: Beat making on the Brick Pro (Ave Mcree)
   note: video description not read yet; possibly Pocket Rocket
   seen: '2026-12-04'
+- repo: https://github.com/yangwu0411/BrickRead
+  name: BrickRead (yangwu0411)
+  note: empty repository so far, described as an EPUB/TXT/Markdown reader for TrimUI Linux handhelds; list once files are pushed
+  seen: '2026-12-05'

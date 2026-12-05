@@ -51,7 +51,8 @@ The workflow only touches generated files. It never edits `data/`.
 5. Music apps get extra care: they are this index's focus. Check `runs_on` and `devices` against the README and
    write the note (what it is, which firmware, notable hardware support such as USB MIDI or USB audio).
 6. New facts for developers (latency, USB, firmware quirks) found in a README or answered in Discussions go into
-   `knowledge/` with a source key in `knowledge/SOURCES.md`.
+   `knowledge/` with a source key in `knowledge/SOURCES.md`. Read every Discussion in `export/discussions.json`, not
+   only answered ones: when one reports a wrong entry (category, device, firmware, note), check it and fix the entry.
 7. `python3 scripts/check_updates.py --only <new ids>` (stores their baseline), `python3 scripts/check_updates.py --ack`,
    set `checked:` in `data/projects.yml` to today, `python3 scripts/rebuild.py`, commit and push.
 

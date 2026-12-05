@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-55 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+60 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,11 +13,12 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.6.0 | 2026-12-04 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
 | [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-11-17 | MIT |
-| [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | Deadcast Recomp SDK | - | - | 2026-11-24 | GPL-2.0 |
-| [Deadstation Portable recomp SDK](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk) | tyrannotorus | Deadstation Portable Recomp SDK | - | - | 2026-11-11 | GPL-3.0 |
+| [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion | - | - | 2026-11-24 | GPL-2.0 |
+| [Deadstation Portable recomp SDK](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk) | tyrannotorus | SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion | - | - | 2026-11-11 | GPL-3.0 |
 | [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-11-12 | MIT |
 | [Developer](https://github.com/josegonzalez/minui-developer-pak) | josegonzalez | A MinUi app that keeps the screen awake for development purposes. | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [diatom](https://github.com/ericreinsmidt/diatom) | ericreinsmidt | Minimal libretro frontend for ~1 GB ARM handhelds, driven over a Unix socket; the emulator behind TortOS. | - | tortos-v2.0.0 | 2026-11-30 | MPL-2.0 |
+| [diatom (thangnv1205)](https://github.com/thangnv1205/diatom) | thangnv1205 | Copy of ericreinsmidt's diatom libretro frontend with its own Brick additions (more cores, rewind, scanline and grid filters). | - | - | 2026-11-07 | MPL-2.0 |
 | [Dot UI](https://github.com/evolver79/nextui-dotui) | evolver79 | Dot, the shared C/SDL2 UI of the Kino, Musicdisk, Tuner and Speed paks. | - | - | 2026-12-02 | MIT |
 | [gptokeyb2](https://github.com/PortsMaster/gptokeyb2) | PortsMaster | GamePad TO Key Board v2 | - | 2026.10.05-1355 | 2026-10-05 | GPL-2.0 |
 | [Handkit](https://github.com/code-beans/handkit) | code-beans | Developer kit for native SDL3 apps: pinned Zig/Clang toolchain (glibc 2.33), PowerVR/Mali backends, helper library, .pak packaging. Tested on the Brick Pro with NextUI. | - | v0.4.0 | 2026-11-15 | MIT |
@@ -38,9 +39,13 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [NixOS on the TrimUI Brick](https://github.com/brittonr/trimui-brick-nixos) | brittonr | Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering. | - | - | 2026-12-03 | GPL-2.0 |
 | [plastron](https://github.com/ericreinsmidt/plastron) | ericreinsmidt | a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2 | - | brick-linux-4.9.191-base | 2026-12-01 | GPL-3.0 |
 | [PocketLAB](https://github.com/saivishnu2299/pocketlab) | saivishnu2299 | Create mini apps for your Brick Pro with your coding agent. | - | v1.1.0 | 2026-11-30 | MIT |
+| [Rally Cross recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion | - | 1.1.2 | 2026-11-07 | other |
 | [Report](https://github.com/josegonzalez/minui-report-pak) | josegonzalez | A MinUI app that generates a report on the device for development purposes | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [Restart ADB](https://github.com/Pobega/adbd-restart-pak) | Pobega | NextUI tool pak that brings adb back on Anbernic H700 devices running BaseOS, without a reboot | - | v0.1.1 | 2026-10-16 | MIT (scripts) |
+| [Rez recomp module (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled) | tyrannotorus | Recompiled game module used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion | - | 1.3.1 | 2026-11-24 | GPL-2.0 |
+| [Soulcalibur: Broken Destiny recomp (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny) | tyrannotorus | Recompiled game module used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion | - | 1.0.1 | 2026-11-11 | GPL-3.0 |
 | [StellarFishery](https://github.com/everlastingfarewell/StellarFishery) | everlastingfarewell | Student ocean-simulation project with a CPU-rendered handheld demo for the Brick Pro stock OS; its notes record the PowerVR limits it ran into. | Stock OS | - | 2026-11-27 | Apache-2.0 |
+| [Tekken 3 recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion | - | 1.3.1 | 2026-11-07 | other |
 | [trimui brick cartridge assets](https://github.com/jkingston/trimui-brick-cartridge-assets) | jkingston | Production cartridge and optical-disc assets for TrimUI Brick firmware | - | v0.2.2 | 2026-11-05 | MIT |
 | [TrimUI Brick emulator](https://github.com/imrmnabil/trimui-brick-emu) | imrmnabil | Runs the Brick's stock system on a Linux PC, for testing without the device. | - | v0.1.1 | 2026-11-11 | GPL-2.0 |
 | [TrimUI Brick resources (audio apps)](https://github.com/sydilaxe/Trimui-Brick-Resources) | sydilaxe | Hardware notes for audio apps on Brick, Hammer and Brick Pro: audio path, buffers, USB audio/MIDI, LEDs, input, sysfs paths, with confidence tags and drop-in C code. | - | - | 2026-11-15 | no licence |

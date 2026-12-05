@@ -221,6 +221,26 @@
   "pushed": "2026-07-22",
   "fork": true
  },
+ "https://github.com/AuraframeLabs/orbit-board-controller": {
+  "head": "1747eabf075514b7dc0a503de943e090630967fc",
+  "last_commit": "2026-12-05",
+  "files": 15,
+  "code_files": 6,
+  "script_files": 1,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-05",
+  "description": "Open-source TrimUI Brick Pro performance controller for Orbit Board FX by Auraframe Labs.",
+  "stars": 0,
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
+  "fork": false
+ },
  "https://github.com/Ayagi3678/mgba-midisync": {
   "head": "c3a279a1cace0e31cff19a1e681c9985abc23f9b",
   "last_commit": "2026-10-09",
@@ -2727,6 +2747,30 @@
   "pushed": "2026-12-05",
   "fork": false
  },
+ "https://github.com/NOMNLworks/HomeSwitch": {
+  "head": "4620c1864dd4029fb628cbc445a44c8658ce1179",
+  "last_commit": "2026-12-04",
+  "files": 9,
+  "code_files": 1,
+  "script_files": 3,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": true,
+  "tagset": "68cb5c31d176",
+  "tags": [
+   "v0.4-beta"
+  ],
+  "tags_all": [
+   "v0.4-beta"
+  ],
+  "checked": "2026-12-05",
+  "description": "A lightweight HOME button utility for the TrimUI Brick Pro running NextUI.",
+  "stars": 0,
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
+  "fork": false
+ },
  "https://github.com/NewAnarchyTaunt/TRIMUI-BRICK-OVERLAYS": {
   "head": "005f1256f6c7c0416ba40bbf067488ed2d72bd39",
   "last_commit": "2026-08-12",
@@ -2744,6 +2788,39 @@
   "tags_all": [],
   "checked": "2026-11-24",
   "pushed": "2026-08-12",
+  "fork": false
+ },
+ "https://github.com/NguyenPhuDuc307/trimui-game-hub": {
+  "head": "0427db9a3f0ba0633bb7963ca69a4dd7c6f127da",
+  "last_commit": "2026-12-05",
+  "files": 18,
+  "code_files": 4,
+  "script_files": 2,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": true,
+  "tagset": "e4a7bba3757a",
+  "tags": [
+   "v1.0.2",
+   "v1.0.3",
+   "v1.0.4",
+   "v1.0.5",
+   "v1.1.0"
+  ],
+  "tags_all": [
+   "v1.0.1",
+   "v1.0.2",
+   "v1.0.3",
+   "v1.0.4",
+   "v1.0.5",
+   "v1.1.0"
+  ],
+  "checked": "2026-12-05",
+  "description": "Launcher tiếng Việt cho TrimUI Brick Pro chạy StockOS",
+  "stars": 1,
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
   "fork": false
  },
  "https://github.com/OCKM-STUDIO/OCKMTRKR": {
@@ -3142,6 +3219,41 @@
   "stars": 3,
   "created": "2026-11-20",
   "pushed": "2026-12-02",
+  "fork": false
+ },
+ "https://github.com/Pobega/nextui-slotlike-pak": {
+  "head": "a30e9ae8124ed3b865b63129c89960944139269c",
+  "last_commit": "2026-12-04",
+  "files": 42,
+  "code_files": 25,
+  "script_files": 1,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "pak": {
+   "name": "Slotlike",
+   "version": "v0.1.0",
+   "type": "TOOL",
+   "description": "Tactile physical-media shelf launcher UI (cartridges & discs) for NextUI using your existing emulators, ROMs, and boxart",
+   "author": "SerPbone",
+   "platforms": [
+    "h700",
+    "tg5040"
+   ]
+  },
+  "has_pak_dir": true,
+  "tagset": "f053ddb33a01",
+  "tags": [
+   "v0.1.0"
+  ],
+  "tags_all": [
+   "v0.1.0"
+  ],
+  "checked": "2026-12-05",
+  "description": "Tactile physical-media shelf launcher UI (cartridges, floppies & discs) for NextUI handhelds",
+  "stars": 0,
+  "created": "2026-12-04",
+  "pushed": "2026-12-04",
   "fork": false
  },
  "https://github.com/Ponjen/Vibe-A-Vibecoded-Music-Player-for-the-TrimUI-Brick": {
@@ -5535,29 +5647,29 @@
   "pushed": "2026-09-19",
   "fork": false
  },
- "https://github.com/aweigit/EKA2L1-MiyooFlip": {
+ "https://github.com/aweigit/EKA2L1-Handheld": {
   "head": "c587477f889c14118093eda8e024fcb6ff11154d",
   "last_commit": "2026-12-05",
   "files": 22085,
   "code_files": 14334,
+  "script_files": 117,
+  "binary_files": 18,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "has_pak_dir": false,
+  "tagset": "9f4e9aeb54f5",
   "tags": [
    "v1.0",
    "v1.1"
   ],
-  "description": "This is a port of EKA2L1 for the Linux platform, supporting aarch64 handhelds (Trimui Brick, Miyoo Flip) and x64 Ubuntu",
-  "stars": 6,
-  "created": "2026-06-18",
-  "script_files": 117,
-  "binary_files": 18,
-  "tagset": "9f4e9aeb54f5",
   "tags_all": [
    "v1.0",
    "v1.1"
   ],
   "checked": "2026-12-05",
+  "description": "This is a port of EKA2L1 for the Linux platform, supporting aarch64 handhelds (Trimui Brick, Miyoo Flip) and x64 Ubuntu",
+  "stars": 6,
+  "created": "2026-06-18",
   "pushed": "2026-12-05",
   "fork": false
  },
@@ -9835,6 +9947,39 @@
   "pushed": "2026-12-02",
   "fork": false
  },
+ "https://github.com/jeremieb/wakapod-clients": {
+  "head": "b77a81e944a86e11ab28c04ab4b93fbd55b15ea4",
+  "last_commit": "2026-12-05",
+  "files": 2,
+  "code_files": 0,
+  "script_files": 0,
+  "binary_files": 0,
+  "license": null,
+  "pak": {
+   "name": "Wakapod",
+   "version": "v0.1.1",
+   "type": "TOOL",
+   "description": "Listen to your Wakapod podcasts: sign in at wakapod.app/link and play the episode you were listening to.",
+   "author": "Wakapod",
+   "platforms": [
+    "tg5040"
+   ]
+  },
+  "has_pak_dir": false,
+  "tagset": "61c5fca8cfdf",
+  "tags": [
+   "v0.1.1"
+  ],
+  "tags_all": [
+   "v0.1.1"
+  ],
+  "checked": "2026-12-05",
+  "description": "Wakapod Alternate Clients",
+  "stars": 0,
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
+  "fork": false
+ },
  "https://github.com/jitdor/brickdrop": {
   "head": "55f363a95a60b78c2b05f4c5c50b7c85e23e00fb",
   "last_commit": "2026-09-29",
@@ -13444,6 +13589,26 @@
   "pushed": "2026-06-13",
   "fork": false
  },
+ "https://github.com/monokromomusic/mkplay": {
+  "head": "5f2ef13a2e4525e9c7f3cceef7b56cf9f95dec91",
+  "last_commit": "2026-12-05",
+  "files": 41,
+  "code_files": 16,
+  "script_files": 1,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "other",
+  "has_pak_dir": false,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-05",
+  "description": "Un deck de bolsillo para la TrimUI Brick. Dos Bricks son dos CDJs. Por Monokromo.",
+  "stars": 0,
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
+  "fork": false
+ },
  "https://github.com/movsb/fbui": {
   "head": "99e7de3a98c154c798303ff2fd6514fda2c9ccf1",
   "last_commit": "2026-11-27",
@@ -14517,6 +14682,30 @@
   "description": "NextUI Pak Store publishing repo",
   "stars": 0,
   "created": "2026-09-15",
+  "pushed": "2026-12-05",
+  "fork": false
+ },
+ "https://github.com/oskar-szulc/m8-headless-trimui": {
+  "head": "72965048b550caeb13cceff7befa7624ea30fac7",
+  "last_commit": "2026-12-04",
+  "files": 26,
+  "code_files": 2,
+  "script_files": 13,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "7ac19ee15755",
+  "tags": [
+   "v1.0.0"
+  ],
+  "tags_all": [
+   "v1.0.0"
+  ],
+  "checked": "2026-12-05",
+  "description": "Dirtywave M8 Headless (m8c) launcher with USB-C & Bluetooth phone audio sampling for TrimUI Brick (Knulli)",
+  "stars": 0,
+  "created": "2026-12-04",
   "pushed": "2026-12-05",
   "fork": false
  },
@@ -16623,6 +16812,26 @@
   "stars": 0,
   "created": "2026-11-18",
   "pushed": "2026-11-22",
+  "fork": false
+ },
+ "https://github.com/thangnv1205/diatom": {
+  "head": "1bce4f1021db502e9cdcb8285925ef519aab45ca",
+  "last_commit": "2026-11-07",
+  "files": 74,
+  "code_files": 62,
+  "script_files": 1,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MPL-2.0",
+  "has_pak_dir": false,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-05",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
   "fork": false
  },
  "https://github.com/thanhhaiwork1998/ClassicPod": {

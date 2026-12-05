@@ -31,8 +31,119 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-04'
+checked: '2026-12-05'
 projects:
+- id: mkplay
+  name: MKPLAY
+  author: monokromomusic
+  category: music-make
+  repo: https://github.com/monokromomusic/mkplay
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: Single-deck DJ player (alpha) for the Brick on KNULLI, so two Bricks act as two CDJs; BPM and key analysis, key
+    lock, hotcues, loops and pitch. A Python/pygame port plus a browser prototype; source visible, all rights reserved.
+  links:
+    demo: https://monokromomusic.github.io/mkplay/
+  added: '2026-12-05'
+- id: m8-headless-trimui
+  name: m8-headless-trimui
+  author: oskar-szulc
+  category: music-make
+  repo: https://github.com/oskar-szulc/m8-headless-trimui
+  aliases:
+  - M8 Launcher
+  runs_on:
+  - knulli
+  - portmaster
+  devices:
+  - brick
+  note: Launcher for m8c with a Teensy-based M8 Headless on the top USB-C port; the bottom port becomes a USB audio
+    gadget for sampling into or recording from the M8, plus Bluetooth phone audio into the M8 and USB MIDI pass-through.
+  added: '2026-12-05'
+- id: orbit-board-controller
+  name: Orbit Board Controller
+  author: AuraframeLabs
+  category: music-make
+  repo: https://github.com/AuraframeLabs/orbit-board-controller
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: Brick Pro app that plays the Orbit Board FX VST3 effect in FL Studio over the local network from the buttons and
+    sticks; the audio runs in the Windows plugin, which is distributed separately.
+  added: '2026-12-05'
+- id: ernte
+  name: ERNTE
+  author: grosserd5
+  category: music-make
+  url: https://grosserd5.gumroad.com/l/ernte
+  runs_on: []
+  devices:
+  - brick
+  note: Listening sampler that turns incoming sound into playable pads, for the Brick (separate RG40XX H build). Gumroad
+    download, no public source.
+  links:
+    video: https://www.youtube.com/watch?v=Ei_p5zmD9jY
+  added: '2026-12-05'
+- id: wakapod-nextui
+  name: Wakapod for NextUI
+  author: jeremieb
+  category: music-play
+  repo: https://github.com/jeremieb/wakapod-clients
+  runs_on:
+  - nextui
+  devices:
+  - brick
+  - smart-pro
+  note: Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the
+    other Wakapod apps. Releases only in this repo.
+  added: '2026-12-05'
+- id: trimui-game-hub
+  name: Game Hub
+  author: NguyenPhuDuc307
+  category: os
+  repo: https://github.com/NguyenPhuDuc307/trimui-game-hub
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: Vietnamese-language game and app launcher in Python/SDL2 for the Brick Pro stock OS, optionally started at boot.
+  added: '2026-12-05'
+- id: slotlike
+  name: Slotlike
+  author: Pobega
+  category: os
+  repo: https://github.com/Pobega/nextui-slotlike-pak
+  runs_on:
+  - nextui
+  devices:
+  - brick
+  - smart-pro
+  note: NextUI pak that shows a curated NextUI collection as a shelf of cartridges and discs and launches them with
+    NextUI's own emulators.
+  added: '2026-12-05'
+- id: homeswitch
+  name: HomeSwitch
+  author: NOMNLworks
+  category: app
+  repo: https://github.com/NOMNLworks/HomeSwitch
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  added: '2026-12-05'
+- id: diatom-thangnv
+  name: diatom (thangnv1205)
+  author: thangnv1205
+  category: dev
+  repo: https://github.com/thangnv1205/diatom
+  devices:
+  - brick
+  note: Copy of ericreinsmidt's diatom libretro frontend with its own Brick additions (more cores, rewind, scanline and
+    grid filters).
+  added: '2026-12-05'
 - id: m8c-brick-pro-stock
   name: m8c for Brick Pro (stock OS)
   author: mauSuaza
@@ -2065,10 +2176,12 @@ projects:
     - Emulators
   added: '2026-11-24'
 - id: eka2l1-miyooflip
-  name: EKA2L1 MiyooFlip
+  name: EKA2L1 Handheld
   author: aweigit
   category: emulator
-  repo: https://github.com/aweigit/EKA2L1-MiyooFlip
+  repo: https://github.com/aweigit/EKA2L1-Handheld
+  aliases:
+  - EKA2L1 MiyooFlip
   runs_on: []
   devices:
   - brick
@@ -5280,12 +5393,12 @@ projects:
 - id: deadcast-rez
   name: Rez recomp module (Deadcast)
   author: tyrannotorus
-  category: emulator
+  category: dev
   repo: https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled
-  runs_on:
-  - nextui
   devices:
   - brick
+  note: Recompiled game module used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's
+    correction, Discussion #1).
   added: '2026-11-24'
 - id: deadcast-recomp-sdk
   name: Deadcast recomp SDK
@@ -5294,16 +5407,18 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk
   devices:
   - brick
+  note: SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's
+    correction, Discussion #1).
   added: '2026-11-24'
 - id: deadstation-portable-soulcalibur
   name: 'Soulcalibur: Broken Destiny recomp (Deadstation Portable)'
   author: tyrannotorus
-  category: emulator
+  category: dev
   repo: https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny
-  runs_on:
-  - nextui
   devices:
   - brick
+  note: Recompiled game module used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's
+    correction, Discussion #1).
   added: '2026-11-24'
 - id: deadstation-portable-recomp-sdk
   name: Deadstation Portable recomp SDK
@@ -5312,26 +5427,28 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk
   devices:
   - brick
+  note: SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's
+    correction, Discussion #1).
   added: '2026-11-24'
 - id: deadstation-tekken3
   name: Tekken 3 recomp (Deadstation)
   author: tyrannotorus
-  category: emulator
+  category: dev
   repo: https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3
-  runs_on:
-  - nextui
   devices:
   - brick
+  note: Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's
+    correction, Discussion #1).
   added: '2026-11-24'
 - id: deadstation-rally-cross
   name: Rally Cross recomp (Deadstation)
   author: tyrannotorus
-  category: emulator
+  category: dev
   repo: https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross
-  runs_on:
-  - nextui
   devices:
   - brick
+  note: Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's
+    correction, Discussion #1).
   added: '2026-11-24'
 - id: pocketlab
   name: PocketLAB
