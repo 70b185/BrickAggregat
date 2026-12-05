@@ -2,14 +2,14 @@
 
 Guides, docs, installers and companion apps on a computer or phone.
 
-26 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+26 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [brickdrop](https://github.com/jitdor/brickdrop) | jitdor | Native macOS ROM importer and metadata cleaner for the TRIMUI Brick Pro | - | v1.2.1 | 2026-09-29 | MIT |
 | [BRIXEQ manual (Spanish)](https://github.com/alejandroid80/brixeq-manual) | alejandroid80 |  | - | - | 2026-11-17 | no licence (no source) |
 | [cartwright](https://github.com/chiotas/cartwright) | chiotas | Build the SD card of a modern retro handheld with Claude Code. TrimUI Brick Pro / NextUI verified, portable to any libretro handheld. | - | - | 2026-09-10 | MIT |
-| [ChaOS Installer](https://github.com/SkyWalker541/ChaOS-Installer) | SkyWalker541 |  | - | v1.1.0 | 2026-12-02 | GPL-3.0 |
+| [ChaOS Installer](https://github.com/SkyWalker541/ChaOS-Installer) | SkyWalker541 |  | - | v1.1.0 | 2026-12-04 | GPL-3.0 |
 | [Dronage Terminal manual (Spanish)](https://github.com/alejandroid80/dronage-terminal-manual) | alejandroid80 |  | - | - | 2026-11-15 | no licence (no source) |
 | [M8 enclosure for Brick Hammer](https://github.com/korsakov/Enclosure-BrickHammer-M8) | korsakov | Printable case that mounts a Teensy 4.1 running M8 Headless on the back of the Brick Hammer. | - | - | 2026-11-28 | other |
 | [Mee-a-rai RomStore](https://github.com/namememem02-ui/Mee-a-rai-RomStore) | namememem02-ui | Wireless LAN ROM Bridge & Sync Utility between PC and Retro Handhelds (TrimUI / NextUI) | - | v1.2.6 | 2026-11-03 | MIT |

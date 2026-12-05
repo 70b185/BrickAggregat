@@ -2,11 +2,11 @@
 
 Stores, system tools, network, sync, ROM management and everything else on the device.
 
-141 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+141 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
-| [1Retro Sync](https://github.com/one-retro/1retro-nextui) | one-retro | NextUI Pak Store publishing repo | NextUI, MinUI | v0.12.3 | 2026-12-02 | MIT (scripts) |
+| [1Retro Sync](https://github.com/one-retro/1retro-nextui) | one-retro | NextUI Pak Store publishing repo | NextUI, MinUI | v0.12.4 | 2026-12-04 | MIT (scripts) |
 | [Another Cheat Downloader](https://github.com/ExpandedPlum/another-nextui-cheat-downloader) | ExpandedPlum | A MinUI pak for downloading cheat files from the Libretro database | NextUI, MinUI | v1.0.0 | 2026-10-11 | MIT (scripts) |
 | [Artwork Scraper](https://github.com/josegonzalez/minui-artwork-scraper-pak) | josegonzalez | A MinUI app that scrapes artwork for your MinUI or NextUI device | NextUI, MinUI | 0.10.1 | 2026-12-02 | MIT (scripts) |
 | [Auto Power Down](https://github.com/lmerriam/nextui-auto-power-off) | lmerriam | NextUI pak: turns your handheld off after it has been asleep for a time you choose. Games resume where you left off. | NextUI | v1.1.0 | 2026-11-16 | MIT (scripts) |
@@ -37,12 +37,13 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Favorites](https://github.com/ben16w/minui-favorites) | ben16w | App to manage a Favorites collection in MinUI and NextUI. | NextUI, MinUI | 1.0.2 | 2026-11-10 | MIT (scripts) |
 | [File Browser](https://github.com/josegonzalez/minui-filebrowser-pak) | josegonzalez | A MinUI app wrapping filebrowser, an http file server | NextUI, MinUI | 0.10.0 | 2026-09-27 | MIT (scripts) |
 | [GameScreenTranslator](https://github.com/gianghamk-hash/GameScreenTranslator-PortMaster) | gianghamk-hash |  | Stock OS | pm-v1.5 | 2026-11-28 | no licence |
+| [Gift Code](https://github.com/dalexanco/nextui-gift-code) | dalexanco | A plugin (pak) for nextui retro gaming os that let user 'unlock' games using gift-codes (for kids) | NextUI | v1.0.0 | 2026-12-04 | no licence |
 | [Goblin Link](https://github.com/travis-mcdevitt/goblin-link) | travis-mcdevitt | Goblin Link: a handheld companion for Muse | NextUI | v0.1.1 | 2026-11-20 | Apache-2.0 |
 | [Grout](https://github.com/rommapp/grout) | rommapp | A RomM Client for your Linux retro handheld | NextUI, MinUI, KNULLI, muOS, spruce, Stock OS | v5.4.1.0 | 2026-11-10 | MIT |
-| [Handheld Home Assistant](https://github.com/marek-nereca/hhha) | marek-nereca | Handheld Home Assistant — a Rust + SDL2 remote control for Home Assistant on the TrimUI Brick (NextUI/MinUI) | NextUI, MinUI | - | 2026-11-28 | MIT |
+| [Handheld Home Assistant](https://github.com/marek-nereca/hhha) | marek-nereca | Handheld Home Assistant — a Rust + SDL2 remote control for Home Assistant on the TrimUI Brick (NextUI/MinUI) | NextUI, MinUI | - | 2026-12-05 | MIT |
 | [handheld-link-cores](https://github.com/bronzedragon/handheld-link-cores) | bronzedragon | Link-cable and local-wireless multiplayer for two retro handhelds over network: patched RetroArch cores for GB/GBC, GBA, DS, WonderSwan, Neo Geo Pocket and Game Gear, plus netplay fixes for MAME 2003-Plus, FBNeo, MSX and DOS. Prebuilt for aarch64 Linux (KNULLI). | - | - | 2026-10-29 | GPL-3.0 |
 | [Itch.io Store](https://github.com/carroarmato0/NextUI-Itchio-Pak) | carroarmato0 | Browse and download GB/GBC games from Itch.io's GB Studio collection | NextUI, muOS | v1.1.1 | 2026-11-09 | MIT |
-| [JukaHubV2](https://github.com/jukaLang/JukaHubV2) | jukaLang | Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer | Stock OS | JukaHub-20261204180309 | 2026-12-04 | AGPL-3.0 |
+| [JukaHubV2](https://github.com/jukaLang/JukaHubV2) | jukaLang | Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer | Stock OS | JukaHub-20261205064502 | 2026-12-05 | AGPL-3.0 |
 | [leviathan scraper](https://github.com/du-aite/leviathan-scraper) | du-aite | Box art scraper for Trimui Brick Pro | Stock OS | v1.0.0 | 2026-09-10 | MIT |
 | [LoLo](https://github.com/alejandroid80/LoLo) | alejandroid80 | Pequeño proyecto de asistente de IA en Español para la Trimui Brick | NextUI | - | 2026-11-20 | no licence |
 | [M3U Manager](https://github.com/josegonzalez/minui-m3u-manager-pak) | josegonzalez | A MinUI pak that manages M3U files for your emulators | NextUI, MinUI | 0.3.0 | 2026-09-28 | MIT (scripts) |
@@ -67,7 +68,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Pocket Controller](https://github.com/fnune/pocket-controller) | fnune | Turn your handheld into a plug-and-play USB controller | NextUI | v0.3.0 | 2026-12-04 | AGPL-3.0 |
 | [pocket hermes](https://github.com/ptaranat/pocket-hermes) | ptaranat | A handheld voice client for Hermes Agent on the TrimUI Brick | Stock OS | - | 2026-11-06 | MIT |
 | [Pocket Tunnel](https://github.com/fnune/pocket-tunnel) | fnune | A VPN tunnel pak for NextUI handhelds, using the wireguard-go library | NextUI | v0.1.0 | 2026-12-04 | MIT |
-| [Pokémon Manager](https://github.com/ProClifo/NextUI-Pokemon-Manager) | ProClifo | PKHeX-powered save manager: move Pokémon between games, perform trade evolutions, and inject Mystery Gifts, Mystery Events and e-Reader cards. | NextUI | v0.2.58 | 2026-11-12 | other |
+| [Pokémon Manager](https://github.com/ProClifo/NextUI-Pokemon-Manager) | ProClifo | PKHeX-powered save manager: move Pokémon between games, perform trade evolutions, and inject Mystery Gifts, Mystery Events and e-Reader cards. | NextUI | v0.2.59 | 2026-12-05 | other |
 | [PowerTunerBrick](https://github.com/Shizzle904/PowerTunerBrick) | Shizzle904 | Native C99 + SDL2 power telemetry, CPU underclock/undervolt & thermal tuner, USB OTG control and transparent PC-style OSD for Trimui Brick (TG3040 / Allwinner A133P) | Stock OS | v1.0.0 | 2026-12-04 | GPL-3.0 |
 | [pr0 retroconsole](https://github.com/slickor/pr0-retroconsole) | slickor | Nativer pr0gramm Client für Linux Retro-Gaming-Handhelds (R36S, TrimUI Smart Pro, ArkOS, CrossMix-OS, Knulli, PortMaster). 60 FPS Videos mit Sound, QR-Code Smartphone-Login & originaler pr0.app Look. | KNULLI, CrossMix, PortMaster | v0.4.12 | 2026-10-25 | MIT |
 | [Profiles](https://github.com/bmpriest/nextui-profiles-pak) | bmpriest | Create and switch between profiles, each with their own saves, save states and settings. | NextUI, MinUI | 0.3.0 | 2026-10-18 | no licence (scripts) |
@@ -76,10 +77,10 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Random Game Plus](https://github.com/CyberAly/minui-random-game-pak-plus) | CyberAly | Enhanced MinUI/NextUI random game pak featuring interactive cover art previews, instant re-roll controls, and smarter ROM scanning. | NextUI, MinUI | 0.7.0 | 2026-11-24 | MIT (scripts) |
 | [Remote Terminal](https://github.com/josegonzalez/minui-remote-terminal-pak) | josegonzalez | A MinUI app that starts a browser-based remote terminal. | NextUI, MinUI | 0.9.0 | 2026-09-27 | MIT |
 | [RetroArch Core Saves](https://github.com/bmpriest/nextui-retroarch-core-saves-pak) | bmpriest | Adapt NextUI's save game file handling to be more compatible with SyncThing: converts all of your .sav files to .srm and puts them in /Saves/Cores in RetroArch core name folders. | NextUI | 0.7.1 | 2026-10-18 | MIT (scripts) |
-| [retroshelf tracker](https://github.com/retroshelf-org/linux) | retroshelf-org | Sync NextUI play sessions to retroshelf | NextUI | v0.8.2 | 2026-12-03 | no licence (no source) |
+| [retroshelf tracker](https://github.com/retroshelf-org/linux) | retroshelf-org | Sync NextUI play sessions to retroshelf | NextUI | v0.8.3 | 2026-12-04 | no licence (no source) |
 | [retsurf](https://github.com/mxmgorin/retsurf) | mxmgorin | Gamepad-first web browser on Servo. Runs on 128 MB retro handhelds, Kindle, Android, Linux, Windows and macOS | - | v0.12.0 | 2026-12-03 | GPL-3.0 |
 | [Romoogle](https://github.com/mattcarvercom/romoogle) | mattcarvercom | Indexed ROM search for NextUI/MinUI handhelds. | NextUI, MinUI | v1.0.0 | 2026-10-20 | MIT |
-| [Samba Sync](https://github.com/dalexanco/nextui-samba-sync) | dalexanco | Pull-sync folders from Samba/SMB shares onto the SD card, declared in one config file. | NextUI | v0.2.0 | 2026-11-17 | no licence |
+| [Samba Sync](https://github.com/dalexanco/nextui-samba-sync) | dalexanco | Pull-sync folders from Samba/SMB shares onto the SD card, declared in one config file. | NextUI | v0.2.0 | 2026-12-04 | no licence |
 | [Save Sync](https://github.com/1DeX6/save-sync) | 1DeX6 | Save Sync — automatic cloud sync of saves between devices, ROM copy and download for Batocera / KNULLI / Recalbox. Play on one device, continue on another from the same spot. | KNULLI | v1.6.1 | 2026-12-02 | MIT (scripts) |
 | [ScrapeGoat](https://github.com/Helaas/nextui-scrapegoat-pak) | Helaas | Scrape artwork from ScreenScraper.fr and download cheats from Libretro for your ROM library. | NextUI | v2.3.0 | 2026-09-10 | MIT |
 | [Screenshot Monitor](https://github.com/josegonzalez/minui-screenshot-monitor-pak) | josegonzalez | A MinUI app allowing for taking screenshots on the device using a hotkey | NextUI, MinUI | 0.10.1 | 2026-09-27 | MIT (scripts) |
@@ -114,7 +115,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [YouTube Subs](https://github.com/TheProductAgency/nextui-youtube-subs) | TheProductAgency | A live YouTube subscriber counter for the TrimUI Brick (NextUI). Set it up by scanning a QR code with your phone. | NextUI | v1.0.0 | 2026-10-24 | MIT |
 | [8bit-Numera](https://github.com/naveensiva/Trimui-8bit-Numera) | naveensiva | 8bit-Numera is a simple, no-nonsense calculator designed for the TrimUI Brick and other retro handhelds. | NextUI | v1.0.0 | 2025-10-20 | MIT |
 | [BMO](https://github.com/carroarmato0/nextui-bmo-pak) | carroarmato0 | BMO AI Game Assistant for NextUI | NextUI | v1.0.1 | 2026-06-22 | MIT |
-| [Collections Editor](https://github.com/laesetuc/minui-collections-editor) | laesetuc | A utility for editing MinUI game collections. | NextUI, MinUI | 0.2.0 | 2025-05-23 | MIT (scripts) |
+| [Collections Editor](https://github.com/laesetuc/minui-collections-editor) | laesetuc | An utility for editing MinUI game collections | NextUI, MinUI | 0.2.0 | 2025-05-23 | MIT (scripts) |
 | [continuity](https://github.com/jreinach-alt/continuity) | jreinach-alt | Never lose a save. Cross-platform SRAM save sync for retro handhelds — git as the transport, your own private GitHub repo as the server. TrimUI Brick (NextUI) today; OnionOS, RetroDeck, and Android next. | NextUI | - | 2026-07-09 | MIT |
 | [Dot File Cleaner](https://github.com/laesetuc/minui-dotclean-pak) | laesetuc | Small utility to clean the filesystem of Mac operating system files. | NextUI, MinUI | 0.2.0 | 2025-05-18 | MIT (scripts) |
 | [Dropbear Server (SSH)](https://github.com/josegonzalez/minui-dropbear-server-pak) | josegonzalez | A MinUI app wrapping dropbear, an ssh server | NextUI, MinUI | 0.9.0 | 2026-06-18 | MIT (scripts) |
@@ -123,7 +124,6 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Fuhgeddaboudit](https://github.com/ericreinsmidt/nextui-fuhgeddaboudit) | ericreinsmidt | Game Tracker database cleaner for NextUI on TrimUI devices | NextUI | v0.3.0 | 2026-05-28 | MIT |
 | [Function Key Editor](https://github.com/josegonzalez/trimui-brick-fn-editor-pak) | josegonzalez | A TrimUI Brick app wrapping the built-in Function Key Editor app | NextUI, MinUI | 0.4.0 | 2026-06-18 | MIT (scripts) |
 | [Game Manager](https://github.com/BrandonKowalski/nextui-game-manager) | BrandonKowalski | Manage your games on device | NextUI | v2.9.0 | 2026-07-16 | MIT |
-| [Gift Code](https://github.com/dalexanco/nextui-gift-code) | dalexanco | A plugin (pak) for nextui retro gaming os that let user 'unlock' games using gift-codes (for kids) | NextUI | v1.0.0 | 2026-08-24 | no licence |
 | [H-Stick](https://placebo-yue.itch.io/h-stick) | placebo-yue | Turns the handheld into a PC joystick. itch.io download. | KNULLI | - | - | no licence (no source) |
 | [ha retroconsole](https://github.com/slickor/ha-retroconsole) | slickor | A lightweight, controller-driven Home Assistant client for Linux-based retro handhelds. Optimized for PortMaster devices (R36S, TrimUI Smart Pro) with a native SDL2 retro UI. | KNULLI, muOS, spruce, PortMaster | v0.35.0 | 2026-06-24 | MIT |
 | [Joe's Calibrage](https://github.com/Helaas/nextui-Joe-s-Calibrage-pak) | Helaas | Between the two of us, we’ll find a way to work it out. | NextUI | v0.2.0 | 2026-07-16 | MIT |
@@ -140,7 +140,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [RaceSlate](https://github.com/Lin0u0/nextui-raceslate-pak) | Lin0u0 | Independent Formula racing season companion for TrimUI Brick and NextUI | NextUI | v0.1.0 | 2026-07-11 | GPL-3.0 |
 | [RepeatNow](https://github.com/Lin0u0/NextUI-RepeatNow-Pak) | Lin0u0 | A TrimUI Brick vocabulary trainer with direct Anki deck import. | NextUI | v0.1.0 | 2026-04-10 | no licence |
 | [Rom Inspector](https://github.com/gabrielpsp/Rom-Inspector-pak) | gabrielpsp | Shell script  to manage and audit ROM libraries on NextUI | NextUI | V1.1.0 | 2026-07-25 | CC0-1.0 (scripts) |
-| [Search Pak](https://github.com/laesetuc/minui-search-pak) | laesetuc | An app for searching your ROM collection. | NextUI, MinUI | 0.5.0 | 2025-05-23 | MIT (scripts) |
+| [Search Pak](https://github.com/laesetuc/minui-search-pak) | laesetuc | A MinUI app that allows searching of ROM collections. | NextUI, MinUI | 0.5.0 | 2025-05-23 | MIT (scripts) |
 | [SFTPGO Server](https://github.com/josegonzalez/minui-sftpgo-server-pak) | josegonzalez | A Minui app wrapping sftpgo, an sftp server. | NextUI, MinUI | 0.7.0 | 2026-06-19 | MIT (scripts) |
 | [Swap](https://github.com/carroarmato0/NextUI-Swap-Pak) | carroarmato0 | NextUI Pak which adds swap space management | NextUI | v0.1.0 | 2026-08-05 | MIT |
 | [trimui brick pro fnkey mod](https://github.com/nezyuske/trimui-brick-pro-fnkey-mod) | nezyuske | Use the front Fn keys (F1/F2) as RetroArch hotkeys on the TrimUI Brick Pro | Stock OS | v1.1.0 | 2026-08-29 | MIT (scripts) |

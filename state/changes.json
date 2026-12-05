@@ -1737,5 +1737,299 @@
   "id": "nxpatch-brick-pro",
   "what": "release",
   "detail": "v1.2"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "gift-code",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261205004624"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261205034139"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261205064502"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "pok-mon-manager",
+  "what": "release",
+  "detail": "v0.2.59"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "pok-mon-manager",
+  "what": "release",
+  "detail": "v0.2.60-beta.1"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "brickio",
+  "what": "release",
+  "detail": "v0.4.0"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "brickio",
+  "what": "release",
+  "detail": "v0.5.0"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "brickio",
+  "what": "release",
+  "detail": "v0.6.0"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "eka2l1-miyooflip",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "ruffle-miyooflip",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "kino-video-player-for-sd-card-and-jellyfin",
+  "what": "release",
+  "detail": "v1.3.1"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "thortracker",
+  "what": "release",
+  "detail": "v1.3.3"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "brickchord",
+  "what": "release",
+  "detail": "studio-v0.9.0"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-columbiastreet",
+  "what": "release",
+  "detail": "v0.6.4"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-columbiastreet",
+  "what": "release",
+  "detail": "v0.6.5"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-conduit",
+  "what": "release",
+  "detail": "v0.9.4"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-conduit",
+  "what": "release",
+  "detail": "v0.9.5"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-hi5",
+  "what": "release",
+  "detail": "v0.7.5"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-jaffedrone",
+  "what": "release",
+  "detail": "v0.9.0"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-radioscan",
+  "what": "release",
+  "detail": "v0.8.0"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-radioscan",
+  "what": "release",
+  "detail": "v0.8.1"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-trimfx",
+  "what": "release",
+  "detail": "v0.5.2"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimui-trimfx",
+  "what": "release",
+  "detail": "v0.5.5"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "uipod",
+  "what": "release",
+  "detail": "v0.13.4"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "music-player-nborodikhin",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "internal",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.5-test"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.5"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.7-test"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "pocket-ui",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "1retro-sync",
+  "what": "release",
+  "detail": "v0.12.4"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "brickworld",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "v1.1.1-rc.11"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "chaos-installer",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "samba-sync",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "spruce-ports-free-games",
+  "what": "commits",
+  "detail": "last commit 2026-12-04"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "retroshelf",
+  "what": "release",
+  "detail": "v0.8.3"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "amalthea",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261205014350-2026.12.05.014350"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261205015913-2026.12.05.015913"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.21"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.5.22"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "trimhack",
+  "what": "release",
+  "detail": "v0.5.0"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "gbuc-pak",
+  "what": "release",
+  "detail": "v1.0.1"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "hhha",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "hexhaven",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "samplerboy",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "mrg-player",
+  "what": "commits",
+  "detail": "last commit 2026-12-05"
  }
 ]

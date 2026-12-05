@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-55 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+55 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [Apostrophe](https://github.com/Helaas/Apostrophe) | Helaas | Header-only C UI toolkit for NextUI paks. | - | v1.2.0 | 2026-09-11 | MIT |
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-10-22 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
-| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.2.0 | 2026-11-20 | GPL-3.0 |
+| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.6.0 | 2026-12-04 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
 | [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-11-17 | MIT |
 | [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | Deadcast Recomp SDK | - | - | 2026-11-24 | GPL-2.0 |

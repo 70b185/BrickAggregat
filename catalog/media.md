@@ -2,14 +2,14 @@
 
 Video, TV, readers, galleries.
 
-24 entries, generated 2026-12-04 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+24 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Gallery Pak](https://github.com/josegonzalez/minui-gallery-pak) | josegonzalez | A MinUI app that starts a viewing Gallery for your Screenshots | NextUI, MinUI | 0.5.0 | 2026-09-27 | MIT (scripts) |
 | [Immich Sync](https://github.com/amn-96/nextui-immich-screenshot-sync) | amn-96 | Immich viewer and screenshot sync utility NextUI pak. | NextUI, muOS | v1.3.0 | 2026-10-29 | MIT |
 | [JellyfinBrick](https://github.com/Shizzle904/JellyfinBrick) | Shizzle904 | Native C99 + SDL2 + GLES2 Jellyfin video & offline client for Trimui Brick (Stock OS) | Stock OS | v1.2.0 | 2026-11-28 | GPL-3.0 |
-| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding | NextUI | v1.3.0 | 2026-12-02 | MIT |
+| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding | NextUI | v1.3.1 | 2026-12-05 | MIT |
 | [MPV for Trimui Brick](https://github.com/gabrie/MPV-for-Trimui-Brick) | gabrie | Standalone video Player supports DLNA for Trimui Brick original system | CrossMix, Stock OS | v1.0 | 2026-10-27 | GPL-3.0 |
 | [NXT Retro BookNest](https://github.com/SpringThong/NXT-Retro-BookNest) | SpringThong |  | - | v1.4 | 2026-11-01 | no licence (no source) |
 | [NXT Retro BrickTok](https://github.com/SpringThong/NXT-Retro-BrickTok) | SpringThong |  | Stock OS, NX Redux, NextUI | v2.0 | 2026-12-04 | no licence (no source) |

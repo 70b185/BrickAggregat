@@ -1,54 +1,23 @@
 [
  {
-  "url": "https://github.com/kal558/newvegas-smart-pro",
-  "title": "kal558/newvegas-smart-pro",
-  "desc": "Fallout: New Vegas running natively on the TrimUI Smart Pro, from your own copy of the game (a port of New Vitas)",
-  "date": "2026-12-04",
+  "url": "https://github.com/aweigit/EKA2L1-Handheld",
+  "title": "aweigit/EKA2L1-Handheld",
+  "desc": "This is a port of EKA2L1 for the Linux platform, supporting aarch64 handhelds (Trimui Brick, Miyoo Flip) and x64 Ubuntu",
+  "date": "2026-12-05",
   "fork": false,
   "links": [],
   "found_by": [
-   "trimui"
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)",
+   "topic:trimui"
   ]
  },
  {
-  "url": "https://github.com/JuggyMcNutty/deusex-launcher",
-  "title": "JuggyMcNutty/deusex-launcher",
-  "desc": "DXLauncher, a launcher for Deus Ex on DXEngine, for Linux, Windows, the TrimUI Smart Pro and the Xbox 360, and the original DeusEx.exe recreated for Linux.",
-  "date": "2026-12-04",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui"
-  ]
- },
- {
-  "url": "https://github.com/henrim3/samplerboy",
-  "title": "henrim3/samplerboy",
-  "desc": "",
-  "date": "2026-12-04",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/websanya/muos-neoretro",
-  "title": "websanya/muos-neoretro",
-  "desc": "NeoRetro Dark & Light — multi-resolution showcase theme (5 native resolutions) & smart on-device Companion Pack for muOS Andromeda 2606.0+.",
-  "date": "2026-12-04",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "topic:trimui",
-   "topic:trimui-brick"
-  ]
- },
- {
-  "url": "https://github.com/brittonr/trimui-brick-nixos",
-  "title": "brittonr/trimui-brick-nixos",
-  "desc": "",
-  "date": "2026-12-03",
+  "url": "https://github.com/NguyenPhuDuc307/trimui-game-hub",
+  "title": "NguyenPhuDuc307/trimui-game-hub",
+  "desc": "Launcher tiếng Việt cho TrimUI Brick Pro chạy StockOS",
+  "date": "2026-12-05",
   "fork": false,
   "links": [],
   "found_by": [
@@ -58,24 +27,88 @@
   ]
  },
  {
-  "url": "https://github.com/laomou/MRG-Player",
-  "title": "laomou/MRG-Player",
-  "desc": "MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive.",
-  "date": "2026-12-03",
+  "url": "https://github.com/NOMNLworks/HomeSwitch",
+  "title": "NOMNLworks/HomeSwitch",
+  "desc": "A lightweight HOME button utility for the TrimUI Brick Pro running NextUI.",
+  "date": "2026-12-05",
   "fork": false,
   "links": [],
   "found_by": [
    "trimui brick",
    "trimui",
-   "topic:trimui",
+   "nextui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/AuraframeLabs/orbit-board-controller",
+  "title": "AuraframeLabs/orbit-board-controller",
+  "desc": "Open-source TrimUI Brick Pro performance controller for Orbit Board FX by Auraframe Labs.",
+  "date": "2026-12-05",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/monokromomusic/mkplay",
+  "title": "monokromomusic/mkplay",
+  "desc": "Un deck de bolsillo para la TrimUI Brick. Dos Bricks son dos CDJs. Por Monokromo.",
+  "date": "2026-12-05",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)",
    "topic:trimui-brick"
   ]
  },
  {
-  "url": "https://github.com/kida7/apk-store",
-  "title": "kida7/apk-store",
-  "desc": "APK Store for TrimUI handhelds: browse, search and download APK/XAPK packages to the APK Installer inbox",
-  "date": "2026-12-03",
+  "url": "https://github.com/oskar-szulc/m8-headless-trimui",
+  "title": "oskar-szulc/m8-headless-trimui",
+  "desc": "Dirtywave M8 Headless (m8c) launcher with USB-C & Bluetooth phone audio sampling for TrimUI Brick (Knulli)",
+  "date": "2026-12-05",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)",
+   "topic:trimui-brick"
+  ]
+ },
+ {
+  "url": "https://github.com/thangnv1205/diatom",
+  "title": "thangnv1205/diatom",
+  "desc": "",
+  "date": "2026-12-05",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/jeremieb/wakapod-clients",
+  "title": "jeremieb/wakapod-clients",
+  "desc": "Wakapod Alternate Clients",
+  "date": "2026-12-05",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)",
+   "nextui pak (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/yangwu0411/BrickRead",
+  "title": "yangwu0411/BrickRead",
+  "desc": "砖心阅读 BrickRead — A lightweight ebook reader for TrimUI Linux handhelds. Supports EPUB, TXT and Markdown.",
+  "date": "2026-12-04",
   "fork": false,
   "links": [],
   "found_by": [
@@ -83,58 +116,28 @@
   ]
  },
  {
-  "url": "https://github.com/SpringThong/NXT-Retro-BrickTok",
-  "title": "SpringThong/NXT-Retro-BrickTok",
-  "desc": "",
-  "date": "2026-12-03",
+  "url": "https://github.com/Pobega/nextui-slotlike-pak",
+  "title": "Pobega/nextui-slotlike-pak",
+  "desc": "Tactile physical-media shelf launcher UI (cartridges, floppies & discs) for NextUI handhelds",
+  "date": "2026-12-04",
   "fork": false,
   "links": [],
   "found_by": [
-   "trimui brick (README)"
+   "nextui"
   ]
  },
  {
-  "url": "https://github.com/SpringThong/NXT-Retro-GamePad",
-  "title": "SpringThong/NXT-Retro-GamePad",
-  "desc": "",
-  "date": "2026-12-03",
+  "url": "https://www.youtube.com/watch?v=Ei_p5zmD9jY",
+  "title": "ERNTE – every sound becomes a pad | listening sampler for TrimUI Brick + Anbernic RG40XX H",
+  "desc": "channel grosserd",
+  "date": "2026-12-04",
   "fork": false,
-  "links": [],
+  "links": [
+   "https://grosserd5.gumroad.com/l/ernte",
+   "https://grosserd5.gumroad.com/l/ernte-rg40xxh"
+  ],
   "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/SpringThong/NXT-Retro-Desk",
-  "title": "SpringThong/NXT-Retro-Desk",
-  "desc": "",
-  "date": "2026-12-03",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/SpringThong/NXT-Retro-Music",
-  "title": "SpringThong/NXT-Retro-Music",
-  "desc": "",
-  "date": "2026-12-03",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/quanganhn/retro-chiaki",
-  "title": "quanganhn/retro-chiaki",
-  "desc": "PS4 / PS5 / PS5 Pro Remote Play client for Anbernic devices on H700 chip. Tested on RG34XXSP (720×480) but should work on 640x480 either, packaged for muOS and PortMaster. KNULLI compatibility hasn't been tested yet. ",
-  "date": "2026-12-03",
-  "fork": true,
-  "links": [],
-  "found_by": [
-   "knulli (forks)"
+   "YouTube: trimui brick sampler"
   ]
  }
 ]
