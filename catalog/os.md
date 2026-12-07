@@ -2,11 +2,12 @@
 
 Custom firmwares, launchers and frontends.
 
-51 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+52 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Argon](https://github.com/LJCOOL/argon) | LJCOOL | Argon is a launcher and emulation core runner for low power EDC Linux handhelds with a focus on simplicity and performance. | - | ds-pre-v4 | 2026-12-06 | MIT |
+| [Bloom](https://github.com/Bloom-CFW/Bloom-Previews) | Bloom-CFW | Preview releases of Bloom. Full release coming soon. | - | preview-2026-12-06 | 2026-12-06 | no licence (no source) |
 | [Bramley](https://github.com/howardhwt/bramley) | howardhwt | NextUI fork redesigned in the spirit of tvOS/iOS, with music that follows you through the system. | - | v6.15.0 | 2026-11-05 | other |
 | [Brick Buildroot firmware](https://github.com/jkingston/trimui-brick-firmware) | jkingston | Minimal Buildroot firmware for TrimUI Brick | - | brick-7.3.0-1 | 2026-11-08 | GPL-2.0 |
 | [Brick product firmware layer](https://github.com/jkingston/trimui-brick-custom-firmware) | jkingston | Minimal product firmware layer for the TrimUI Brick | - | - | 2026-11-18 | GPL-2.0 |
@@ -36,16 +37,16 @@ Custom firmwares, launchers and frontends.
 | [oakMOSS](https://github.com/spruceUI/oakMOSS) | spruceUI |  | - | v0.7.0-beta.1 | 2026-11-14 | other |
 | [Pingo OS](https://github.com/luciano2000/pingo-os) | luciano2000 | Pingo OS by Retrogamer Brasil: distro Linux mínima para handhelds retrô (Anbernic RG35XX-H, RG40XX, TrimUI Brick) | - | v0.3.7-beta | 2026-11-24 | GPL-2.0 |
 | [plorpOS](https://github.com/thwonp/plorpOS) | thwonp | Small firmware for several handhelds including the Brick, Hammer and Brick Pro, with an emphasis on music. | - | archive/pokedaisy-parity-9506907 | 2026-11-30 | MIT |
-| [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) | robbyczgw-cla | pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped. | - | r36s-test-1 | 2026-12-05 | GPL-2.0 |
+| [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) | robbyczgw-cla | pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped. | - | r36s-test-1 | 2026-12-07 | GPL-2.0 |
 | [RaineyUI](https://github.com/usfjrain/RaineyUI) | usfjrain | Neon-arcade retro gaming frontend for TrimUI Brick/Smart Pro and Android | - | v0.3.0 | 2026-11-05 | no licence |
 | [SenOS](https://github.com/TrungTruong25/SenOS) | TrungTruong25 |  | - | - | 2026-11-30 | no licence (no source) |
 | [Slot. (Brick)](https://github.com/LordNordyx/Slot-Brick) | LordNordyx | Slot. for the TrimUI Brick: a Game Boy–focused GB/GBC/GBA frontend on stock firmware. | - | v0.60 | 2026-11-19 | GPL-3.0 |
-| [Slotlike](https://github.com/Pobega/nextui-slotlike-pak) | Pobega | NextUI pak that shows a curated NextUI collection as a shelf of cartridges and discs and launches them with NextUI's own emulators. | NextUI | v1.1.0 | 2026-12-06 | MIT |
+| [Slotlike](https://github.com/Pobega/nextui-slotlike-pak) | Pobega | NextUI pak that shows a curated NextUI collection as a shelf of cartridges and discs and launches them with NextUI's own emulators. | NextUI | v1.2.0 | 2026-12-07 | MIT |
 | [Specular](https://github.com/bravenewaiworld/specular) | bravenewaiworld |  | - | - | 2026-11-18 | GPL-3.0 |
-| [spruceOS](https://github.com/spruceUI/spruceOS) | spruceUI | SD-card layer over the stock system for Miyoo, TrimUI and Anbernic devices, with its own PyUI frontend. | - | v4.7.0 | 2026-12-06 | MIT |
+| [spruceOS](https://github.com/spruceUI/spruceOS) | spruceUI | SD-card layer over the stock system for Miyoo, TrimUI and Anbernic devices, with its own PyUI frontend. | - | v4.7.0 | 2026-12-07 | MIT |
 | [TortOS](https://github.com/ericreinsmidt/TortOS) | ericreinsmidt | Custom firmware for games, music and audiobooks on the Brick and Brick Hammer, configured on the device itself. Built on plastron. | - | v2.3.0 | 2026-12-01 | GPL-3.0 |
 | [trimulli](https://github.com/am0k161/trimulli) | am0k161 | Slimmed KNULLI fork with audio optimisations for the Brick and Smart Pro. | - | - | 2026-11-15 | GPL-2.0 |
-| [ZyperOS](https://github.com/tarikbc/ZyperOS) | tarikbc | A fast, light firmware for the GKD Pixel 2 that plays your whole retro library: forty systems, PortMaster ports, and your music, audiobooks and videos. | - | cores-2026-11-16 | 2026-12-06 | GPL-3.0 |
+| [ZyperOS](https://github.com/tarikbc/ZyperOS) | tarikbc | A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. | - | cores-2026-11-16 | 2026-12-07 | GPL-3.0 |
 | [Better Stock](https://github.com/djaysan/Better-Stock) | djaysan | Trimui Brick Better Stock mix (personal use) | - | v1.0.0 | 2026-07-08 | no licence (scripts) |
 | [contrarian](https://github.com/ericreinsmidt/contrarian) | ericreinsmidt | A custom firmware for the TrimUI Brick that plays Contra, because what else is there? | - | v1.2 | 2026-08-21 | 0BSD |
 | [CrossMix-OS](https://github.com/cizia64/CrossMix-OS) | cizia64 | Extends the stock TrimUI interface with new emulators, apps and settings; started on the Smart Pro. | - | v1.3.0 | 2026-08-20 | GPL-3.0 |

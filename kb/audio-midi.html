@@ -69,6 +69,10 @@ software gain instead. Its system-wide EQ is an ALSA <code>extplug</code> that t
 <code>/etc/asound.conf</code>, keeping the original as <code>asound.conf.orig</code> <code>[doc]</code> <a class="src" href="SOURCES.html#usbaudiobrick">[usbaudiobrick]</a>.</p>
 <p><strong>Rear USB port on KNULLI (Brick)</strong>: a knulli-linux change merged into the development branch on 2026-11-08 enables the
 rear port and USB audio support in the kernel; stable builds may not have it yet <code>[doc]</code> <a class="src" href="SOURCES.html#audreybrick-notes">[audreybrick-notes]</a>.</p>
+<p><strong>Brick Pro ALSA mixer paths</strong>: xinced routes output by switching the Allwinner A133P mixer controls <code>External Speaker Switch</code>,
+<code>LINEOUT Switch</code> and <code>Headphone</code>, detects USB-C DACs through <code>/proc/asound/cards</code> and 3.5 mm headphones through
+<code>/sys/class/switch</code>/<code>extcon</code>, and offers bit-perfect output straight to <code>hw:X,0</code> versus the shared <code>dmix</code> path
+<code>[src]</code> <a class="src" href="SOURCES.html#xinced">[xinced]</a>.</p>
 <h2>Latency and buffers</h2>
 <ul>
 <li>Opening a USB interface <strong>directly through <code>plughw:CARD=&lt;id&gt;</code></strong> (skipping <code>dmix</code>/<code>dsnoop</code> and PipeWire) took

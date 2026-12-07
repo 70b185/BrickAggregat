@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-05'
+checked: '2026-12-07'
 projects:
 - id: mkplay
   name: MKPLAY
@@ -2190,7 +2190,7 @@ projects:
   name: ruffle miyooflip
   author: aweigit
   category: emulator
-  repo: https://github.com/aweigit/ruffle-miyooflip
+  repo: https://github.com/aweigit/ruffle-handheld
   runs_on: []
   devices:
   - brick
@@ -6024,7 +6024,7 @@ projects:
   name: armGBA pak
   author: bmpriest
   category: emulator
-  repo: https://github.com/bmpriest/nextui-armgba-pak
+  repo: https://github.com/bmpriest/nextui-arqgba-pak
   runs_on:
   - nextui
   devices:
@@ -6366,3 +6366,111 @@ projects:
   - brick
   - smart-pro
   added: '2026-12-04'
+- id: opendeck-2-tracks-brick
+  name: OpenDeck 2 Tracks (Brick)
+  author: boopthehog
+  category: music-make
+  repo: https://github.com/boopthehog/decks4all-brick
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: 'Two-deck DJ player played with buttons only: beat-grid analysis, waveforms, sync with key lock, loops, filter and crossfader.
+    PortMaster port for KNULLI.'
+  added: '2026-12-07'
+- id: xinced
+  name: xinced
+  author: kaitopenguin
+  category: music-play
+  repo: https://github.com/kaitopenguin/xinced
+  runs_on: []
+  devices:
+  - brick-pro
+  note: Lossless player split into a background ALSA daemon and an SDL2 interface; bit-perfect output to USB-C DACs, EQ, lyrics and
+    visualisers.
+  added: '2026-12-07'
+- id: relay
+  name: Relay
+  author: Tim-Peyote
+  category: music-make
+  repo: https://github.com/Tim-Peyote/Relay
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: Live sequencer with tracker, 14 synth engines, sampler and a two-deck mixer with crossfader. Installed under Apps on internal
+    storage.
+  added: '2026-12-07'
+- id: brick-ui-clinteastman
+  name: brick-ui
+  author: Clinteastman
+  category: dev
+  repo: https://github.com/Clinteastman/brick-ui
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: 'Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks.'
+  added: '2026-12-07'
+- id: saranpod
+  name: SaranPod
+  author: SirSharanChakradhar
+  category: app
+  repo: https://github.com/SirSharanChakradhar/SaranPod
+  runs_on: []
+  devices:
+  - brick
+  note: Android launcher in an iPod style for the Brick on GammaOS; shows and controls whatever music app is playing.
+  added: '2026-12-07'
+- id: brickmesh
+  name: BrickMesh
+  author: kawaczek
+  category: app
+  repo: https://github.com/kawaczek/BrickMesh
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  added: '2026-12-07'
+- id: brickpad-vyalu
+  name: BrickPad
+  author: vyalu
+  category: app
+  repo: https://github.com/vyalu/brickpad
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  added: '2026-12-07'
+- id: bloom-cfw
+  name: Bloom
+  author: Bloom-CFW
+  category: os
+  repo: https://github.com/Bloom-CFW/Bloom-Previews
+  runs_on: []
+  devices:
+  - brick
+  - brick-hammer
+  - brick-pro
+  added: '2026-12-07'
+- id: goldminer-rebirth
+  name: GoldMiner Rebirth
+  author: zzxzzk115
+  category: port
+  repo: https://github.com/zzxzzk115/GoldMiner-Rebirth
+  runs_on:
+  - portmaster
+  devices:
+  - brick
+  - smart-pro
+  added: '2026-12-07'
+- id: brick-studio
+  name: Brick Studio
+  author: khanhson2979
+  category: app
+  repo: https://github.com/khanhson2979/brick-studio
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  added: '2026-12-07'

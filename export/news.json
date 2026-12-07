@@ -7,6 +7,12 @@
  },
  {
   "date": "2026-12-07",
+  "id": "xinced",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-07",
   "id": "wakapod-nextui",
   "what": "release",
   "detail": "v0.1.2"
@@ -79,9 +85,27 @@
  },
  {
   "date": "2026-12-07",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v1.2.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "saranpod",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-07",
   "id": "retroshelf",
   "what": "release",
   "detail": "v0.8.4"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "relay",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-07",
@@ -94,6 +118,24 @@
   "id": "pok-mon-manager",
   "what": "release",
   "detail": "v0.2.60"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "brick-parts-0.9.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.9.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.9.0-android.1"
  },
  {
   "date": "2026-12-07",
@@ -118,6 +160,12 @@
   "id": "orbit-board-controller",
   "what": "release",
   "detail": "v0.8.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "opendeck-2-tracks-brick",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-07",
@@ -175,6 +223,18 @@
  },
  {
   "date": "2026-12-07",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261207174403"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "goldminer-rebirth",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-07",
   "id": "fez",
   "what": "release",
   "detail": "v0.5.25"
@@ -205,9 +265,39 @@
  },
  {
   "date": "2026-12-07",
+  "id": "brickpad-vyalu",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-07",
+  "id": "brickmesh",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-07",
+  "id": "brick-ui-clinteastman",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-07",
   "id": "brick-tapedeck",
   "what": "release",
   "detail": "v1.2.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "brick-studio",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-07",
+  "id": "bloom-cfw",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-07",
@@ -1108,95 +1198,5 @@
   "id": "uipod",
   "what": "release",
   "detail": "v0.13.3"
- },
- {
-  "date": "2026-12-01",
-  "id": "twill-studio",
-  "what": "release",
-  "detail": "v0.8.1"
- },
- {
-  "date": "2026-12-01",
-  "id": "twill-studio",
-  "what": "release",
-  "detail": "v0.9.0"
- },
- {
-  "date": "2026-12-01",
-  "id": "twill-studio",
-  "what": "release",
-  "detail": "v0.9.1"
- },
- {
-  "date": "2026-12-01",
-  "id": "tuner",
-  "what": "release",
-  "detail": "v1.7.0"
- },
- {
-  "date": "2026-12-01",
-  "id": "tu-tien-lo",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-01",
-  "id": "trimhack",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-01",
-  "id": "tortos",
-  "what": "release",
-  "detail": "v2.3.0"
- },
- {
-  "date": "2026-12-01",
-  "id": "thortracker",
-  "what": "release",
-  "detail": "v1.2.0"
- },
- {
-  "date": "2026-12-01",
-  "id": "thortracker",
-  "what": "release",
-  "detail": "v1.3.0"
- },
- {
-  "date": "2026-12-01",
-  "id": "tailscalebrick",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-01",
-  "id": "spruceos-installer",
-  "what": "release",
-  "detail": "beta-rg351p-single-card"
- },
- {
-  "date": "2026-12-01",
-  "id": "sas3-recompiled",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-01",
-  "id": "portmaster-new",
-  "what": "release",
-  "detail": "2026-11-28_2050"
- },
- {
-  "date": "2026-12-01",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v0.8.1-pocket1-test1"
- },
- {
-  "date": "2026-12-01",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v0.8.1-pocket1-test2"
  }
 ]

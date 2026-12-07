@@ -2,7 +2,7 @@
 
 PortMaster, ports and original games.
 
-41 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+42 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ PortMaster, ports and original games.
 | [Cuphead for NextUI](https://github.com/nightmoon-kill/portmaster-cuphead-For-NextUI) | nightmoon-kill | Cuphead (and The Delicious Last Course) for PortMaster handhelds. Bring your own GOG macOS copy; the port converts it on the handheld. No game files included. | NextUI, PortMaster | nextui-2026.10.31 | 2026-10-31 | MIT |
 | [gemrb trimui brick](https://github.com/pogromishe-spec/gemrb-trimui-brick) | pogromishe-spec | GemRB (Planescape: Torment) port for TrimUI Brick handheld | muOS, PortMaster | - | 2026-10-24 | no licence |
 | [Gen1Recomp](https://github.com/carroarmato0/NextUI-Gen1Recomp-Pak) | carroarmato0 | Play Pokemon Red, Blue, Yellow and Silver -- and Gold, in beta -- natively on TrimUI handhelds using Gen1Recomp 0.3.51, with an optional experimental 3D voxel mod. Needs your own US cartridge dump. | NextUI | v0.4.5 | 2026-10-04 | MIT |
+| [GoldMiner Rebirth](https://github.com/zzxzzk115/GoldMiner-Rebirth) | zzxzzk115 | The classic game remake. Build for GameShell, Trimui (Smart Pro and Brick) and other LOVE2D compatible gaming handheld devices. Made with LÖVE(11.1). | PortMaster | DEMO-4 | 2026-12-06 | MIT |
 | [Gone Fishing](https://github.com/SkyWalker541/Gone-Fishing) | SkyWalker541 | A free, relaxing pixel-art fishing game for PortMaster handhelds, made with LÖVE. Cast with real physics across five places, from an autumn lake to the Columbia River under Mt. Hood, and catch 42 fish that each fight their own way. Lures, bobbers, boats, trolling motors, weather, three save slots and a dog or cat for company. | PortMaster | v1.6 | 2026-10-31 | no licence (scripts) |
 | [Hexhaven](https://github.com/imperfect-jade/CG-Project) | imperfect-jade |  | Stock OS | - | 2026-12-06 | no licence |
 | [Hookshot](https://github.com/JakobGSvendsen/hookshot-sdl2) | JakobGSvendsen |  | Stock OS | - | 2026-12-02 | no licence |

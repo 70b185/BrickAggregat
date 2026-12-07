@@ -41,6 +41,11 @@ software gain instead. Its system-wide EQ is an ALSA `extplug` that takes over `
 **Rear USB port on KNULLI (Brick)**: a knulli-linux change merged into the development branch on 2026-11-08 enables the
 rear port and USB audio support in the kernel; stable builds may not have it yet `[doc]` {audreybrick-notes}.
 
+**Brick Pro ALSA mixer paths**: xinced routes output by switching the Allwinner A133P mixer controls `External Speaker Switch`,
+`LINEOUT Switch` and `Headphone`, detects USB-C DACs through `/proc/asound/cards` and 3.5 mm headphones through
+`/sys/class/switch`/`extcon`, and offers bit-perfect output straight to `hw:X,0` versus the shared `dmix` path
+`[src]` {xinced}.
+
 ## Latency and buffers
 
 - Opening a USB interface **directly through `plughw:CARD=<id>`** (skipping `dmix`/`dsnoop` and PipeWire) took

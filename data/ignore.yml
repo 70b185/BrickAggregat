@@ -494,3 +494,15 @@ ignore:
   reason: downloads Android packages; no Brick support stated
 - repo: https://github.com/quanganhn/retro-chiaki
   reason: fork for Anbernic H700 handhelds
+- repo: https://github.com/rommapp/romm
+  reason: general self-hosted ROM manager, not a TrimUI project
+- repo: https://github.com/micrograinfilms/norns-manual
+  reason: manual page for norns apps; the Brick apps have their own repo
+- repo: https://github.com/serebracode/music-dev-base
+  reason: general music-development knowledge base, not about TrimUI
+- repo: https://github.com/GurnamSingh-es/TubePlay
+  reason: portable Git for Windows, not a TrimUI project
+- repo: https://github.com/weggos2000/ra-hub
+  reason: Smart Pro S on CrossMix only
+- repo: https://github.com/manuelpllull/knulli-linux-reborn
+  reason: fork for the MagicX Zero 28

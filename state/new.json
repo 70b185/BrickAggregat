@@ -66,6 +66,17 @@
   ]
  },
  {
+  "url": "https://github.com/GurnamSingh-es/TubePlay",
+  "title": "GurnamSingh-es/TubePlay",
+  "desc": "Youtube Video Player and Live TV Player for Trimui Smart Pro Console",
+  "date": "2026-12-07",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
   "url": "https://github.com/rommapp/romm",
   "title": "rommapp/romm",
   "desc": "A beautiful, powerful, self-hosted ROM manager and player.",
@@ -80,6 +91,17 @@
   "url": "https://github.com/kawaczek/BrickMesh",
   "title": "kawaczek/BrickMesh",
   "desc": "",
+  "date": "2026-12-07",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/micrograinfilms/norns-manual",
+  "title": "micrograinfilms/norns-manual",
+  "desc": "Searchable reference for Mutated, Circuit Breaker, Fractured and Still on monome norns",
   "date": "2026-12-07",
   "fork": false,
   "links": [],
@@ -171,43 +193,6 @@
   ]
  },
  {
-  "url": "https://brickdj.itch.io/brickdj",
-  "title": "BrickDJ",
-  "desc": "Plug in your djay Pro stick and mix: two decks, always in sync, on your TrimUI handheld.",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "itch.io tools/tag-trimui",
-   "itch.io tools/tag-knulli"
-  ]
- },
- {
-  "url": "https://www.youtube.com/watch?v=XmTuaAnMggw",
-  "title": "FUNDUS – 12 retro synths for your handheld | TrimUI Brick + Anbernic RG40XX H",
-  "desc": "channel grosserd",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [
-   "https://grosserd5.gumroad.com/l/fundus",
-   "https://grosserd5.gumroad.com/l/fundus-rg40xxh"
-  ],
-  "found_by": [
-   "YouTube: trimui brick groovebox"
-  ]
- },
- {
-  "url": "https://www.youtube.com/watch?v=m8Icmwhtj9k",
-  "title": "2026/12/06 Ambient Drone #001",
-  "desc": "channel jksn",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "YouTube: trimui brick midi"
-  ]
- },
- {
   "url": "https://github.com/aweigit/ruffle-handheld",
   "title": "aweigit/ruffle-handheld",
   "desc": "An Adobe Flash Player emulator based on Ruffle, specifically optimized SDL2 frontend for handheld devices (Trimui Brick, Miyoo Flip) and desktop Linux.",
@@ -235,17 +220,6 @@
    "trimui brick (README)",
    "topic:trimui",
    "topic:nextui"
-  ]
- },
- {
-  "url": "https://www.youtube.com/watch?v=XQwUl6RAI_M",
-  "title": "Retro gaming console chops a break in one go #sampler #beatmaking #retrogaming",
-  "desc": "channel Ducking Rhythm",
-  "date": "2026-12-05",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "YouTube: trimui brick sampler"
   ]
  },
  {

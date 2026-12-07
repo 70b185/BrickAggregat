@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-34 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+35 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Music, radio, podcast and audiobook players.
 | [UIPod](https://github.com/famiclone/UIPod) | famiclone | iPod-style player for local files, Navidrome and Jellyfin: lossless, audiobooks, NSF/GSF, MIDI with SoundFonts, EQ. | NextUI | v0.13.4 | 2026-12-05 | no licence |
 | [Vibe](https://github.com/Ponjen/Vibe-A-Vibecoded-Music-Player-for-the-TrimUI-Brick) | Ponjen | Vibe is a music player made solely for the TrimUI Brick. Only available for Stock and Crossmix. It is entirely vibecoded by Claude. | CrossMix | Release | 2026-11-15 | GPL-3.0 |
 | [Wakapod for NextUI](https://github.com/jeremieb/wakapod-clients) | jeremieb | Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the other Wakapod apps. Releases only in this repo. | NextUI | v0.1.4 | 2026-12-07 | no licence (no source) |
+| [xinced](https://github.com/kaitopenguin/xinced) | kaitopenguin | Lossless player split into a background ALSA daemon and an SDL2 interface; bit-perfect output to USB-C DACs, EQ, lyrics and visualisers. | - | v0.1 | 2026-12-08 | MIT |
 | [AirPlay Receiver](https://github.com/lamtranBKHN/TrimUI_Airplay_Receiver) | lamtranBKHN | AirPlay 1 receiver with output choice (speaker or USB audio) for the stock TrimUI system. | Stock OS, PortMaster | V1.0 | 2026-08-30 | no licence |
 | [Ambience](https://github.com/calmery/Ambience.pak) | calmery | Ambient-sound mixer: layered loops, presets, sleep timer. NextUI. | NextUI | v0.1.0 | 2026-06-19 | no licence |
 | [ClassicPod](https://github.com/thanhhaiwork1998/ClassicPod) | thanhhaiwork1998 | iPod-Classic-inspired music player for NextUI (TrimUI Brick Pro) | NextUI | v1.0.1 | 2026-08-27 | no licence (scripts) |

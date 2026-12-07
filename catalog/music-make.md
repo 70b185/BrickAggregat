@@ -2,7 +2,7 @@
 
 Instruments, trackers, sequencers, samplers, effects and M8 clients.
 
-70 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+72 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [Dronage Terminal](https://github.com/boorch/dronage-terminal-pak) | boorch | Drone instrument, NextUI port of Dronage Terminal. | NextUI | v3.5.1 | 2026-11-26 | no licence (no source) |
 | [Dronage Zero](https://github.com/boorch/dronage-zero-pak) | boorch | Ambient drone workstation with large-text views; shares its project format with Dronage Terminal. NextUI. | NextUI | v3.5.1 | 2026-11-26 | no licence (no source) |
 | [EUCLIDTRACK](https://github.com/boorch/euclidtrack-pak) | boorch | Four-track euclidean sequencer, each track with its own synth voice and effects. NextUI pak. | NextUI | v2.4.0 | 2026-12-02 | no licence (no source) |
-| [FEZ](https://github.com/jonphilpott/fez) | jonphilpott | Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop. | NextUI, MinUI, Stock OS, KNULLI | v0.6.1 | 2026-12-06 | MIT |
+| [FEZ](https://github.com/jonphilpott/fez) | jonphilpott | Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop. | NextUI, MinUI, Stock OS, KNULLI | v0.6.1 | 2026-12-07 | MIT |
 | [GrainBrick](https://github.com/ETRNLIAM/GrainBrick) | ETRNLIAM | Granular ambient instrument with a physical-modelling resonator (ORBIX), live input mode and MIDI learn/clock. Developed on the original Brick with KNULLI. | KNULLI | v2.0.0-beta.2 | 2026-11-17 | no licence (no source) |
 | [HI5](https://github.com/sydilaxe/Trimui-Hi5-dev) | sydilaxe | HI5 drum/groove app with clock out, Wi-Fi tempo sync between units and USB MIDI clock. muOS. | muOS | v0.7.5 | 2026-12-04 | MIT |
 | [Jaffedrone](https://github.com/sydilaxe/Trimui-Jaffedrone-dev) | sydilaxe | Five-string drone instrument. muOS on Brick, Hammer and Brick Pro. | muOS | v0.9.0 | 2026-12-04 | no licence |
@@ -35,9 +35,10 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [M8C for Brick Pro (NextUI)](https://github.com/Aalenberg/m8c-trimui-brick-pro-nextui) | Aalenberg | m8c port for the Brick Pro on NextUI; routes the M8's USB audio to the headphone jack or to a USB headphone adapter on a hub. | NextUI | v1.0.0 | 2026-11-25 | no licence |
 | [m8c for Brick Pro (stock OS)](https://github.com/mauSuaza/m8c-trimui-brick-pro) | mauSuaza | m8c packaged as a stock-OS app for the Brick Pro, with an ALSA fix so the M8's USB audio is found. Teensy on the top USB-C port. | Stock OS | v1.1.0 | 2026-11-30 | MIT (scripts) |
 | [mgba-midisync](https://github.com/Ayagi3678/mgba-midisync) | Ayagi3678 | mGBA libretro fork that syncs LSDj and FMS to USB MIDI clock through the link port. | NextUI, KNULLI | v0.1.6 | 2026-10-09 | MPL-2.0 |
-| [MKPLAY](https://github.com/monokromomusic/mkplay) | monokromomusic | Single-deck DJ player (alpha) for the Brick on KNULLI, so two Bricks act as two CDJs; BPM and key analysis, key lock, hotcues, loops and pitch. A Python/pygame port plus a browser prototype; source visible, all rights reserved. | KNULLI | - | 2026-12-05 | other |
+| [MKPLAY](https://github.com/monokromomusic/mkplay) | monokromomusic | Single-deck DJ player (alpha) for the Brick on KNULLI, so two Bricks act as two CDJs; BPM and key analysis, key lock, hotcues, loops and pitch. A Python/pygame port plus a browser prototype; source visible, all rights reserved. | KNULLI | - | 2026-12-07 | other |
 | [Mutable Dreams (handheld)](https://github.com/kidbee85-beep/mutable-dreams-handheld) | kidbee85-beep | Generative 'garden of sound' with Mutable Instruments based voices; handheld spin-off of Mutable Dreams for the FM-1. | KNULLI | v1.7.0-rc1-gkd350hultra | 2026-11-27 | GPL-3.0 |
 | [OCKM TRKR](https://github.com/OCKM-STUDIO/OCKMTRKR) | OCKM-STUDIO | Beta tracker and sampler for the Mac and KNULLI handhelds with Mutable Instruments synths built in and USB MIDI out with clock. Built for the Anbernic RG40XXV; the Brick is named as likely to work but untested. | KNULLI | - | 2026-12-01 | MIT |
+| [OpenDeck 2 Tracks (Brick)](https://github.com/boopthehog/decks4all-brick) | boopthehog | Two-deck DJ player played with buttons only: beat-grid analysis, waveforms, sync with key lock, loops, filter and crossfader. PortMaster port for KNULLI. | KNULLI | v1.1.0 | 2026-12-07 | GPL-3.0 |
 | [Orbit Board Controller](https://github.com/AuraframeLabs/orbit-board-controller) | AuraframeLabs | Brick Pro app that plays the Orbit Board FX VST3 effect in FL Studio over the local network from the buttons and sticks; the audio runs in the Windows plugin, which is distributed separately. | Stock OS | v0.8.0 | 2026-12-06 | MIT |
 | [OZMA](https://github.com/Manticorees/OZMA) | Manticorees | Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for Brick firmwares and other handhelds. | NextUI, MinUI, KNULLI, muOS, CrossMix, spruce, Stock OS | v0.9.6 | 2026-12-04 | no licence (no source) |
 | [picoTracker Advance (TrimUI)](https://github.com/Jarodwr/picotracker-advance-trimui) | Jarodwr | picoTracker Advance firmware run through a thin SDL wrapper. Smart Pro on NextUI (tg5040). | NextUI | v0.1.0 | 2026-11-18 | GPL-3.0 |
@@ -49,6 +50,7 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [PolyTracker](https://github.com/vitaliso/polytracker) | vitaliso | Polyend Tracker CE on the Brick under KNULLI, with USB MIDI (host) and USB audio out. | KNULLI | - | 2026-11-13 | MIT |
 | [Portable Linux Groovebox](https://github.com/OlexiMakee/linux-portable-groovebox) | OlexiMakee | Modular C++20 groovebox, synth and sequencer framework for cheap Linux handhelds incl. the Brick and Brick Pro. Work in progress. | - | - | 2026-10-30 | no licence |
 | [RadioScan](https://github.com/sydilaxe/Trimui-RadioScan-dev) | sydilaxe | RadioScan synth: scans and processes internet radio streams. muOS. | muOS | v0.8.1 | 2026-12-04 | no licence |
+| [Relay](https://github.com/Tim-Peyote/Relay) | Tim-Peyote | Live sequencer with tracker, 14 synth engines, sampler and a two-deck mixer with crossfader. Installed under Apps on internal storage. | Stock OS | portable-021-alpha.3 | 2026-12-07 | no licence |
 | [Samplerboy](https://github.com/henrim3/samplerboy) | henrim3 | Early SDL3 starting point for a Brick sampler: WAV soundmaker with chopping; sequencer and mixer pages are placeholders. | - | - | 2026-12-07 | no licence |
 | [Spheres](https://github.com/tradlad/spheres) | tradlad | Generative instrument: drones in the centre, arpeggios around them. Brick Pro; also runs in a browser. | - | - | 2026-11-22 | no licence |
 | [Swine Tracker](https://github.com/famiclone/Swine-Tracker) | famiclone | LSDj-style tracker for handhelds, formerly Little Piggy Tracker / LittleGPTracker. | - | - | 2026-10-30 | GPL-3.0 |

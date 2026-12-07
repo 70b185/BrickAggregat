@@ -2349,5 +2349,59 @@
   "id": "muos-neoretro",
   "what": "release",
   "detail": "v1.1.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "mkplay",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v1.2.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261207174403"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "spruceos",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "brick-parts-0.9.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.9.0"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.9.0-android.1"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "zyperos",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-07",
+  "id": "fez",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
  }
 ]

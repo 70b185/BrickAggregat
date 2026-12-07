@@ -56,3 +56,23 @@ projects:
   name: BrickRead (yangwu0411)
   note: empty repository so far, described as an EPUB/TXT/Markdown reader for TrimUI Linux handhelds; list once files are pushed
   seen: '2026-12-05'
+- repo: https://github.com/mandresve/EndlessSky-ARM-Port
+  name: Endless Sky port (PortMaster)
+  note: in development, not released yet; developed on the Brick Pro
+  seen: '2026-12-07'
+- repo: https://github.com/luka-sj/slot-brick
+  name: slot-brick fork (luka-sj)
+  note: fork described as a Brick build of slot; its README is still the Anbernic upstream one
+  seen: '2026-12-07'
+- url: https://www.youtube.com/watch?v=XmTuaAnMggw
+  name: 'FUNDUS: 12 retro synths (grosserd)'
+  note: video description not read yet; Gumroad link in the title data
+  seen: '2026-12-07'
+- url: https://www.youtube.com/watch?v=m8Icmwhtj9k
+  name: 'Ambient Drone #001 (jksn)'
+  note: video description not read yet
+  seen: '2026-12-07'
+- url: https://www.youtube.com/watch?v=XQwUl6RAI_M
+  name: Sampler chops a break (Ducking Rhythm)
+  note: video description not read yet
+  seen: '2026-12-07'
