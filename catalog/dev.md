@@ -2,13 +2,13 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-60 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+60 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [A133 mainline port](https://github.com/leow149/trimui-a133-mainline-port) | leow149 | Mainline Linux and U-Boot for the A133 (written for the Smart Pro, same SoC as the Brick). | - | - | 2026-11-23 | GPL-2.0 |
 | [Apostrophe](https://github.com/Helaas/Apostrophe) | Helaas | Header-only C UI toolkit for NextUI paks. | - | v1.2.0 | 2026-09-11 | MIT |
-| [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-10-22 | MIT |
+| [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
 | [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.6.0 | 2026-12-04 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |

@@ -2,7 +2,7 @@
 
 PortMaster, ports and original games.
 
-41 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+41 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ PortMaster, ports and original games.
 | [gemrb trimui brick](https://github.com/pogromishe-spec/gemrb-trimui-brick) | pogromishe-spec | GemRB (Planescape: Torment) port for TrimUI Brick handheld | muOS, PortMaster | - | 2026-10-24 | no licence |
 | [Gen1Recomp](https://github.com/carroarmato0/NextUI-Gen1Recomp-Pak) | carroarmato0 | Play Pokemon Red, Blue, Yellow and Silver -- and Gold, in beta -- natively on TrimUI handhelds using Gen1Recomp 0.3.51, with an optional experimental 3D voxel mod. Needs your own US cartridge dump. | NextUI | v0.4.5 | 2026-10-04 | MIT |
 | [Gone Fishing](https://github.com/SkyWalker541/Gone-Fishing) | SkyWalker541 | A free, relaxing pixel-art fishing game for PortMaster handhelds, made with LÖVE. Cast with real physics across five places, from an autumn lake to the Columbia River under Mt. Hood, and catch 42 fish that each fight their own way. Lures, bobbers, boats, trolling motors, weather, three save slots and a dog or cat for company. | PortMaster | v1.6 | 2026-10-31 | no licence (scripts) |
-| [Hexhaven](https://github.com/imperfect-jade/CG-Project) | imperfect-jade |  | Stock OS | - | 2026-12-05 | no licence |
+| [Hexhaven](https://github.com/imperfect-jade/CG-Project) | imperfect-jade |  | Stock OS | - | 2026-12-06 | no licence |
 | [Hookshot](https://github.com/JakobGSvendsen/hookshot-sdl2) | JakobGSvendsen |  | Stock OS | - | 2026-12-02 | no licence |
 | [Hoppy Road for TrimUI Brick](https://github.com/harmbasi/Hoppy-Road-for-TrimUI-Brick) | harmbasi | Hoppy Road for TrimUI Brick | - | - | 2026-11-06 | no licence |
 | [Jagged Alliance 2 (ja2-3ds)](https://github.com/infosecanalyst-creator/ja2-3ds) | infosecanalyst-creator | Jagged Alliance 2 for the New 3DS: dual-screen JA2 Stracciatella port with stylus play, info dashboard and built-in manual. Requires your own JA2 Gold data. | NextUI | - | 2026-11-27 | other |
@@ -25,7 +25,7 @@ PortMaster, ports and original games.
 | [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble |  | - | - | 2026-11-30 | no licence |
 | [Portmaster](https://github.com/ben16w/minui-portmaster) | ben16w | A PortMaster Emu Pack for MinUI and NextUI that includes everything needed out of the box, no additional software required. | NextUI, MinUI, PortMaster | 2.15.0 | 2026-11-25 | MIT |
 | [PortMaster](https://github.com/PortsMaster/PortMaster-GUI) | PortsMaster | PortMaster: installs and launches game ports on most firmwares, the Brick's included. | PortMaster | 2026.11.17-0700 | 2026-12-04 | MIT |
-| [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-11-28_2050 | 2026-12-04 | MIT |
+| [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-12-06_0106 | 2026-12-06 | MIT |
 | [Ports and Free Games (spruceOS)](https://github.com/spruceUI/Ports-and-Free-Games) | spruceUI | Free Games and Apps for spruceOS | spruce | test7 | 2026-12-04 | no licence |
 | [redemption liar](https://github.com/gopherbone/redemption-liar) | gopherbone | Run your own retail copy of Redemption: Liar (GP2X Wiz) on a Mortar TrimUI Brick. No game data included. | - | - | 2026-11-02 | GPL-2.0 |
 | [RetroHero](https://github.com/CreatonDevelopment/RetroHero-App) | CreatonDevelopment |  | - | v0.9.2 | 2026-11-23 | no licence |

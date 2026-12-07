@@ -2,13 +2,13 @@
 
 Emulator paks and cores.
 
-60 entries, generated 2026-12-05 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+60 entries, generated 2026-12-07 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [advanced_drastic](https://github.com/trngaje/advanced_drastic) | trngaje |  | - | rocknix_rgds | 2026-11-01 | no licence (scripts) |
 | [Arduboy](https://github.com/amayer5125/nextui-arduboy-pak) | amayer5125 | A NextUI Pak for playing Arduboy games via a Libretro core | NextUI | 0.2.0 | 2026-10-13 | MIT (scripts) |
-| [armGBA pak](https://github.com/bmpriest/nextui-armgba-pak) | bmpriest | armGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy | NextUI | v1.1.0 | 2026-11-29 | MIT |
+| [armGBA pak](https://github.com/bmpriest/nextui-armgba-pak) | bmpriest | arqGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy | NextUI | v1.1.0 | 2026-11-29 | MIT |
 | [CrossMix OS DC](https://github.com/kantonin/CrossMix-OS_DC) | kantonin | Performance Launcher for Dreamcast flycast standalone | CrossMix | - | 2026-11-17 | no licence (scripts) |
 | [Discrete Integrated Circuit Emulator (DICE)](https://github.com/tsolfan/dice-libretro-nextui) | tsolfan | DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.  dice-libretro is a Libretro port of DICE, to run in RetroArch. | NextUI | v1.0.0 | 2026-11-05 | GPL-3.0 |
 | [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.2.8 | 2026-11-24 | GPL-2.0 |
