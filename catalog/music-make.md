@@ -2,7 +2,7 @@
 
 Instruments, trackers, sequencers, samplers, effects and M8 clients.
 
-72 entries, generated 2026-12-08 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+73 entries, generated 2026-12-08 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Instruments, trackers, sequencers, samplers, effects and M8 clients.
 | [GrainBrick](https://github.com/ETRNLIAM/GrainBrick) | ETRNLIAM | Granular ambient instrument with a physical-modelling resonator (ORBIX), live input mode and MIDI learn/clock. Developed on the original Brick with KNULLI. | KNULLI | v2.0.0-beta.2 | 2026-11-17 | no licence (no source) |
 | [HI5](https://github.com/sydilaxe/Trimui-Hi5-dev) | sydilaxe | HI5 drum/groove app with clock out, Wi-Fi tempo sync between units and USB MIDI clock. muOS. | muOS | v0.7.5 | 2026-12-04 | MIT |
 | [Jaffedrone](https://github.com/sydilaxe/Trimui-Jaffedrone-dev) | sydilaxe | Five-string drone instrument. muOS on Brick, Hammer and Brick Pro. | muOS | v0.9.0 | 2026-12-04 | no licence |
+| [Jammr](https://github.com/benwager/jammr) | benwager | Pocket instrument and 10-lane overdub looper that keeps you in key over backing tracks, with a beat editor and WAV export. Built for 640x480 Anbernic handhelds via PortMaster; the Brick is not named, so untested there. | PortMaster | v1.0 | 2026-11-29 | MIT |
 | [Little Piggy Tracker](https://github.com/realBytewav/lgpt-pak) | realBytewav | Little Piggy Tracker packaged as a NextUI pak (Pak Store). | NextUI | v1.6.0-bacon20-nextui.2 | 2026-10-01 | GPL-3.0 (scripts) |
 | [Little Piggy Tracker (upstream)](https://github.com/djdiskmachine/LittleGPTracker) | djdiskmachine | Little Piggy Tracker upstream: the maintained LittleGPTracker fork that the Brick builds come from. | PortMaster | 1.6.0-bacon20 | 2026-10-17 | GPL-3.0 |
 | [Little XM Tracker](https://github.com/yoonsangmin/little-xm-tracker) | yoonsangmin | XM tracker played with the gamepad, on MilkyPlay. Brick with KNULLI. | KNULLI | v1.1.0 | 2026-11-09 | BSD-3-Clause |

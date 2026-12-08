@@ -9,9 +9,9 @@ notes only; every entry points to the original project.
 **[Open the website](https://70b185.github.io/BrickAggregat/)**
 
 <!-- counts -->
-**540 projects** (360 with a licence and source, 407 with commits in the last 90 days), checked 2026-12-07:
+**541 projects** (361 with a licence and source, 408 with commits in the last 90 days), checked 2026-12-07:
 
-[Make music](https://70b185.github.io/BrickAggregat/?c=music-make) 72 · [Listen](https://70b185.github.io/BrickAggregat/?c=music-play) 35 · [Firmware](https://70b185.github.io/BrickAggregat/?c=os) 52 · [Apps & tools](https://70b185.github.io/BrickAggregat/?c=app) 146 · [Emulators](https://70b185.github.io/BrickAggregat/?c=emulator) 60 · [Games & ports](https://70b185.github.io/BrickAggregat/?c=port) 42 · [Video & reading](https://70b185.github.io/BrickAggregat/?c=media) 24 · [Look](https://70b185.github.io/BrickAggregat/?c=theme) 22 · [Developer](https://70b185.github.io/BrickAggregat/?c=dev) 61 · [Guides & companions](https://70b185.github.io/BrickAggregat/?c=guide) 26
+[Make music](https://70b185.github.io/BrickAggregat/?c=music-make) 73 · [Listen](https://70b185.github.io/BrickAggregat/?c=music-play) 35 · [Firmware](https://70b185.github.io/BrickAggregat/?c=os) 52 · [Apps & tools](https://70b185.github.io/BrickAggregat/?c=app) 146 · [Emulators](https://70b185.github.io/BrickAggregat/?c=emulator) 60 · [Games & ports](https://70b185.github.io/BrickAggregat/?c=port) 42 · [Video & reading](https://70b185.github.io/BrickAggregat/?c=media) 24 · [Look](https://70b185.github.io/BrickAggregat/?c=theme) 22 · [Developer](https://70b185.github.io/BrickAggregat/?c=dev) 61 · [Guides & companions](https://70b185.github.io/BrickAggregat/?c=guide) 26
 <!-- /counts -->
 
 ## Looking for software

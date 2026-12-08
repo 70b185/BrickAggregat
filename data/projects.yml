@@ -6143,6 +6143,16 @@ projects:
   note: Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI. Stock OS; with
     UsbAudioBrick installed it sends 32-bit audio at the file's own sample rate to a USB-C DAC.
   added: '2026-12-03'
+- id: jammr
+  name: Jammr
+  author: benwager
+  category: music-make
+  repo: https://github.com/benwager/jammr
+  runs_on:
+  - portmaster
+  note: Pocket instrument and 10-lane overdub looper that keeps you in key over backing tracks, with a beat editor and
+    WAV export. Built for 640x480 Anbernic handhelds via PortMaster; the Brick is not named, so untested there.
+  added: '2026-12-08'
 - id: ockmtrkr
   name: OCKM TRKR
   author: OCKM-STUDIO

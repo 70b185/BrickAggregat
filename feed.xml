@@ -4,7 +4,14 @@
   <link href="https://70b185.github.io/BrickAggregat/"/>
   <link rel="self" href="https://70b185.github.io/BrickAggregat/feed.xml"/>
   <id>https://70b185.github.io/BrickAggregat/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
+  <entry>
+    <title>Jammr: new in the index</title>
+    <link href="https://github.com/benwager/jammr"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-08-jammr-added-</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>Pocket instrument and 10-lane overdub looper that keeps you in key over backing tracks, with a beat editor and WAV export. Built for 640x480 Anbernic handhelds via PortMaster; the Brick is not named, so untested there.</summary>
+  </entry>
   <entry>
     <title>ZyperOS: release v1.1.1</title>
     <link href="https://github.com/tarikbc/ZyperOS"/>
@@ -417,12 +424,5 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-05-trimui-radioscan-release-v0.8.1</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>RadioScan synth: scans and processes internet radio streams. muOS.</summary>
-  </entry>
-  <entry>
-    <title>Jaffedrone: release v0.9.0</title>
-    <link href="https://github.com/sydilaxe/Trimui-Jaffedrone-dev"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-05-trimui-jaffedrone-release-v0.9.0</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>Five-string drone instrument. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
 </feed>

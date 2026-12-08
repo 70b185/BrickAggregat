@@ -6277,6 +6277,25 @@
   "pushed": "2026-12-03",
   "fork": false
  },
+ "https://github.com/benwager/jammr": {
+  "head": "680cd83460d72fed947a81bf69d58f1b785e31fc",
+  "last_commit": "2026-11-29",
+  "files": 195,
+  "code_files": 121,
+  "script_files": 2,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "a851fa355624",
+  "tags": [
+   "v1.0"
+  ],
+  "tags_all": [
+   "v1.0"
+  ],
+  "checked": "2026-12-08"
+ },
  "https://github.com/bey-jp/trimui-brick-chrome": {
   "head": "3eb042ed7ed08338a970bd8bdcf64d3a12a657b8",
   "last_commit": "2026-11-20",
