@@ -5397,8 +5397,7 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled
   devices:
   - brick
-  note: Recompiled game module used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's
-    correction, Discussion #1).
+  note: 'Recompiled game module used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author''s correction, Discussion #1).'
   added: '2026-11-24'
 - id: deadcast-recomp-sdk
   name: Deadcast recomp SDK
@@ -5407,8 +5406,7 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk
   devices:
   - brick
-  note: SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's
-    correction, Discussion #1).
+  note: 'SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author''s correction, Discussion #1).'
   added: '2026-11-24'
 - id: deadstation-portable-soulcalibur
   name: 'Soulcalibur: Broken Destiny recomp (Deadstation Portable)'
@@ -5417,8 +5415,7 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny
   devices:
   - brick
-  note: Recompiled game module used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's
-    correction, Discussion #1).
+  note: 'Recompiled game module used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author''s correction, Discussion #1).'
   added: '2026-11-24'
 - id: deadstation-portable-recomp-sdk
   name: Deadstation Portable recomp SDK
@@ -5427,8 +5424,7 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk
   devices:
   - brick
-  note: SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's
-    correction, Discussion #1).
+  note: 'SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author''s correction, Discussion #1).'
   added: '2026-11-24'
 - id: deadstation-tekken3
   name: Tekken 3 recomp (Deadstation)
@@ -5437,8 +5433,7 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3
   devices:
   - brick
-  note: Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's
-    correction, Discussion #1).
+  note: 'Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author''s correction, Discussion #1).'
   added: '2026-11-24'
 - id: deadstation-rally-cross
   name: Rally Cross recomp (Deadstation)
@@ -5447,8 +5442,7 @@ projects:
   repo: https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross
   devices:
   - brick
-  note: Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's
-    correction, Discussion #1).
+  note: 'Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author''s correction, Discussion #1).'
   added: '2026-11-24'
 - id: pocketlab
   name: PocketLAB
