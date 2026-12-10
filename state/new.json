@@ -1,9 +1,56 @@
 [
  {
-  "url": "https://github.com/boopthehog/decks4all-brick",
-  "title": "boopthehog/decks4all-brick",
-  "desc": "Decks4all port for Trimui Brick.",
-  "date": "2026-12-07",
+  "url": "https://github.com/jinyaolin/brick-muse",
+  "title": "jinyaolin/brick-muse",
+  "desc": "TrimUI Brick Pro as a Muse gadget: local API, pixel-art office screen, voice calls, self-update",
+  "date": "2026-12-10",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/SirSharanChakradhar/saranpod-nextui",
+  "title": "SirSharanChakradhar/saranpod-nextui",
+  "desc": "iOS 27 / Liquid Glass home screen and Navidrome player for NextUI on the TrimUI Brick, in Rust",
+  "date": "2026-12-10",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "nextui"
+  ]
+ },
+ {
+  "url": "https://github.com/sotos4580/pocketui-brick-releases",
+  "title": "sotos4580/pocketui-brick-releases",
+  "desc": "Release GH for custom build of pocketUI",
+  "date": "2026-12-10",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/TRIGG-R/MODUL",
+  "title": "TRIGG-R/MODUL",
+  "desc": "",
+  "date": "2026-12-10",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/danwadeGitHub/M8C",
+  "title": "danwadeGitHub/M8C",
+  "desc": "m8c (M8 Headless display client) packaged as a spruceOS app for the TrimUI Brick Pro",
+  "date": "2026-12-09",
   "fork": false,
   "links": [],
   "found_by": [
@@ -13,62 +60,131 @@
   ]
  },
  {
-  "url": "https://github.com/kaitopenguin/xinced",
-  "title": "kaitopenguin/xinced",
-  "desc": "Lossless Hi-Res audio player & ALSA daemon for TrimUI Brick Pro (1024x768)",
-  "date": "2026-12-07",
+  "url": "https://github.com/zjz1012/weread-banana",
+  "title": "zjz1012/weread-banana",
+  "desc": "微信读书 BananaOS /data 移植，阅读核心来自 Lin0u0/TrimUI-WeRead",
+  "date": "2026-12-09",
   "fork": false,
   "links": [],
   "found_by": [
-   "trimui brick",
    "trimui",
    "trimui brick (README)"
   ]
  },
  {
-  "url": "https://github.com/Tim-Peyote/Relay",
-  "title": "Tim-Peyote/Relay",
-  "desc": "Handheld live sequencer with a tracker, synthesizers, sampler and two-deck mixing. Available for TRIMUI Brick Pro.",
-  "date": "2026-12-07",
+  "url": "https://github.com/conanizer/pockettracker",
+  "title": "conanizer/pockettracker",
+  "desc": "Android music tracker inspired by M8 and LGPT",
+  "date": "2026-12-09",
   "fork": false,
   "links": [],
   "found_by": [
-   "trimui brick",
-   "trimui",
    "trimui brick (README)"
   ]
  },
  {
-  "url": "https://github.com/Clinteastman/brick-ui",
-  "title": "Clinteastman/brick-ui",
-  "desc": "Shared pygame UI for the TrimUI Brick apps: palette, pixel letters, parts, inputs, plain and VFD looks with DIMMER",
-  "date": "2026-12-07",
+  "url": "https://github.com/radther/NBUI",
+  "title": "radther/NBUI",
+  "desc": "",
+  "date": "2026-12-09",
   "fork": false,
   "links": [],
   "found_by": [
-   "trimui brick",
-   "trimui",
    "trimui brick (README)"
   ]
  },
  {
-  "url": "https://github.com/SirSharanChakradhar/SaranPod",
-  "title": "SirSharanChakradhar/SaranPod",
-  "desc": "SaranPod: an iOS 27 / Liquid Glass iPod-style launcher for the TrimUI Brick (GammaOS / Android). 58 KB, no Gradle, no libraries.",
-  "date": "2026-12-07",
+  "url": "https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster",
+  "title": "ROARPTHEGREAT/galaxyonfire-portmaster",
+  "desc": "",
+  "date": "2026-12-09",
   "fork": false,
   "links": [],
   "found_by": [
-   "trimui brick",
-   "trimui",
-   "trimui brick (README)",
-   "topic:trimui-brick"
+   "trimui brick (README)"
   ]
  },
  {
-  "url": "https://github.com/GurnamSingh-es/TubePlay",
-  "title": "GurnamSingh-es/TubePlay",
-  "desc": "Youtube Video Player and Live TV Player for Trimui Smart Pro Console",
+  "url": "https://github.com/jellydn/knulli-image-burner",
+  "title": "jellydn/knulli-image-burner",
+  "desc": "Knulli Image Burner - Download and Flash Knulli images directly to your SDCARD",
+  "date": "2026-12-09",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/websanya/muos-observer",
+  "title": "websanya/muos-observer",
+  "desc": "Self-hosted Gaming Wrapped, battery & sleep-drain telemetry for muOS Andromeda handhelds (Web UI, Prometheus, Grafana, Zabbix, Loki)",
+  "date": "2026-12-09",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "topic:trimui"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=PvHOWGNmd6g",
+  "title": "HOP – Jam Session | game-sequencer on a TrimUI Brick, played live",
+  "desc": "channel sporemesh",
+  "date": "2026-12-09",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick sequencer"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=Mzq9OFHmn4Y",
+  "title": "this game is my synth 🍄",
+  "desc": "channel sporemesh",
+  "date": "2026-12-09",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick synth"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=C-bD_nXHiDI",
+  "title": "8 Grosserd music apps – now on the TrimUI Smart Pro | 16:9 screen + side panel",
+  "desc": "channel grosserd",
+  "date": "2026-12-09",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick music app"
+  ]
+ },
+ {
+  "url": "https://github.com/HeisenbergUP/trimui-cfw-catalog",
+  "title": "HeisenbergUP/trimui-cfw-catalog",
+  "desc": "Signed add-on catalog for the TrimUI Smart Pro layer",
+  "date": "2026-12-08",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/MattyGroch/romdeck",
+  "title": "MattyGroch/romdeck",
+  "desc": "Copy games from a ROM library onto a handheld's SD card (ES-DE, muOS, Knulli, ROCKNIX, NextUI)",
+  "date": "2026-12-08",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "nextui"
+  ]
+ },
+ {
+  "url": "https://github.com/ROARPTHEGREAT/abyssal-portmaster",
+  "title": "ROARPTHEGREAT/abyssal-portmaster",
+  "desc": "PortMaster launcher for the Abyssal engine (Deep 3D: Submarine Odyssey) on Anbernic H700, RK3326 and TrimUI handhelds. Bring your own game. Experimental.",
   "date": "2026-12-07",
   "fork": false,
   "links": [],
@@ -77,172 +193,108 @@
   ]
  },
  {
-  "url": "https://github.com/rommapp/romm",
-  "title": "rommapp/romm",
-  "desc": "A beautiful, powerful, self-hosted ROM manager and player.",
+  "url": "https://github.com/PaulRicharte/nextui-portmaster-h700",
+  "title": "PaulRicharte/nextui-portmaster-h700",
+  "desc": "Experimental, unofficial PortMaster pak for the Anbernic RG SP (h700) running NextUI.",
   "date": "2026-12-07",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/kawaczek/BrickMesh",
-  "title": "kawaczek/BrickMesh",
-  "desc": "",
-  "date": "2026-12-07",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/micrograinfilms/norns-manual",
-  "title": "micrograinfilms/norns-manual",
-  "desc": "Searchable reference for Mutated, Circuit Breaker, Fractured and Still on monome norns",
-  "date": "2026-12-07",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/serebracode/music-dev-base",
-  "title": "serebracode/music-dev-base",
-  "desc": "A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable music hardware.",
-  "date": "2026-12-07",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/mandresve/EndlessSky-ARM-Port",
-  "title": "mandresve/EndlessSky-ARM-Port",
-  "desc": "Endless Sky for ARM64 handhelds via PortMaster (TrimUI Brick first), based on endless-mobile",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick",
-   "trimui",
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/zzxzzk115/GoldMiner-Rebirth",
-  "title": "zzxzzk115/GoldMiner-Rebirth",
-  "desc": "The classic game remake. Build for GameShell, Trimui (Smart Pro and Brick) and other LOVE2D compatible gaming handheld devices. Made with LÖVE(11.1).",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui",
-   "trimui brick (README)",
-   "topic:trimui",
-   "topic:trimui-brick"
-  ]
- },
- {
-  "url": "https://github.com/weggos2000/ra-hub",
-  "title": "weggos2000/ra-hub",
-  "desc": "A RetroAchievements app for CrossMix-OS handhelds (TrimUI Smart Pro S): games, achievements, friends, leaderboard, six layouts and themes",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui",
-   "topic:trimui"
-  ]
- },
- {
-  "url": "https://github.com/Bloom-CFW/Bloom-Previews",
-  "title": "Bloom-CFW/Bloom-Previews",
-  "desc": "Preview releases of Bloom. Full release coming soon.",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/vyalu/brickpad",
-  "title": "vyalu/brickpad",
-  "desc": "",
-  "date": "2026-12-06",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/manuelpllull/knulli-linux-reborn",
-  "title": "manuelpllull/knulli-linux-reborn",
-  "desc": "MagicX Zero 28 WIP",
-  "date": "2026-12-06",
   "fork": true,
   "links": [],
   "found_by": [
-   "knulli (forks)"
+   "nextui (forks)"
   ]
  },
  {
-  "url": "https://github.com/aweigit/ruffle-handheld",
-  "title": "aweigit/ruffle-handheld",
-  "desc": "An Adobe Flash Player emulator based on Ruffle, specifically optimized SDL2 frontend for handheld devices (Trimui Brick, Miyoo Flip) and desktop Linux.",
-  "date": "2026-12-05",
+  "url": "https://www.youtube.com/watch?v=nBevDzzh2Xc",
+  "title": "All your music apps, updated with one button 📲 ZENTRALE #shorts",
+  "desc": "channel grosserd",
+  "date": "2026-12-07",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick music app",
+   "YouTube: trimui brick pro music",
+   "YouTube: trimui brick knulli app"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=GUNLCl05b5o",
+  "title": "Groovebox into slicer into looper – on one handheld 🚂 GLEIS #shorts",
+  "desc": "channel grosserd",
+  "date": "2026-12-07",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick pro music"
+  ]
+ },
+ {
+  "url": "https://github.com/ijnekenamay/BrickDJP",
+  "title": "ijnekenamay/BrickDJP",
+  "desc": "A high-contrast, controller-first DJ deck for Trimui Brick Pro and Knulli.",
+  "date": "2026-12-06",
   "fork": false,
   "links": [],
   "found_by": [
    "trimui brick",
    "trimui",
-   "trimui brick (README)",
-   "topic:trimui"
-  ]
- },
- {
-  "url": "https://github.com/khanhson2979/brick-studio",
-  "title": "khanhson2979/brick-studio",
-  "desc": "Turns a TrimUI Brick Pro into a live PC stats display over USB. Small screen. Bigger purpose.",
-  "date": "2026-12-05",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick",
-   "trimui",
-   "nextui",
-   "trimui brick (README)",
    "topic:trimui",
-   "topic:nextui"
+   "topic:trimui-brick-pro"
   ]
  },
  {
-  "url": "https://github.com/luka-sj/slot-brick",
-  "title": "luka-sj/slot-brick",
-  "desc": "A bespoke, Game Boy-centric CFW for TrimUI Brick (non-pro variants).",
-  "date": "2026-12-04",
-  "fork": true,
-  "links": [],
-  "found_by": [
-   "trimui brick (forks)"
-  ]
- },
- {
-  "url": "https://github.com/bmpriest/nextui-arqgba-pak",
-  "title": "bmpriest/nextui-arqgba-pak",
-  "desc": "arqGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy",
-  "date": "2026-11-29",
+  "url": "https://brickdj.itch.io/brickdj",
+  "title": "BrickDJ",
+  "desc": "Plug in your djay Pro stick and mix: two decks, always in sync, on your TrimUI handheld.",
+  "date": "2026-12-06",
   "fork": false,
   "links": [],
   "found_by": [
-   "nextui",
-   "trimui brick (README)"
+   "itch.io tools/tag-trimui",
+   "itch.io tools/tag-knulli"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=NZCzJh_TfX8",
+  "title": "12 retro synths on a handheld 🎹 FUNDUS #shorts",
+  "desc": "channel grosserd",
+  "date": "2026-12-06",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick synth"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=_uKfFuPuy08",
+  "title": "TRACKER – Pocket Tracker for TrimUI Brick / Brick Pro #Shorts",
+  "desc": "channel grosserd",
+  "date": "2026-11-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick groovebox",
+   "YouTube: trimui brick sequencer",
+   "YouTube: trimui brick synth",
+   "YouTube: trimui brick sampler",
+   "YouTube: trimui brick tracker",
+   "YouTube: trimui brick music app",
+   "YouTube: trimui brick midi"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=sXvckDZzkiA",
+  "title": "TRACKER for TrimUI Brick / Brick Pro – Mixer, Perform FX, Live Mode #Shorts",
+  "desc": "channel grosserd",
+  "date": "2026-11-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick groovebox",
+   "YouTube: trimui brick sequencer",
+   "YouTube: trimui brick synth",
+   "YouTube: trimui brick tracker",
+   "YouTube: trimui brick music app",
+   "YouTube: trimui brick midi"
   ]
  }
 ]

@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-61 entries, generated 2026-12-08 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+61 entries, generated 2026-12-10 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11,12 +11,12 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
 | [brick-ui](https://github.com/Clinteastman/brick-ui) | Clinteastman | Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks. | KNULLI | v0.7.2 | 2026-12-07 | MIT |
-| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.6.0 | 2026-12-04 | GPL-3.0 |
+| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.7.4 | 2026-12-10 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
-| [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-11-17 | MIT |
+| [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-07 | MIT |
 | [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-11-24 | GPL-2.0 |
 | [Deadstation Portable recomp SDK](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk) | tyrannotorus | SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-11-11 | GPL-3.0 |
-| [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-11-12 | MIT |
+| [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-12-07 | MIT |
 | [Developer](https://github.com/josegonzalez/minui-developer-pak) | josegonzalez | A MinUi app that keeps the screen awake for development purposes. | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [diatom](https://github.com/ericreinsmidt/diatom) | ericreinsmidt | Minimal libretro frontend for ~1 GB ARM handhelds, driven over a Unix socket; the emulator behind TortOS. | - | tortos-v2.0.0 | 2026-11-30 | MPL-2.0 |
 | [diatom (thangnv1205)](https://github.com/thangnv1205/diatom) | thangnv1205 | Copy of ericreinsmidt's diatom libretro frontend with its own Brick additions (more cores, rewind, scanline and grid filters). | - | - | 2026-11-07 | MPL-2.0 |

@@ -2403,5 +2403,557 @@
   "id": "fez",
   "what": "commits",
   "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "mkplay",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-game-hub",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v1.3.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v2.0.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v2.0.1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "boombrick-b-side",
+  "what": "release",
+  "detail": "v0.7.14"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-brick-ha-switch",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "artwork-scraper",
+  "what": "release",
+  "detail": "0.11.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "syncthing",
+  "what": "commits",
+  "detail": "last commit 2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "pakman",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261208212602"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261209173213"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261210053936"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "pak-store",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "grout",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "goblin-link",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "minui-detail",
+  "what": "unreachable",
+  "detail": "git ls-remote --symref https://github.com/mikecosentino/minui-detail HEAD refs/tags/*: remote: Repository not found.\nfatal: repository 'https://github.com/mikec"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "minui-progress",
+  "what": "unreachable",
+  "detail": "git ls-remote --symref https://github.com/mikecosentino/minui-progress HEAD refs/tags/*: remote: Repository not found.\nfatal: repository 'https://github.com/mik"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "brickio",
+  "what": "release",
+  "detail": "v0.7.2"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "brickio",
+  "what": "release",
+  "detail": "v0.7.3"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "brickio",
+  "what": "release",
+  "detail": "v0.7.4"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nintendo-ds-drastic",
+  "what": "release",
+  "detail": "0.15.3"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nintendo-ds-dsperate",
+  "what": "release",
+  "detail": "0.3.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "playstation-deadstation-1",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "psp-deadstation-portable",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "twill-studio",
+  "what": "release",
+  "detail": "v0.9.7"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-columbiastreet",
+  "what": "release",
+  "detail": "v0.6.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-conduit",
+  "what": "release",
+  "detail": "v0.9.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-conduit",
+  "what": "release",
+  "detail": "v1.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-hi5",
+  "what": "release",
+  "detail": "v0.7.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-hi5",
+  "what": "release",
+  "detail": "v0.8.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-jaffedrone",
+  "what": "release",
+  "detail": "v0.9.1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-radioscan",
+  "what": "release",
+  "detail": "v0.8.2"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-radioscan",
+  "what": "release",
+  "detail": "v0.9.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-trimfx",
+  "what": "release",
+  "detail": "v0.5.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "trimui-trimfx",
+  "what": "release",
+  "detail": "v0.6.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "music-player-nborodikhin",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "boombrick",
+  "what": "release",
+  "detail": "v0.7.1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "internal",
+  "what": "commits",
+  "detail": "last commit 2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.12-test"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "spruceos",
+  "what": "commits",
+  "detail": "last commit 2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "minui-zero",
+  "what": "release",
+  "detail": "v1.11.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "0rbe",
+  "what": "release",
+  "detail": "v2.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "0rbe",
+  "what": "release",
+  "detail": "v3.0-beta"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "0rbe",
+  "what": "release",
+  "detail": "v3.5"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "0rbe",
+  "what": "licence",
+  "detail": "None -> other"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "portmaster-new",
+  "what": "release",
+  "detail": "2026-12-08_0036"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "pyui-themes",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "argon",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.9.1-pocket1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.9.1-android.1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.9.1-android.2"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "devbridge",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "retsurf",
+  "what": "commits",
+  "detail": "last commit 2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "save-sync-1dex6",
+  "what": "commits",
+  "detail": "last commit 2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "1retro-sync",
+  "what": "release",
+  "detail": "v0.12.5"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "1retro-sync",
+  "what": "release",
+  "detail": "v0.12.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "brickworld",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "senos",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "chaos-installer",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "catastrophe",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "jawaka",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "retroshelf",
+  "what": "release",
+  "detail": "v0.8.5"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "retroshelf",
+  "what": "release",
+  "detail": "v0.8.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-156"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-158"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-166"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261205181907-2026.12.08.054800-workspace"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.6.2"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.7.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.8.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "decent-sampler",
+  "what": "release",
+  "detail": "v1.47.1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "brick-tapedeck",
+  "what": "release",
+  "detail": "v1.3.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nx-handheld-cn",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "hexhaven",
+  "what": "commits",
+  "detail": "last commit 2026-12-08"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "d-trk",
+  "what": "release",
+  "detail": "v2.2.1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "d-trk",
+  "what": "release",
+  "detail": "v2.2.2"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "d-trk",
+  "what": "release",
+  "detail": "v2.2.3"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "samplerboy",
+  "what": "commits",
+  "detail": "last commit 2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "muos-neoretro",
+  "what": "release",
+  "detail": "v1.1.1"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "muos-neoretro",
+  "what": "release",
+  "detail": "v1.2.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "opendeck-2-tracks-brick",
+  "what": "release",
+  "detail": "v1.2.0"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "xinced",
+  "what": "release",
+  "detail": "v0.2"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "xinced",
+  "what": "licence",
+  "detail": "MIT -> other"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "relay",
+  "what": "release",
+  "detail": "portable-021-alpha.39"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "relay",
+  "what": "release",
+  "detail": "portable-021-alpha.42"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "relay",
+  "what": "release",
+  "detail": "portable-021-alpha.43"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "saranpod",
+  "what": "commits",
+  "detail": "last commit 2026-12-09"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "brickmesh",
+  "what": "commits",
+  "detail": "last commit 2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "bloom-cfw",
+  "what": "commits",
+  "detail": "last commit 2026-12-07"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "brick-studio",
+  "what": "release",
+  "detail": "v1.0.1"
  }
 ]

@@ -2,14 +2,13 @@
 
 Guides, docs, installers and companion apps on a computer or phone.
 
-26 entries, generated 2026-12-08 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+26 entries, generated 2026-12-10 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [brickdrop](https://github.com/jitdor/brickdrop) | jitdor | Native macOS ROM importer and metadata cleaner for the TRIMUI Brick Pro | - | v1.2.1 | 2026-09-29 | MIT |
 | [BRIXEQ manual (Spanish)](https://github.com/alejandroid80/brixeq-manual) | alejandroid80 |  | - | - | 2026-11-17 | no licence (no source) |
-| [cartwright](https://github.com/chiotas/cartwright) | chiotas | Build the SD card of a modern retro handheld with Claude Code. TrimUI Brick Pro / NextUI verified, portable to any libretro handheld. | - | - | 2026-09-10 | MIT |
-| [ChaOS Installer](https://github.com/SkyWalker541/ChaOS-Installer) | SkyWalker541 |  | - | v1.1.0 | 2026-12-04 | GPL-3.0 |
+| [ChaOS Installer](https://github.com/SkyWalker541/ChaOS-Installer) | SkyWalker541 |  | - | v1.1.0 | 2026-12-08 | GPL-3.0 |
 | [Dronage Terminal manual (Spanish)](https://github.com/alejandroid80/dronage-terminal-manual) | alejandroid80 |  | - | - | 2026-11-15 | no licence (no source) |
 | [M8 enclosure for Brick Hammer](https://github.com/korsakov/Enclosure-BrickHammer-M8) | korsakov | Printable case that mounts a Teensy 4.1 running M8 Headless on the back of the Brick Hammer. | - | - | 2026-11-28 | other |
 | [Mee-a-rai RomStore](https://github.com/namememem02-ui/Mee-a-rai-RomStore) | namememem02-ui | Wireless LAN ROM Bridge & Sync Utility between PC and Retro Handhelds (TrimUI / NextUI) | - | v1.2.6 | 2026-11-03 | MIT |
@@ -28,6 +27,7 @@ Guides, docs, installers and companion apps on a computer or phone.
 | [Trimui Smart Hub](https://github.com/ryuuzera/Trimui-Smart-Hub) | ryuuzera | Unofficial Trimui Software | - | alpha-0.0.2 | 2026-10-17 | no licence |
 | [TrimUI Uploader](https://github.com/slowhate/TrimUI_Uploader) | slowhate |  | - | Version_1.0.41 | 2026-09-15 | MIT |
 | [TrimUIBrickPro StockOS Guide](https://github.com/toky0s/TrimUIBrickPro_StockOS_Guide) | toky0s |  | - | - | 2026-09-26 | no licence (no source) |
+| [cartwright](https://github.com/chiotas/cartwright) | chiotas | Build the SD card of a modern retro handheld with Claude Code. TrimUI Brick Pro / NextUI verified, portable to any libretro handheld. | - | - | 2026-09-10 | MIT |
 | [KNULLI wiki](https://github.com/knulli-cfw/knulli.org) | knulli-cfw | Knulli Documentation website | - | - | 2026-08-16 | GPL-2.0 (scripts) |
 | [minui easy installer](https://github.com/jellydn/minui-easy-installer) | jellydn | The easiest way to install and manage MinUI on retro handheld devices. | - | v0.3.0 | 2026-08-13 | MIT |
 | [retroshader lab](https://github.com/sinedied/retroshader-lab) | sinedied | Browser lab to build, test and export GLSL retro shader pipelines for NextUI | - | - | 2026-08-04 | GPL-3.0 |
