@@ -4006,6 +4006,21 @@
   "pushed": "2026-12-09",
   "fork": false
  },
+ "https://github.com/SirSharanChakradhar/saranpod-nextui": {
+  "head": "cacf9ae618cc24752408f314aa6327d2908dcdc9",
+  "last_commit": "2026-12-12",
+  "files": 81,
+  "code_files": 35,
+  "script_files": 6,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": true,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-11"
+ },
  "https://github.com/SkyWalker541/ChaOS": {
   "head": "ea99a4e60d5cfd293f9ca049f0a1d8f9fcd1b264",
   "last_commit": "2026-12-09",
@@ -4602,6 +4617,21 @@
   "checked": "2026-11-24",
   "pushed": "2026-11-11",
   "fork": false
+ },
+ "https://github.com/TRIGG-R/MODUL": {
+  "head": "23d8274d5100959dbc0f085338ac6616ec6cb39c",
+  "last_commit": "2026-12-09",
+  "files": 24,
+  "code_files": 11,
+  "script_files": 1,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "has_pak_dir": true,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-11"
  },
  "https://github.com/TheGammaSqueeze/GammaOSNext": {
   "head": "3ed709a29b26625f8cd52f98e164c98acb609beb",
@@ -7594,6 +7624,54 @@
   "pushed": "2026-11-15",
   "fork": false
  },
+ "https://github.com/conanizer/pockettracker": {
+  "head": "3e6e5e235ebb672e7cb807aada3bf06d1f5c4682",
+  "last_commit": "2026-12-11",
+  "files": 2830,
+  "code_files": 1995,
+  "script_files": 14,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "pak": {
+   "name": "PocketTracker",
+   "version": "v0.9.9.5",
+   "type": "TOOL",
+   "description": "A music tracker: song, chain and phrase sequencing, samples, SoundFonts, synths and effects.",
+   "author": "conanizer",
+   "platforms": [
+    "tg5040"
+   ]
+  },
+  "has_pak_dir": false,
+  "tagset": "51faed2c7d81",
+  "tags": [
+   "v0.9.9.1",
+   "v0.9.9.2",
+   "v0.9.9.3",
+   "v0.9.9.4",
+   "v0.9.9.5"
+  ],
+  "tags_all": [
+   "kotlin-golden-source",
+   "v0.9.0",
+   "v0.9.1",
+   "v0.9.2",
+   "v0.9.3",
+   "v0.9.4",
+   "v0.9.5",
+   "v0.9.6",
+   "v0.9.7",
+   "v0.9.8",
+   "v0.9.9",
+   "v0.9.9.1",
+   "v0.9.9.2",
+   "v0.9.9.3",
+   "v0.9.9.4",
+   "v0.9.9.5"
+  ],
+  "checked": "2026-12-11"
+ },
  "https://github.com/dalexanco/nextui-gift-code": {
   "head": "19d8663102a26f1329e2b6d17013655fad22686a",
   "last_commit": "2026-12-05",
@@ -7657,6 +7735,20 @@
   "created": "2026-09-13",
   "pushed": "2026-12-04",
   "fork": false
+ },
+ "https://github.com/danwadeGitHub/M8C": {
+  "head": "3ced4c787fbdad9801d121f723c2210292e5ef3a",
+  "last_commit": "2026-12-08",
+  "files": 15,
+  "code_files": 0,
+  "script_files": 1,
+  "binary_files": 0,
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-11"
  },
  "https://github.com/deemonoise/D-TRK": {
   "head": "31b4f733ca1f531dba3c4672a0e9584c34ae8a08",
@@ -9925,6 +10017,24 @@
   "pushed": "2026-06-07",
   "fork": false
  },
+ "https://github.com/ijnekenamay/BrickDJP": {
+  "head": "ca61418db924e8d70b5fcb012ff4ffe903d9a83e",
+  "last_commit": "2026-12-06",
+  "files": 661,
+  "code_files": 531,
+  "script_files": 6,
+  "binary_files": 1,
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "d0fb339018f6",
+  "tags": [
+   "v0.4.0"
+  ],
+  "tags_all": [
+   "v0.4.0"
+  ],
+  "checked": "2026-12-11"
+ },
  "https://github.com/ijnekenamay/PocketEuclidean": {
   "head": "38d6f30b51c0e69ec22ef80e807919ecbc15e7aa",
   "last_commit": "2026-11-01",
@@ -10251,6 +10361,21 @@
   "created": "2026-12-05",
   "pushed": "2026-12-07",
   "fork": false
+ },
+ "https://github.com/jinyaolin/brick-muse": {
+  "head": "dcd7e69044a61cf01b867a579db972a984e62651",
+  "last_commit": "2026-12-11",
+  "files": 105,
+  "code_files": 13,
+  "script_files": 15,
+  "binary_files": 0,
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "has_pak_dir": false,
+  "tagset": "da39a3ee5e6b",
+  "tags": [],
+  "tags_all": [],
+  "checked": "2026-12-11"
  },
  "https://github.com/jitdor/brickdrop": {
   "head": "55f363a95a60b78c2b05f4c5c50b7c85e23e00fb",
@@ -18410,26 +18535,6 @@
   "checked": "2026-11-24",
   "pushed": "2026-11-06",
   "fork": false
- },
- "https://github.com/vandaltwist/pockettracker": {
-  "head": "47f85c71c8d7ddab9952879b733c4e60777b8cae",
-  "last_commit": "2026-11-06",
-  "files": 9044,
-  "code_files": 5828,
-  "license_file": "LICENSE",
-  "license": "GPL-3.0",
-  "has_pak_dir": false,
-  "tags": [],
-  "description": "trimui music tracker inspired by M8 and LGPT",
-  "stars": 0,
-  "created": "2026-10-28",
-  "script_files": 37,
-  "binary_files": 22,
-  "tagset": "da39a3ee5e6b",
-  "tags_all": [],
-  "checked": "2026-11-24",
-  "pushed": "2026-11-06",
-  "fork": true
  },
  "https://github.com/vhu231/trimui-brick-chrome": {
   "head": "5347f2581aa7ddf845bede06418f465c26a7eb4c",

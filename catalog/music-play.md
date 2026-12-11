@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-35 entries, generated 2026-12-10 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+36 entries, generated 2026-12-11 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Music, radio, podcast and audiobook players.
 | [NXT Retro Music](https://github.com/SpringThong/NXT-Retro-Music) | SpringThong | Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only. | Stock OS, NextUI, NX Redux | v2.5.3 | 2026-12-03 | GPL-3.0 |
 | [Rockbox (hi-res fork)](https://github.com/fanium/rockbox) | fanium | high resolution for GKD Pixel 2, trimui brick | NextUI | 4.0.92 | 2026-09-19 | no licence |
 | [Rockbox Classic Revival](https://github.com/sharuru3501/rockbox-classic-revival-brick) | sharuru3501 | Rockbox + Classic Revival theme optimised for the TrimUI Brick (Knulli): 640x480, CJK fonts, perspective cover art | KNULLI, PortMaster | - | 2026-10-25 | other |
+| [SaranPod for NextUI](https://github.com/SirSharanChakradhar/saranpod-nextui) | SirSharanChakradhar | Two NextUI paks in Rust, an iOS-style home screen and a Navidrome/Subsonic player that keeps playing in the background. A separate project from the GammaOS SaranPod launcher. | NextUI | - | 2026-12-12 | MIT |
 | [SonataBrick](https://github.com/Shizzle904/SonataBrick) | Shizzle904 | Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI. Stock OS; with UsbAudioBrick installed it sends 32-bit audio at the file's own sample rate to a USB-C DAC. | Stock OS | v1.1.3 | 2026-12-06 | GPL-3.0 |
 | [StoryBoy](https://github.com/abhi5794/StoryBoy) | abhi5794 | Audiobook player for SBC game consoles like the Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TRIMUI Brick/Hammer, and TRIMUI Smart Pro/S | NextUI, spruce | - | 2026-11-08 | GPL-3.0 |
 | [Tape Deck](https://github.com/Clinteastman/brick-tapedeck) | Clinteastman | Cassette-deck style remote and player for a Music Assistant server, with the LEDs following the album art. KNULLI port, tested on a Brick Pro. | KNULLI | v1.3.0 | 2026-12-09 | MIT |

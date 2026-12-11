@@ -2,7 +2,7 @@
 
 Custom firmwares, launchers and frontends.
 
-52 entries, generated 2026-12-10 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+52 entries, generated 2026-12-11 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |

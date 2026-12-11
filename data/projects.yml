@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-07'
+checked: '2026-12-11'
 projects:
 - id: mkplay
   name: MKPLAY
@@ -3653,12 +3653,19 @@ projects:
   added: '2026-11-24'
 - id: pockettracker
   name: PocketTracker
-  author: vandaltwist
+  author: conanizer
   category: music-make
-  repo: https://github.com/vandaltwist/pockettracker
-  runs_on: []
-  devices: []
-  note: Tracker inspired by the M8 and LGPT, for TrimUI handhelds.
+  repo: https://github.com/conanizer/pockettracker
+  runs_on:
+  - nextui
+  - portmaster
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: Eight-track tracker in the spirit of LSDj and LGPT with sampler, SoundFont, FM and Braids-based macrosynth instruments,
+    a sample editor, send effects and stem export. NextUI zip for the Brick, Brick Pro and Smart Pro, PortMaster zip for other
+    handhelds.
   added: '2026-11-24'
 - id: polytracker
   name: PolyTracker
@@ -6478,3 +6485,65 @@ projects:
   devices:
   - brick-pro
   added: '2026-12-07'
+- id: brick-muse
+  name: brick-muse
+  author: jinyaolin
+  category: app
+  repo: https://github.com/jinyaolin/brick-muse
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: Turns the Brick Pro into a gadget for Meta's Muse assistant, with a pixel-art office on the screen, voice calls and a local
+    API. Built and tested on one Brick Pro with stock firmware 1.1.1.
+  added: '2026-12-11'
+- id: saranpod-nextui
+  name: SaranPod for NextUI
+  author: SirSharanChakradhar
+  category: music-play
+  repo: https://github.com/SirSharanChakradhar/saranpod-nextui
+  runs_on:
+  - nextui
+  devices:
+  - brick
+  note: Two NextUI paks in Rust, an iOS-style home screen and a Navidrome/Subsonic player that keeps playing in the background.
+    A separate project from the GammaOS SaranPod launcher.
+  added: '2026-12-11'
+- id: modul
+  name: MODUL
+  author: TRIGG-R
+  category: music-make
+  repo: https://github.com/TRIGG-R/MODUL
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  note: Step instrument with nine synthesized voices, loops of 1 to 64 steps per voice and TRANSFORM moves, for the Brick Pro
+    on NextUI. Follows USB MIDI clock and start/stop, can send each voice to its own outputs of a USB audio interface and records
+    WAV.
+  added: '2026-12-11'
+- id: m8c-brick-pro-spruce
+  name: M8C for Brick Pro (spruceOS)
+  author: danwadeGitHub
+  category: music-make
+  repo: https://github.com/danwadeGitHub/M8C
+  runs_on:
+  - spruce
+  devices:
+  - brick-pro
+  note: The stock-OS m8c package for the Brick Pro (mauSuaza) repackaged as a spruceOS app; M8 Headless on a Teensy at the
+    top USB-C port.
+  added: '2026-12-11'
+- id: brickdjp
+  name: BrickDJP
+  author: ijnekenamay
+  category: music-make
+  repo: https://github.com/ijnekenamay/BrickDJP
+  runs_on:
+  - knulli
+  - portmaster
+  devices:
+  - brick-pro
+  note: Single-deck DJ player for the Brick Pro on KNULLI with hot cues, loops, tap tempo and Master Tempo time-stretching;
+    early milestone, no automatic BPM detection yet.
+  added: '2026-12-11'

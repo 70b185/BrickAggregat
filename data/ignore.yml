@@ -506,3 +506,33 @@ ignore:
   reason: Smart Pro S on CrossMix only
 - repo: https://github.com/manuelpllull/knulli-linux-reborn
   reason: fork for the MagicX Zero 28
+- repo: https://github.com/vandaltwist/pockettracker
+  reason: fork of conanizer/pockettracker, behind upstream (the listed entry now points to the original)
+- repo: https://github.com/sotos4580/pocketui-brick-releases
+  reason: release-only mirror or copy of an entry we list (pocket-ui)
+- repo: https://github.com/zjz1012/weread-banana
+  reason: copy of WeRead (listed) packaged for BananaOS
+- repo: https://github.com/radther/NBUI
+  reason: fork of NextUI with the upstream README
+- repo: https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster
+  reason: general PortMaster port, tested on Anbernic only; TrimUI listed as uncertain
+- repo: https://github.com/ROARPTHEGREAT/abyssal-portmaster
+  reason: general PortMaster port, tested on Anbernic only
+- repo: https://github.com/jellydn/knulli-image-burner
+  reason: fork; desktop image burner for KNULLI, not Brick-specific
+- repo: https://github.com/websanya/muos-observer
+  reason: telemetry server for muOS handhelds on a computer, not Brick-specific
+- repo: https://github.com/HeisenbergUP/trimui-cfw-catalog
+  reason: release-only add-on catalog for a Smart Pro firmware layer
+- repo: https://github.com/MattyGroch/romdeck
+  reason: ROM copy tool on a computer, not a TrimUI project
+- repo: https://github.com/PaulRicharte/nextui-portmaster-h700
+  reason: fork for the Anbernic RG SP
+- url: https://www.youtube.com/watch?v=_uKfFuPuy08
+  reason: video of a listed app (TRACKER, grosserd5)
+- url: https://www.youtube.com/watch?v=sXvckDZzkiA
+  reason: video of a listed app (TRACKER, grosserd5)
+- url: https://www.youtube.com/watch?v=C-bD_nXHiDI
+  reason: video of listed grosserd5 apps running on the Smart Pro
+- url: https://www.youtube.com/watch?v=NZCzJh_TfX8
+  reason: second video of FUNDUS, already a candidate

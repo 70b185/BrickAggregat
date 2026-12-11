@@ -2,12 +2,11 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-61 entries, generated 2026-12-10 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+61 entries, generated 2026-12-11 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [A133 mainline port](https://github.com/leow149/trimui-a133-mainline-port) | leow149 | Mainline Linux and U-Boot for the A133 (written for the Smart Pro, same SoC as the Brick). | - | - | 2026-11-23 | GPL-2.0 |
-| [Apostrophe](https://github.com/Helaas/Apostrophe) | Helaas | Header-only C UI toolkit for NextUI paks. | - | v1.2.0 | 2026-09-11 | MIT |
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
 | [brick-ui](https://github.com/Clinteastman/brick-ui) | Clinteastman | Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks. | KNULLI | v0.7.2 | 2026-12-07 | MIT |
@@ -56,6 +55,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [trimui tools](https://github.com/nborodikhin/trimui-tools) | nborodikhin | Tools and docs on handheld gaming conosoles, mainly TrimUI | - | - | 2026-10-11 | no licence (no source) |
 | [trimui-fixes](https://github.com/jaezdev/trimui-fixes) | jaezdev | Workarounds for the Brick on NextUI, including routing SDL audio to a USB audio card when the stock library pins ALSA to the internal codec. | - | - | 2026-10-26 | no licence (scripts) |
 | [allwinner cedar tools](https://github.com/carroarmato0/allwinner-cedar-tools) | carroarmato0 | Reference tools and docs for Allwinner Cedar H.264 encoding on H618 / TrimUI devices | - | - | 2026-06-04 | no licence |
+| [Apostrophe](https://github.com/Helaas/Apostrophe) | Helaas | Header-only C UI toolkit for NextUI paks. | - | v1.2.0 | 2026-09-11 | MIT |
 | [minui compiled binaries](https://github.com/josegonzalez/minui-compiled-binaries) | josegonzalez | Compiled binaries for minui devices | - | - | 2026-06-18 | no licence |
 | [minui layout engine](https://github.com/josegonzalez/minui-layout-engine) | josegonzalez | A layout engine for composing screens from structs and managing navigation | - | - | 2026-03-07 | MIT |
 | [MinUI tg5040 toolchain](https://github.com/shauninman/union-tg5040-toolchain) | shauninman | MinUI's Docker toolchain for tg5040, based on TrimUI's SDK. | - | - | 2025-11-11 | no licence (scripts) |

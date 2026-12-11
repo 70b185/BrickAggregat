@@ -76,3 +76,23 @@ projects:
   name: Sampler chops a break (Ducking Rhythm)
   note: video description not read yet
   seen: '2026-12-07'
+- url: https://brickdj.itch.io/brickdj
+  name: BrickDJ (itch.io)
+  note: DJ app with two synced decks for a djay Pro stick, tagged trimui and knulli; itch.io page not readable from the review session
+  seen: '2026-12-11'
+- url: https://www.youtube.com/watch?v=PvHOWGNmd6g
+  name: HOP game-sequencer (sporemesh)
+  note: video of a game-sequencer played live on a Brick; video page not readable from the review session
+  seen: '2026-12-11'
+- url: https://www.youtube.com/watch?v=Mzq9OFHmn4Y
+  name: this game is my synth (sporemesh)
+  note: probably the same app as HOP; video page not readable from the review session
+  seen: '2026-12-11'
+- url: https://www.youtube.com/watch?v=nBevDzzh2Xc
+  name: ZENTRALE (grosserd)
+  note: updater for music apps by grosserd; download page not checked, video page not readable from the review session
+  seen: '2026-12-11'
+- url: https://www.youtube.com/watch?v=GUNLCl05b5o
+  name: GLEIS (grosserd)
+  note: groovebox, slicer and looper chain on one handheld; download page not checked, video page not readable from the review session
+  seen: '2026-12-11'

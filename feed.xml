@@ -4,7 +4,42 @@
   <link href="https://70b185.github.io/BrickAggregat/"/>
   <link rel="self" href="https://70b185.github.io/BrickAggregat/feed.xml"/>
   <id>https://70b185.github.io/BrickAggregat/</id>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
+  <entry>
+    <title>SaranPod for NextUI: new in the index</title>
+    <link href="https://github.com/SirSharanChakradhar/saranpod-nextui"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-11-saranpod-nextui-added-</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Two NextUI paks in Rust, an iOS-style home screen and a Navidrome/Subsonic player that keeps playing in the background. A separate project from the GammaOS SaranPod launcher.</summary>
+  </entry>
+  <entry>
+    <title>MODUL: new in the index</title>
+    <link href="https://github.com/TRIGG-R/MODUL"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-11-modul-added-</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Step instrument with nine synthesized voices, loops of 1 to 64 steps per voice and TRANSFORM moves, for the Brick Pro on NextUI. Follows USB MIDI clock and start/stop, can send each voice to its own outputs of a USB audio interface and records WAV.</summary>
+  </entry>
+  <entry>
+    <title>M8C for Brick Pro (spruceOS): new in the index</title>
+    <link href="https://github.com/danwadeGitHub/M8C"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-11-m8c-brick-pro-spruce-added-</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>The stock-OS m8c package for the Brick Pro (mauSuaza) repackaged as a spruceOS app; M8 Headless on a Teensy at the top USB-C port.</summary>
+  </entry>
+  <entry>
+    <title>BrickDJP: new in the index</title>
+    <link href="https://github.com/ijnekenamay/BrickDJP"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-11-brickdjp-added-</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Single-deck DJ player for the Brick Pro on KNULLI with hot cues, loops, tap tempo and Master Tempo time-stretching; early milestone, no automatic BPM detection yet.</summary>
+  </entry>
+  <entry>
+    <title>brick-muse: new in the index</title>
+    <link href="https://github.com/jinyaolin/brick-muse"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-11-brick-muse-added-</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Turns the Brick Pro into a gadget for Meta&#x27;s Muse assistant, with a pixel-art office on the screen, voice calls and a local API. Built and tested on one Brick Pro with stock firmware 1.1.1.</summary>
+  </entry>
   <entry>
     <title>xinced: release v0.2</title>
     <link href="https://github.com/kaitopenguin/xinced"/>
@@ -389,40 +424,5 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-10-amalthea-release-build-166</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines.</summary>
-  </entry>
-  <entry>
-    <title>1Retro Sync: release v0.12.5</title>
-    <link href="https://github.com/one-retro/1retro-nextui"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-10-1retro-sync-release-v0.12.5</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>NextUI Pak Store publishing repo</summary>
-  </entry>
-  <entry>
-    <title>1Retro Sync: release v0.12.6</title>
-    <link href="https://github.com/one-retro/1retro-nextui"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-10-1retro-sync-release-v0.12.6</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>NextUI Pak Store publishing repo</summary>
-  </entry>
-  <entry>
-    <title>0rbe: release v2.0</title>
-    <link href="https://github.com/mandresve/0rbe"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-10-0rbe-release-v2.0</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>0RBE — an original orbital chain shooter for Trimui Brick and PortMaster handhelds. Everything generated in code.</summary>
-  </entry>
-  <entry>
-    <title>0rbe: release v3.0-beta</title>
-    <link href="https://github.com/mandresve/0rbe"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-10-0rbe-release-v3.0-beta</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>0RBE — an original orbital chain shooter for Trimui Brick and PortMaster handhelds. Everything generated in code.</summary>
-  </entry>
-  <entry>
-    <title>0rbe: release v3.5</title>
-    <link href="https://github.com/mandresve/0rbe"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-10-0rbe-release-v3.5</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>0RBE — an original orbital chain shooter for Trimui Brick and PortMaster handhelds. Everything generated in code.</summary>
   </entry>
 </feed>
