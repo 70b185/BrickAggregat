@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-61 entries, generated 2026-12-11 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+61 entries, generated 2026-12-13 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,11 +13,11 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.7.4 | 2026-12-10 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
 | [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-07 | MIT |
-| [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-11-24 | GPL-2.0 |
+| [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-12-09 | GPL-2.0 |
 | [Deadstation Portable recomp SDK](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk) | tyrannotorus | SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-11-11 | GPL-3.0 |
 | [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-12-07 | MIT |
 | [Developer](https://github.com/josegonzalez/minui-developer-pak) | josegonzalez | A MinUi app that keeps the screen awake for development purposes. | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
-| [diatom](https://github.com/ericreinsmidt/diatom) | ericreinsmidt | Minimal libretro frontend for ~1 GB ARM handhelds, driven over a Unix socket; the emulator behind TortOS. | - | tortos-v2.0.0 | 2026-11-30 | MPL-2.0 |
+| [diatom](https://github.com/ericreinsmidt/diatom) | ericreinsmidt | Minimal libretro frontend for ~1 GB ARM handhelds, driven over a Unix socket; the emulator behind TortOS. | - | tortos-v2.0.0 | 2026-12-11 | MPL-2.0 |
 | [diatom (thangnv1205)](https://github.com/thangnv1205/diatom) | thangnv1205 | Copy of ericreinsmidt's diatom libretro frontend with its own Brick additions (more cores, rewind, scanline and grid filters). | - | - | 2026-11-07 | MPL-2.0 |
 | [Dot UI](https://github.com/evolver79/nextui-dotui) | evolver79 | Dot, the shared C/SDL2 UI of the Kino, Musicdisk, Tuner and Speed paks. | - | - | 2026-12-02 | MIT |
 | [gptokeyb2](https://github.com/PortsMaster/gptokeyb2) | PortsMaster | GamePad TO Key Board v2 | - | 2026.10.05-1355 | 2026-10-05 | GPL-2.0 |
@@ -25,7 +25,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [inkcell](https://github.com/mcereal/inkcell) | mcereal | C17 UI toolkit for d-pad-first small screens, drawing to a framebuffer or a desktop window. | - | - | 2026-11-30 | MIT |
 | [inkstand](https://github.com/mcereal/inkstand) | mcereal |  | - | - | 2026-11-30 | MIT |
 | [knulli-vm](https://github.com/patois/knulli-vm) | patois | Runs apps built for the Brick on KNULLI (e.g. GrainBrick) on an Apple Silicon Mac inside the real KNULLI userspace. | - | - | 2026-11-19 | no licence |
-| [libpmhwdec](https://github.com/Knifethrower/pmhwdec) | Knifethrower | Hardware H.264/HEVC/VP8 decoding on the Allwinner video engine for PortMaster handhelds. | - | - | 2026-11-09 | LGPL-2.1 |
+| [libpmhwdec](https://github.com/Knifethrower/pmhwdec) | Knifethrower | Hardware H.264/HEVC/VP8 decoding on the Allwinner video engine for PortMaster handhelds. | - | - | 2026-12-12 | LGPL-2.1 |
 | [minui btntest](https://github.com/josegonzalez/minui-btntest) | josegonzalez | Input device event monitor and query tool for devices that support MinUI | - | 0.9.1 | 2026-09-27 | MIT |
 | [minui detail](https://github.com/mikecosentino/minui-detail) | mikecosentino | A detail screen for MinUI and NextUI paks: cover, facts and a scrolling description | - | - | 2026-09-29 | MIT |
 | [minui keyboard](https://github.com/josegonzalez/minui-keyboard) | josegonzalez | On-screen keyboard for shell-based paks. | - | 0.11.0 | 2026-10-23 | MIT |
@@ -42,7 +42,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [Rally Cross recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.1.2 | 2026-11-07 | other |
 | [Report](https://github.com/josegonzalez/minui-report-pak) | josegonzalez | A MinUI app that generates a report on the device for development purposes | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [Restart ADB](https://github.com/Pobega/adbd-restart-pak) | Pobega | NextUI tool pak that brings adb back on Anbernic H700 devices running BaseOS, without a reboot | - | v0.1.1 | 2026-10-16 | MIT (scripts) |
-| [Rez recomp module (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled) | tyrannotorus | Recompiled game module used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.3.1 | 2026-11-24 | GPL-2.0 |
+| [Rez recomp module (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled) | tyrannotorus | Recompiled game module used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.4.0 | 2026-12-09 | GPL-2.0 |
 | [Soulcalibur: Broken Destiny recomp (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny) | tyrannotorus | Recompiled game module used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.0.1 | 2026-11-11 | GPL-3.0 |
 | [StellarFishery](https://github.com/everlastingfarewell/StellarFishery) | everlastingfarewell | Student ocean-simulation project with a CPU-rendered handheld demo for the Brick Pro stock OS; its notes record the PowerVR limits it ran into. | Stock OS | - | 2026-11-27 | Apache-2.0 |
 | [Tekken 3 recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.3.1 | 2026-11-07 | other |

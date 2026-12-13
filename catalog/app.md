@@ -2,23 +2,23 @@
 
 Stores, system tools, network, sync, ROM management and everything else on the device.
 
-147 entries, generated 2026-12-11 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+147 entries, generated 2026-12-13 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
-| [1Retro Sync](https://github.com/one-retro/1retro-nextui) | one-retro | NextUI Pak Store publishing repo | NextUI, MinUI | v0.12.6 | 2026-12-08 | MIT (scripts) |
+| [1Retro Sync](https://github.com/one-retro/1retro-nextui) | one-retro | NextUI Pak Store publishing repo | NextUI, MinUI | v0.12.9 | 2026-12-11 | MIT (scripts) |
 | [Another Cheat Downloader](https://github.com/ExpandedPlum/another-nextui-cheat-downloader) | ExpandedPlum | A MinUI pak for downloading cheat files from the Libretro database | NextUI, MinUI | v1.0.0 | 2026-10-11 | MIT (scripts) |
 | [Artwork Scraper](https://github.com/josegonzalez/minui-artwork-scraper-pak) | josegonzalez | A MinUI app that scrapes artwork for your MinUI or NextUI device | NextUI, MinUI | 0.11.0 | 2026-12-07 | MIT |
 | [Auto Power Down](https://github.com/lmerriam/nextui-auto-power-off) | lmerriam | NextUI pak: turns your handheld off after it has been asleep for a time you choose. Games resume where you left off. | NextUI | v1.1.0 | 2026-11-16 | MIT (scripts) |
-| [Battery Care](https://github.com/tyrannotorus/c-trimui-battery-care-pak) | tyrannotorus | Battery Care Pak For TrimUI Brick | NextUI | v0.2.1 | 2026-11-03 | GPL-3.0 |
+| [Battery Care](https://github.com/tyrannotorus/c-trimui-battery-care-pak) | tyrannotorus | Battery Care Pak For TrimUI Brick | NextUI | v0.3.0 | 2026-12-10 | GPL-3.0 |
 | [BitPal](https://github.com/ben16w/nextui-bitpal) | ben16w | A NextUI port of the BitPal gaming companion from PakUI that offers missions and tracks progress for your game library. | NextUI, MinUI | 0.0.0 | 2026-11-10 | MIT (scripts) |
 | [Brick Controller](https://github.com/aaaldo/brick-controller) | aaaldo | Brick Controller : manette Bluetooth HID pour TrimUI Brick sous NextUI | NextUI | v1.2.0 | 2026-11-26 | GPL-3.0 |
 | [brick mic](https://github.com/Drafffffff/brick-mic) | Drafffffff | TrimUI Brick + NextUI 蓝牙语音输入：Mac 接收端与 PocketJS 掌机端，百炼实时识别。 | NextUI | v0.4.17 | 2026-10-08 | GPL-3.0 |
-| [Brick PS5 Remote Play](https://github.com/ZootedandRebooted/Brick-PS5-Remote-Play) | ZootedandRebooted | Unofficial PS5 Remote Play for TrimUI Brick Pro on compatible KNULLI firmware. | KNULLI | v0.1.0-preview | 2026-12-01 | no licence (no source) |
+| [Brick PS5 Remote Play](https://github.com/ZootedandRebooted/Brick-PS5-Remote-Play) | ZootedandRebooted | Unofficial PS5 Remote Play for TrimUI Brick Pro on compatible KNULLI firmware. | KNULLI | v0.1.0-preview | 2026-12-12 | no licence (no source) |
 | [Brick Studio](https://github.com/khanhson2979/brick-studio) | khanhson2979 | Turns a TrimUI Brick Pro into a live PC stats display over USB. Small screen. Bigger purpose. | NextUI | v1.0.1 | 2026-12-08 | MIT |
 | [brick-chrome (Japanese)](https://github.com/bey-jp/trimui-brick-chrome) | bey-jp | Japanese fork of trimui-brick-chrome with Japanese input and SMB mounts. | Stock OS | - | 2026-11-20 | MIT |
 | [brick-muse](https://github.com/jinyaolin/brick-muse) | jinyaolin | Turns the Brick Pro into a gadget for Meta's Muse assistant, with a pixel-art office on the screen, voice calls and a local API. Built and tested on one Brick Pro with stock firmware 1.1.1. | Stock OS | - | 2026-12-11 | Apache-2.0 |
-| [BrickMesh](https://github.com/kawaczek/BrickMesh) | kawaczek |  | KNULLI | - | 2026-12-10 | no licence |
+| [BrickMesh](https://github.com/kawaczek/BrickMesh) | kawaczek |  | KNULLI | - | 2026-12-13 | no licence |
 | [BrickPad](https://github.com/vyalu/brickpad) | vyalu |  | NextUI | v1.3.2 | 2026-12-06 | MIT |
 | [brickpro crash guard](https://github.com/TR2NLG/brickpro-crash-guard) | TR2NLG | Damage control for NextUI on the TrimUI Brick Pro | NextUI, MinUI, spruce, Stock OS | v1.1.0 | 2026-11-11 | MIT (scripts) |
 | [Camview Trimui](https://github.com/cadumnguyen/Camview-Trimui) | cadumnguyen |  | NextUI, MinUI, CrossMix | - | 2026-10-14 | no licence |
@@ -47,7 +47,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [handheld-link-cores](https://github.com/bronzedragon/handheld-link-cores) | bronzedragon | Link-cable and local-wireless multiplayer for two retro handhelds over network: patched RetroArch cores for GB/GBC, GBA, DS, WonderSwan, Neo Geo Pocket and Game Gear, plus netplay fixes for MAME 2003-Plus, FBNeo, MSX and DOS. Prebuilt for aarch64 Linux (KNULLI). | - | - | 2026-10-29 | GPL-3.0 |
 | [HomeSwitch](https://github.com/NOMNLworks/HomeSwitch) | NOMNLworks | A lightweight HOME button utility for the TrimUI Brick Pro running NextUI. | NextUI | v0.4-beta | 2026-12-04 | MIT |
 | [Itch.io Store](https://github.com/carroarmato0/NextUI-Itchio-Pak) | carroarmato0 | Browse and download GB/GBC games from Itch.io's GB Studio collection | NextUI, muOS | v1.1.1 | 2026-11-09 | MIT |
-| [JukaHubV2](https://github.com/jukaLang/JukaHubV2) | jukaLang | Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer | Stock OS | JukaHub-20261210053936 | 2026-12-10 | AGPL-3.0 |
+| [JukaHubV2](https://github.com/jukaLang/JukaHubV2) | jukaLang | Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer | Stock OS | JukaHub-20261213025928 | 2026-12-12 | AGPL-3.0 |
 | [LoLo](https://github.com/alejandroid80/LoLo) | alejandroid80 | Pequeño proyecto de asistente de IA en Español para la Trimui Brick | NextUI | - | 2026-11-20 | no licence |
 | [M3U Manager](https://github.com/josegonzalez/minui-m3u-manager-pak) | josegonzalez | A MinUI pak that manages M3U files for your emulators | NextUI, MinUI | 0.3.0 | 2026-09-28 | MIT (scripts) |
 | [Map.txt Generator](https://github.com/josegonzalez/minui-map-txt-generator-pak) | josegonzalez | A MinUI app that generates map.txt files for Final Burn Neo romsets | NextUI, MinUI | 0.3.0 | 2026-09-27 | MIT (scripts) |
@@ -81,7 +81,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Remote Terminal](https://github.com/josegonzalez/minui-remote-terminal-pak) | josegonzalez | A MinUI app that starts a browser-based remote terminal. | NextUI, MinUI | 0.9.0 | 2026-09-27 | MIT |
 | [RetroArch Core Saves](https://github.com/bmpriest/nextui-retroarch-core-saves-pak) | bmpriest | Adapt NextUI's save game file handling to be more compatible with SyncThing: converts all of your .sav files to .srm and puts them in /Saves/Cores in RetroArch core name folders. | NextUI | 0.7.1 | 2026-10-18 | MIT (scripts) |
 | [retroshelf tracker](https://github.com/retroshelf-org/linux) | retroshelf-org | Sync NextUI play sessions to retroshelf | NextUI | v0.8.6 | 2026-12-09 | no licence (no source) |
-| [retsurf](https://github.com/mxmgorin/retsurf) | mxmgorin | Gamepad-first web browser on Servo. Runs on 128 MB retro handhelds, Kindle, Android, Linux, Windows and macOS | - | v0.12.0 | 2026-12-10 | GPL-3.0 |
+| [retsurf](https://github.com/mxmgorin/retsurf) | mxmgorin | Gamepad-first web browser on Servo. Runs on 128 MB retro handhelds, Kindle, Android, Linux, Windows and macOS | - | v0.13.0 | 2026-12-12 | GPL-3.0 |
 | [Romoogle](https://github.com/mattcarvercom/romoogle) | mattcarvercom | Indexed ROM search for NextUI/MinUI handhelds. | NextUI, MinUI | v1.0.0 | 2026-10-20 | MIT |
 | [Samba Sync](https://github.com/dalexanco/nextui-samba-sync) | dalexanco | Pull-sync folders from Samba/SMB shares onto the SD card, declared in one config file. | NextUI | v0.2.0 | 2026-12-04 | no licence |
 | [SaranPod](https://github.com/SirSharanChakradhar/SaranPod) | SirSharanChakradhar | Android launcher in an iPod style for the Brick on GammaOS; shows and controls whatever music app is playing. | - | v1.1 | 2026-12-09 | MIT |
@@ -109,7 +109,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [trimui terminal](https://github.com/nlkcodenew/trimui-terminal) | nlkcodenew |  | Stock OS | v0.3.10 | 2026-10-25 | MIT |
 | [Trimui To do](https://github.com/drewbcdigital/Trimui-To-do.pak) | drewbcdigital | Trimui To-do.pak bridge webapp | - | - | 2026-11-15 | no licence (no source) |
 | [trimui xiaozhi](https://github.com/nlkcodenew/trimui-xiaozhi) | nlkcodenew | Tro ly giong noi Xiaozhi cho TrimUI Smart Pro S / Brick Pro | Stock OS | v0.2.4 | 2026-10-26 | no licence |
-| [UsbAudioBrick](https://github.com/Shizzle904/UsbAudioBrick) | Shizzle904 | Syncs system volume to USB-C DACs and adds a system-wide 10-band ALSA equaliser. Stock OS. | Stock OS | v1.1.0 | 2026-12-02 | other |
+| [UsbAudioBrick](https://github.com/Shizzle904/UsbAudioBrick) | Shizzle904 | Syncs system volume to USB-C DACs and adds a system-wide 10-band ALSA equaliser. Stock OS. | Stock OS | v2.0.1 | 2026-12-13 | other |
 | [weather.pak](https://github.com/mrkhdly/weather.pak) | mrkhdly | Current weather for any city via wttr.in. Requires WiFi. | NextUI, MinUI | 1.2.3 | 2026-12-04 | no licence (scripts) |
 | [wpe tsp](https://github.com/matweew/wpe-tsp) | matweew | Webkit WEB Browser for TrimUI Smart Pro, Brick, Brick Pro | - | v0.3.2 | 2026-11-22 | MIT |
 | [xiaozhi ai trimui](https://github.com/islove659-max/xiaozhi-ai-trimui) | islove659-max | Trợ lý AI giọng nói tiếng Việt cho TrimUI Brick Pro (Xiaozhi AI bản TrimUI Hybrid: server + cục bộ, tự học, Wikipedia, Gemini) | Stock OS, PortMaster | v1.1.0 | 2026-10-13 | MIT |

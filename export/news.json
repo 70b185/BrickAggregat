@@ -1,5 +1,317 @@
 [
  {
+  "date": "2026-12-13",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "v1.1.2-rc.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.2-r36xx.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "usbaudiobrick",
+  "what": "release",
+  "detail": "v1.2.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "usbaudiobrick",
+  "what": "release",
+  "detail": "v2.0.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "twill-studio",
+  "what": "release",
+  "detail": "v0.9.8"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "trimui-jaffedrone",
+  "what": "release",
+  "detail": "v1.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "trimui-columbiastreet",
+  "what": "release",
+  "detail": "v0.7.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "trimpod-classic",
+  "what": "release",
+  "detail": "v1.1.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "trimpod-classic",
+  "what": "release",
+  "detail": "v1.1.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "sonatabrick",
+  "what": "release",
+  "detail": "v1.2.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "sonatabrick",
+  "what": "release",
+  "detail": "v1.3.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v2.0.2"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v2.0.3"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "slotlike",
+  "what": "release",
+  "detail": "v2.0.4"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "retsurf",
+  "what": "release",
+  "detail": "v0.13.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "relay",
+  "what": "release",
+  "detail": "portable-021-alpha.46"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "relay",
+  "what": "release",
+  "detail": "portable-021-alpha.47"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "relay",
+  "what": "release",
+  "detail": "portable-021-alpha.48"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "psp-deadstation-portable",
+  "what": "release",
+  "detail": "1.4.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "portmaster-new",
+  "what": "release",
+  "detail": "2026-12-12_2107"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "portmaster-gui",
+  "what": "release",
+  "detail": "2026.12.13-1316"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "mini-v0.10.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.10.0-android.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v0.11.0-rc.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261205181908-2026.12.13.001000-brick-pack"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261205181909-2026.12.13.014000-flip-wars"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "pocket-rocket",
+  "what": "release",
+  "detail": "ota-20261205181910-2026.12.13.023600-online-look"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "kikoerubrick",
+  "what": "release",
+  "detail": "v1.5.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "kikoerubrick",
+  "what": "release",
+  "detail": "v1.6.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261212044507"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261212211944"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261213025928"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "jammr",
+  "what": "release",
+  "detail": "v1.0.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.10.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.10.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "fez",
+  "what": "release",
+  "detail": "v0.10.2"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "dreamcast-deadcast",
+  "what": "release",
+  "detail": "1.3.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "dreamcast-deadcast",
+  "what": "release",
+  "detail": "1.3.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "deadcast-rez",
+  "what": "release",
+  "detail": "1.4.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "d-trk",
+  "what": "release",
+  "detail": "v2.2.4"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.12"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.14-test"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "chaos",
+  "what": "release",
+  "detail": "v2.8.15-test"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "brickchord",
+  "what": "release",
+  "detail": "v0.7.1"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "boombrick-b-side",
+  "what": "release",
+  "detail": "v0.7.16"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "boombrick-b-side",
+  "what": "release",
+  "detail": "v0.7.17"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "boombrick-b-side",
+  "what": "release",
+  "detail": "v0.7.18"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "battery-care",
+  "what": "release",
+  "detail": "v0.3.0"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-185"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-202"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "1retro-sync",
+  "what": "release",
+  "detail": "v0.12.8"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "1retro-sync",
+  "what": "release",
+  "detail": "v0.12.9"
+ },
+ {
   "date": "2026-12-11",
   "id": "saranpod-nextui",
   "what": "added",
@@ -886,317 +1198,5 @@
   "id": "jukahubv2",
   "what": "release",
   "detail": "JukaHub-20261205064502"
- },
- {
-  "date": "2026-12-05",
-  "id": "homeswitch",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-05",
-  "id": "gbuc-pak",
-  "what": "release",
-  "detail": "v1.0.1"
- },
- {
-  "date": "2026-12-05",
-  "id": "fez",
-  "what": "release",
-  "detail": "v0.5.21"
- },
- {
-  "date": "2026-12-05",
-  "id": "fez",
-  "what": "release",
-  "detail": "v0.5.22"
- },
- {
-  "date": "2026-12-05",
-  "id": "ernte",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-05",
-  "id": "diatom-thangnv",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-05",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.8.5-test"
- },
- {
-  "date": "2026-12-05",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.8.5"
- },
- {
-  "date": "2026-12-05",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.8.7-test"
- },
- {
-  "date": "2026-12-05",
-  "id": "brickio",
-  "what": "release",
-  "detail": "v0.4.0"
- },
- {
-  "date": "2026-12-05",
-  "id": "brickio",
-  "what": "release",
-  "detail": "v0.5.0"
- },
- {
-  "date": "2026-12-05",
-  "id": "brickio",
-  "what": "release",
-  "detail": "v0.6.0"
- },
- {
-  "date": "2026-12-05",
-  "id": "brickchord",
-  "what": "release",
-  "detail": "studio-v0.9.0"
- },
- {
-  "date": "2026-12-05",
-  "id": "1retro-sync",
-  "what": "release",
-  "detail": "v0.12.4"
- },
- {
-  "date": "2026-12-04",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "test/v1.1.1-smartpro.start.1"
- },
- {
-  "date": "2026-12-04",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "test/v1.1.1-smartpro.start.2"
- },
- {
-  "date": "2026-12-04",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "test/v1.1.1-smartpro.start.3"
- },
- {
-  "date": "2026-12-04",
-  "id": "trimui-trimfx",
-  "what": "release",
-  "detail": "v0.5.0"
- },
- {
-  "date": "2026-12-04",
-  "id": "trimui-brick-nixos",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "samplerboy",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "retroshelf",
-  "what": "release",
-  "detail": "v0.8.2"
- },
- {
-  "date": "2026-12-04",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v0.8.3"
- },
- {
-  "date": "2026-12-04",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "brick-parts-0.8.3"
- },
- {
-  "date": "2026-12-04",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v0.8.3-android.1"
- },
- {
-  "date": "2026-12-04",
-  "id": "pocket-rocket",
-  "what": "release",
-  "detail": "ota-20261203224500-2026.12.03.224500"
- },
- {
-  "date": "2026-12-04",
-  "id": "ozma",
-  "what": "release",
-  "detail": "v0.9.6"
- },
- {
-  "date": "2026-12-04",
-  "id": "nxt-retro-music",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "nxt-retro-gamepad",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "nxt-retro-desk",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "nxt-retro-bricktok",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "nxpatch-brick-pro",
-  "what": "release",
-  "detail": "v1.2"
- },
- {
-  "date": "2026-12-04",
-  "id": "netplay",
-  "what": "release",
-  "detail": "v1.3.0"
- },
- {
-  "date": "2026-12-04",
-  "id": "netplay",
-  "what": "release",
-  "detail": "v1.3.1"
- },
- {
-  "date": "2026-12-04",
-  "id": "muos-neoretro",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "mrg-player",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-04",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261204001426"
- },
- {
-  "date": "2026-12-04",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261204022630"
- },
- {
-  "date": "2026-12-04",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261204112136"
- },
- {
-  "date": "2026-12-04",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261204163312"
- },
- {
-  "date": "2026-12-04",
-  "id": "jukahubv2",
-  "what": "release",
-  "detail": "JukaHub-20261204180309"
- },
- {
-  "date": "2026-12-04",
-  "id": "fez",
-  "what": "release",
-  "detail": "v0.5.17"
- },
- {
-  "date": "2026-12-04",
-  "id": "fez",
-  "what": "release",
-  "detail": "v0.5.18"
- },
- {
-  "date": "2026-12-04",
-  "id": "fez",
-  "what": "release",
-  "detail": "v0.5.19"
- },
- {
-  "date": "2026-12-04",
-  "id": "fez",
-  "what": "release",
-  "detail": "v0.5.20"
- },
- {
-  "date": "2026-12-04",
-  "id": "choochootracker",
-  "what": "release",
-  "detail": "v1.0.27-beta"
- },
- {
-  "date": "2026-12-04",
-  "id": "brick-tapedeck",
-  "what": "release",
-  "detail": "v1.1.0"
- },
- {
-  "date": "2026-12-04",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-115"
- },
- {
-  "date": "2026-12-04",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-123"
- },
- {
-  "date": "2026-12-04",
-  "id": "am2arm",
-  "what": "release",
-  "detail": "v1.6.4"
- },
- {
-  "date": "2026-12-03",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "test/v1.1.1-dac.2"
- },
- {
-  "date": "2026-12-03",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "test/v1.1.1-memtest.3"
- },
- {
-  "date": "2026-12-03",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "v1.1.1-rc.9"
  }
 ]

@@ -2,15 +2,14 @@
 
 Themes, overlays, shaders, fonts, LEDs.
 
-22 entries, generated 2026-12-11 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+22 entries, generated 2026-12-13 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Aesthetic Spruce](https://github.com/CatalyticArkun/aesthetic-spruce) | CatalyticArkun | On-device theme creator for spruceOS handhelds. Pick colours, gradient, font and layout on the device and it writes a ready-to-use PyUI theme. Unofficial port of Aesthetic by Jonathan Avila, not affiliated with either project. | spruce | nightly-20261109-109284e | 2026-11-08 | MIT |
 | [authentic shaders](https://github.com/pvaibhav/authentic-shaders) | pvaibhav | Authentic reflective-LCD shaders and bezel overlays for Game Boy, GBC and GBA on NextUI | NextUI | v1.0.0 | 2026-11-02 | GPL-3.0 |
-| [es theme xmb psp](https://github.com/barretstorck/es-theme-xmb-psp) | barretstorck | A PSP XMB-style theme for batocera-emulationstation, built and tuned for Knulli on the TrimUI Brick. Twelve PSP-month colorsets, an animated XMB wave, three gamelist styles and five tuned aspect ratios. | KNULLI | - | 2026-09-12 | other |
 | [gb overlays trimui brick](https://github.com/anhaeh/gb-overlays-trimui-brick) | anhaeh | Gameboy overlays for trimui brick | NextUI, NX Redux | - | 2026-09-14 | GPL-3.0 (no source) |
-| [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | Dark & Light themes for muOS Andromeda 2606.0+ (5 resolutions: RG40XX, RG34XX, CubeXX, TrimUI Brick/Smart Pro) with Explore carousel, opaque Pickles HUDs, and Companion pack. | muOS | v1.2.0 | 2026-12-09 | MIT |
+| [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | Dark & Light themes for muOS Andromeda 2606.0+ (5 resolutions: RG40XX, RG34XX, CubeXX, TrimUI Brick/Smart Pro) with Explore carousel, opaque Pickles HUDs, and Companion pack. | muOS | v1.2.0 | 2026-12-13 | MIT |
 | [nextui community overlays](https://github.com/LoveRetro/nextui-community-overlays) | LoveRetro | A collection of community-created overlays for various emulators. | NextUI | - | 2026-11-22 | no licence (no source) |
 | [NT Theme](https://github.com/nhuthangl24/NT-Theme) | nhuthangl24 | NT Theme Store & Custom Themes for TrimUI Brick Pro (Stock OS) | Stock OS | v1.3.4 | 2026-12-06 | no licence (no source) |
 | [PT SkyWalker541 shader](https://github.com/SkyWalker541/PT-SkyWalker541) | SkyWalker541 | A rebuild of my pixel transparency shader, focused on low-power devices. | - | v2.1.0 | 2026-12-06 | MIT |
@@ -18,6 +17,7 @@ Themes, overlays, shaders, fonts, LEDs.
 | [Status LED](https://github.com/apommel/nextui-status-led-pak) | apommel | NextUI Pak to control a device status LED (currently Miyoo Flip only) | NextUI | v1.0.0 | 2026-10-24 | MIT |
 | [Aesthetics](https://github.com/redria7/nextui-aesthetics) | redria7 | Download, apply, clear, and export NextUI aesthetic components (themes!) | NextUI | v1.1.0 | 2025-11-03 | MIT |
 | [Bling](https://github.com/ericreinsmidt/nextui-bling) | ericreinsmidt | Theme manager for NextUI on TrimUI handhelds | NextUI | v0.1.0 | 2026-06-19 | MIT |
+| [es theme xmb psp](https://github.com/barretstorck/es-theme-xmb-psp) | barretstorck | A PSP XMB-style theme for batocera-emulationstation, built and tuned for Knulli on the TrimUI Brick. Twelve PSP-month colorsets, an animated XMB wave, three gamelist styles and five tuned aspect ratios. | KNULLI | - | 2026-09-12 | other |
 | [Fontleroy](https://github.com/ericreinsmidt/nextui-fontleroy) | ericreinsmidt | Font manager for NextUI on TrimUI handheld devices. | NextUI | v0.2.0 | 2026-05-18 | MIT |
 | [Fugazi](https://github.com/ericreinsmidt/nextui-fugazi) | ericreinsmidt | CRT shader tweaker with live preview for NextUI on TrimUI handheld devices. | NextUI | v0.2.0 | 2026-05-17 | MIT |
 | [LED'oh!](https://github.com/ericreinsmidt/nextui-ledoh) | ericreinsmidt | LED color controller with live preview for NextUI on TrimUI devices | NextUI | v0.7.0 | 2026-05-15 | MIT |

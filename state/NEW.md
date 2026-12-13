@@ -1,39 +1,39 @@
 # Not catalogued yet
 
-Found since 2026-11-10 by the sources in data/sources.yml and in none of projects, candidates, ignore.
+Found since 2026-11-13 by the sources in data/sources.yml and in none of projects, candidates, ignore.
 Triage each (docs/UPDATING.md): add to data/projects.yml, or to data/ignore.yml with a reason (`repo:` or `url:`), or to data/candidates.yml when unclear.
 
-## GitHub (16)
+## GitHub (22)
 
-- [jinyaolin/brick-muse](https://github.com/jinyaolin/brick-muse) - TrimUI Brick Pro as a Muse gadget: local API, pixel-art office screen, voice calls, self-update _(2026-12-10; trimui; trimui brick)_
-- [SirSharanChakradhar/saranpod-nextui](https://github.com/SirSharanChakradhar/saranpod-nextui) - iOS 27 / Liquid Glass home screen and Navidrome player for NextUI on the TrimUI Brick, in Rust _(2026-12-10; nextui; trimui; trimui brick)_
-- [sotos4580/pocketui-brick-releases](https://github.com/sotos4580/pocketui-brick-releases) - Release GH for custom build of pocketUI _(2026-12-10; trimui brick (README))_
-- [TRIGG-R/MODUL](https://github.com/TRIGG-R/MODUL) _(2026-12-10; trimui brick (README))_
-- [danwadeGitHub/M8C](https://github.com/danwadeGitHub/M8C) - m8c (M8 Headless display client) packaged as a spruceOS app for the TrimUI Brick Pro _(2026-12-09; trimui; trimui brick; trimui brick (README))_
-- [zjz1012/weread-banana](https://github.com/zjz1012/weread-banana) - 微信读书 BananaOS /data 移植，阅读核心来自 Lin0u0/TrimUI-WeRead _(2026-12-09; trimui; trimui brick (README))_
-- [conanizer/pockettracker](https://github.com/conanizer/pockettracker) - Android music tracker inspired by M8 and LGPT _(2026-12-09; trimui brick (README))_
-- [radther/NBUI](https://github.com/radther/NBUI) _(2026-12-09; trimui brick (README))_
-- [ROARPTHEGREAT/galaxyonfire-portmaster](https://github.com/ROARPTHEGREAT/galaxyonfire-portmaster) _(2026-12-09; trimui brick (README))_
-- [jellydn/knulli-image-burner](https://github.com/jellydn/knulli-image-burner) (fork) - Knulli Image Burner - Download and Flash Knulli images directly to your SDCARD _(2026-12-09; knulli (forks))_
-- [websanya/muos-observer](https://github.com/websanya/muos-observer) - Self-hosted Gaming Wrapped, battery & sleep-drain telemetry for muOS Andromeda handhelds (Web UI, Prometheus, Grafana, Zabbix, Loki) _(2026-12-09; topic:trimui)_
-- [HeisenbergUP/trimui-cfw-catalog](https://github.com/HeisenbergUP/trimui-cfw-catalog) - Signed add-on catalog for the TrimUI Smart Pro layer _(2026-12-08; trimui)_
-- [MattyGroch/romdeck](https://github.com/MattyGroch/romdeck) - Copy games from a ROM library onto a handheld's SD card (ES-DE, muOS, Knulli, ROCKNIX, NextUI) _(2026-12-08; nextui)_
-- [ROARPTHEGREAT/abyssal-portmaster](https://github.com/ROARPTHEGREAT/abyssal-portmaster) - PortMaster launcher for the Abyssal engine (Deep 3D: Submarine Odyssey) on Anbernic H700, RK3326 and TrimUI handhelds. Bring your own game.  _(2026-12-07; trimui)_
-- [PaulRicharte/nextui-portmaster-h700](https://github.com/PaulRicharte/nextui-portmaster-h700) (fork) - Experimental, unofficial PortMaster pak for the Anbernic RG SP (h700) running NextUI. _(2026-12-07; nextui (forks))_
-- [ijnekenamay/BrickDJP](https://github.com/ijnekenamay/BrickDJP) - A high-contrast, controller-first DJ deck for Trimui Brick Pro and Knulli. _(2026-12-06; topic:trimui; topic:trimui-brick-pro; trimui; trimui brick)_
+- [vogaldo/Bitline](https://github.com/vogaldo/Bitline) - A minimalist pixel art theme for KNULLI on the TrimUI Brick. Browse up to 25 systems at once and switch between artwork and full-width game  _(2026-12-13; trimui; trimui brick; trimui brick (README))_
+- [ZootedandRebooted/FLIP-WARS](https://github.com/ZootedandRebooted/FLIP-WARS) - A free, open-source beat battle RPG for the TrimUI Brick Pro. Pick a sampler, ride the block and earn eight medallions on the way to The Sto _(2026-12-13; trimui; trimui brick)_
+- [dominusbelial/Tumblefly](https://github.com/dominusbelial/Tumblefly) - Eight-track synthesizer and tracker for Linux handhelds (TrimUI Brick Pro): chaotic Lorenz 'Butterfly' and physics 'Tumbler' note generators _(2026-12-13; topic:trimui; topic:trimui-brick; trimui; trimui brick)_
+- [RhuanFelipe/Trimui-App-down-unistall](https://github.com/RhuanFelipe/Trimui-App-down-unistall) _(2026-12-13; trimui)_
+- [poplar0713/TRIMUI_SMART_PRO_MANAGER](https://github.com/poplar0713/TRIMUI_SMART_PRO_MANAGER) - TRIMUI Smart Pro (TG5040) game and ROM manager for Windows. Free up SD card space with verified backup and restore for games and saves. Find _(2026-12-13; tg5040; topic:tg5040; topic:trimui; trimui)_
+- [SpringThong/NXT-Retro-Launcher](https://github.com/SpringThong/NXT-Retro-Launcher) - NXT Retro Launcher • TrimUI Smart Pro S & Brick Pro • Stock ROM • Bộ cài và cập nhật OTA _(2026-12-13; trimui)_
+- [vedsgim/SK3TCH](https://github.com/vedsgim/SK3TCH) - a pocket beat maker for retro gaming handhelds _(2026-12-13; trimui brick (README))_
+- [briwil/brickplayer](https://github.com/briwil/brickplayer) _(2026-12-13; trimui brick (README))_
+- [Chris-C42/namireel](https://github.com/Chris-C42/namireel) _(2026-12-13; trimui brick (README))_
+- [flaviomartil/Dotcleaner-Multi-Software](https://github.com/flaviomartil/Dotcleaner-Multi-Software) (fork) - Clean macOS junk (._*, .DS_Store…) from SD cards & USB drives — no more ghost games. App for macOS, Windows & Linux in 5 languages, plus a l _(2026-12-13; knulli (forks))_
+- [aweigit/j2me-native](https://github.com/aweigit/j2me-native) - J2ME emulator based on phoneME. Optimized for Miyoo Mini & Trimui Brick. _(2026-12-12; trimui; trimui brick; trimui brick (README))_
+- [jonasnkb/breakwater-ghostline](https://github.com/jonasnkb/breakwater-ghostline) - An offline first-person shooter for TrimUI Brick and Apple silicon Mac. Four maps, four modes, custom loadouts and up to seven bots. _(2026-12-12; topic:trimui; topic:trimui-brick; trimui; trimui brick; trimui brick (README))_
+- [Bigfjsh/SafeOff](https://github.com/Bigfjsh/SafeOff) - SafeOff for TrimUI Brick Pro TG4040 on StockOS 1.1.1. Check IRQ Split and Console Guard, review unexpected reboots, scan FAT32 cards and shu _(2026-12-12; topic:trimui; topic:trimui-brick-pro; trimui; trimui brick; trimui brick (README))_
+- [mk-822/RetroGoForTrimuiModelS](https://github.com/mk-822/RetroGoForTrimuiModelS) - Bare-metal Retro-Go port for TRIMUI MODEL S (F1C200S) with NES, GB/GBC, SNES (SA-1/SPC7110), and GBA (gpSP ARM926 dynarec) _(2026-12-12; trimui)_
+- [Jason3x/ZyperOS-Installer-Android](https://github.com/Jason3x/ZyperOS-Installer-Android) - Android app to install, update and tweak ZyperOS on a handheld SD card from your phone, using a USB card reader (OTG). Downloads and verifie _(2026-12-12; trimui; trimui brick (README))_
+- [Multisoft1978/Sega-Saturn-port-Erings-v1.3.0](https://github.com/Multisoft1978/Sega-Saturn-port-Erings-v1.3.0) - Сборка эмулятора Sega Saturn порт Erings v1.3.0 для Trimui Smart Pro S (TG5050). Порт выполнен на основе открытого исходного кода автора и а _(2026-12-12; trimui)_
+- [Jason3x/ZyperOS](https://github.com/Jason3x/ZyperOS) (fork) - A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and yo _(2026-12-12; trimui brick (forks))_
+- [Bigfjsh/BrickBeat_Metronome_TRIMUI_Brick_Pro](https://github.com/Bigfjsh/BrickBeat_Metronome_TRIMUI_Brick_Pro) - A lightweight native metronome designed for TrimUI Brick Pro. _(2026-12-11; trimui; trimui brick; trimui brick (README))_
+- [nvcuong1312/Brawlhalla-Portmaster](https://github.com/nvcuong1312/Brawlhalla-Portmaster) - Brawlhalla Portmaster android version _(2026-12-11; trimui brick (README))_
+- [mongtong/trimui-brick-pro-skill](https://github.com/mongtong/trimui-brick-pro-skill) _(2026-12-10; trimui; trimui brick; trimui brick (README))_
+- [Rhada84/ZyperOS-RGB10Max2](https://github.com/Rhada84/ZyperOS-RGB10Max2) (fork) - A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and yo _(2026-12-10; trimui brick (forks))_
+- [nbsimmons/ZyperOS](https://github.com/nbsimmons/ZyperOS) (fork) - A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and yo _(2026-12-09; trimui brick (forks))_
 
 ## itch.io (1)
 
-- [BrickDJ](https://brickdj.itch.io/brickdj) - Plug in your djay Pro stick and mix: two decks, always in sync, on your TrimUI handheld. _(2026-12-06; itch.io tools/tag-knulli; itch.io tools/tag-trimui)_
+- [90s Cassette Tapes – Rockbox Theme Collection](https://seldomstatic.itch.io/90s-cassette-rockbox) - Six 320×240 cassette themes with spinning reels, live labels and J-card menus for PortMaster and Rockbox players. _(2026-12-13; itch.io tools/tag-portmaster)_
 
-## YouTube (check the linked pages) (8)
+## YouTube (check the linked pages) (2)
 
-- [HOP – Jam Session | game-sequencer on a TrimUI Brick, played live](https://www.youtube.com/watch?v=PvHOWGNmd6g) - channel sporemesh _(2026-12-09; YouTube: trimui brick sequencer)_
-- [this game is my synth 🍄](https://www.youtube.com/watch?v=Mzq9OFHmn4Y) - channel sporemesh _(2026-12-09; YouTube: trimui brick synth)_
-- [8 Grosserd music apps – now on the TrimUI Smart Pro | 16:9 screen + side panel](https://www.youtube.com/watch?v=C-bD_nXHiDI) - channel grosserd _(2026-12-09; YouTube: trimui brick music app)_
-- [All your music apps, updated with one button 📲 ZENTRALE #shorts](https://www.youtube.com/watch?v=nBevDzzh2Xc) - channel grosserd _(2026-12-07; YouTube: trimui brick knulli app; YouTube: trimui brick music app; YouTube: trimui brick pro music)_
-- [Groovebox into slicer into looper – on one handheld 🚂 GLEIS #shorts](https://www.youtube.com/watch?v=GUNLCl05b5o) - channel grosserd _(2026-12-07; YouTube: trimui brick pro music)_
-- [12 retro synths on a handheld 🎹 FUNDUS #shorts](https://www.youtube.com/watch?v=NZCzJh_TfX8) - channel grosserd _(2026-12-06; YouTube: trimui brick synth)_
-- [TRACKER – Pocket Tracker for TrimUI Brick / Brick Pro #Shorts](https://www.youtube.com/watch?v=_uKfFuPuy08) - channel grosserd _(2026-11-24; YouTube: trimui brick groovebox; YouTube: trimui brick midi; YouTube: trimui brick music app; YouTube: trimui brick sampler; YouTube: trimui brick sequencer; YouTube: trimui brick synth; YouTube: trimui brick tracker)_
-- [TRACKER for TrimUI Brick / Brick Pro – Mixer, Perform FX, Live Mode #Shorts](https://www.youtube.com/watch?v=sXvckDZzkiA) - channel grosserd _(2026-11-24; YouTube: trimui brick groovebox; YouTube: trimui brick midi; YouTube: trimui brick music app; YouTube: trimui brick sequencer; YouTube: trimui brick synth; YouTube: trimui brick tracker)_
+- [This Looks Like a Game Boy, but People Are Using It to Make Beats](https://www.youtube.com/watch?v=8MNtGdQMzmA) - channel Upcoming Tech _(2026-12-11; YouTube: trimui brick groovebox; YouTube: trimui brick midi; YouTube: trimui brick pro music; YouTube: trimui brick synth)_
+- [TrimUI Brick Pro – Music Stand & Grip Prototype](https://www.youtube.com/watch?v=pBsWE3WliYA) - channel chilln. _(2026-12-10; YouTube: trimui brick pro music)_
 
