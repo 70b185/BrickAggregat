@@ -2,7 +2,7 @@
 
 Emulator paks and cores.
 
-60 entries, generated 2026-12-13 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+60 entries, generated 2026-12-16 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11,11 +11,11 @@ Emulator paks and cores.
 | [armGBA pak](https://github.com/bmpriest/nextui-arqgba-pak) | bmpriest | arqGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy | NextUI | v1.2.0 | 2026-12-07 | MIT |
 | [CrossMix OS DC](https://github.com/kantonin/CrossMix-OS_DC) | kantonin | Performance Launcher for Dreamcast flycast standalone | CrossMix | - | 2026-11-17 | no licence (scripts) |
 | [Discrete Integrated Circuit Emulator (DICE)](https://github.com/tsolfan/dice-libretro-nextui) | tsolfan | DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.  dice-libretro is a Libretro port of DICE, to run in RetroArch. | NextUI | v1.0.0 | 2026-11-05 | GPL-3.0 |
-| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.3.1 | 2026-12-11 | GPL-2.0 |
+| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.3.2 | 2026-12-15 | GPL-2.0 |
 | [Dreamcast (Flycast)](https://github.com/josegonzalez/minui-dreamcast-pak) | josegonzalez | A MinUI Emu pak for Dreamcast | NextUI, MinUI | 0.6.5 | 2026-10-22 | MIT (scripts) |
 | [Dreamcast (Flycastrophe)](https://github.com/Pobega/nextui-flycastrophe-pak) | Pobega | Sega Dreamcast (Flycastrophe) libretro Pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
 | [DSperate](https://github.com/TimeATronics/DSperate) | TimeATronics | DSperate build + patches for the TrimUI Brick (Stock OS) | Stock OS | v0.01 | 2026-09-19 | GPL-3.0 |
-| [dsperate-lr](https://github.com/thwonp/dsperate-lr) | thwonp | libretro core around DSperate, the Nintendo DS emulator (plorpOS) | - | v3.3.0-lr.1 | 2026-11-04 | GPL-3.0 |
+| [dsperate-lr](https://github.com/thwonp/dsperate-lr) | thwonp | libretro core around DSperate, the Nintendo DS emulator (plorpOS) | - | v4.6.0-lr.1 | 2026-12-14 | GPL-3.0 |
 | [EKA2L1 Handheld](https://github.com/aweigit/EKA2L1-Handheld) | aweigit | This is a port of EKA2L1 for the Linux platform, supporting aarch64 handhelds (Trimui Brick, Miyoo Flip) and x64 Ubuntu | - | v1.1 | 2026-12-05 | GPL-3.0 |
 | [Flycastrophe muOS Test](https://github.com/raiod/Flycastrophe-muOS_Test) | raiod | Flycastrophe Libretro Core for TrimUI Brick / muOS | muOS | - | 2026-11-24 | no licence (scripts) |
 | [Fun Drastic](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src) | Utility-Muffin-Research-Kitchen | Mirror of tenlevels' Fun Drastic source, donated for Leaf. Fun Drastic is tenlevels' work; PolyForm Noncommercial 1.0.0. | - | - | 2026-11-01 | other |
@@ -40,7 +40,7 @@ Emulator paks and cores.
 | [Playstation (Deadstation 1)](https://github.com/tyrannotorus/emulator-deadstation-1) | tyrannotorus | Deadstation - A PS1 emulator for Trimui Brick / Hammer | NextUI | 1.0.2 | 2026-12-09 | GPL-2.0 |
 | [PPSSPP](https://github.com/ben16w/minui-psp) | ben16w | A MinUI and NextUI Emu Pak for PSP, wrapping the standalone PPSSPP emulator. | NextUI, MinUI | 7.0.0 | 2026-11-25 | MIT (scripts) |
 | [PPSSPP for spruceOS](https://github.com/spruceUI/PPSSPP-spruce) | spruceUI | PPSSPP standalone builds for SpruceOS | spruce | beta-darkmoss3326-vulkan | 2026-11-14 | no licence |
-| [PSP (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable) | tyrannotorus | A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules | NextUI | 1.4.0 | 2026-12-11 | GPL-2.0 |
+| [PSP (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable) | tyrannotorus | A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules | NextUI | 1.4.2 | 2026-12-15 | GPL-2.0 |
 | [Ruffle Handheld](https://github.com/SilverPsychoo/Ruffle-Handheld) | SilverPsychoo | Community Flash runtime integration for ARM64 Linux handhelds, with per-game controller profiles and compatibility tracking. | PortMaster | v6.0 | 2026-11-16 | MIT |
 | [ruffle miyooflip](https://github.com/aweigit/ruffle-handheld) | aweigit | An Adobe Flash Player emulator based on Ruffle, specifically optimized SDL2 frontend for handheld devices (Trimui Brick, Miyoo Flip) and desktop Linux. | - | v1.0 | 2026-12-05 | Apache-2.0 |
 | [ScummVM Standalone](https://github.com/Helaas/nextui-scummvm-standalone-pak) | Helaas | Standalone ScummVM pak for NextUI (tg5040) — reproducible build of SCUMMVMSA.pak.zip | NextUI, MinUI | v1.0.2 | 2026-10-16 | MIT |

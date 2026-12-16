@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-61 entries, generated 2026-12-13 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+61 entries, generated 2026-12-16 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,12 +10,12 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
 | [brick-ui](https://github.com/Clinteastman/brick-ui) | Clinteastman | Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks. | KNULLI | v0.7.2 | 2026-12-07 | MIT |
-| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.7.4 | 2026-12-10 | GPL-3.0 |
+| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.7.4 | 2026-12-15 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
 | [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-07 | MIT |
 | [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-12-09 | GPL-2.0 |
-| [Deadstation Portable recomp SDK](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk) | tyrannotorus | SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-11-11 | GPL-3.0 |
-| [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-12-07 | MIT |
+| [Deadstation Portable recomp SDK](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk) | tyrannotorus | SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-12-15 | GPL-3.0 |
+| [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-12-15 | MIT |
 | [Developer](https://github.com/josegonzalez/minui-developer-pak) | josegonzalez | A MinUi app that keeps the screen awake for development purposes. | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [diatom](https://github.com/ericreinsmidt/diatom) | ericreinsmidt | Minimal libretro frontend for ~1 GB ARM handhelds, driven over a Unix socket; the emulator behind TortOS. | - | tortos-v2.0.0 | 2026-12-11 | MPL-2.0 |
 | [diatom (thangnv1205)](https://github.com/thangnv1205/diatom) | thangnv1205 | Copy of ericreinsmidt's diatom libretro frontend with its own Brick additions (more cores, rewind, scanline and grid filters). | - | - | 2026-11-07 | MPL-2.0 |
@@ -43,7 +43,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [Report](https://github.com/josegonzalez/minui-report-pak) | josegonzalez | A MinUI app that generates a report on the device for development purposes | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [Restart ADB](https://github.com/Pobega/adbd-restart-pak) | Pobega | NextUI tool pak that brings adb back on Anbernic H700 devices running BaseOS, without a reboot | - | v0.1.1 | 2026-10-16 | MIT (scripts) |
 | [Rez recomp module (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled) | tyrannotorus | Recompiled game module used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.4.0 | 2026-12-09 | GPL-2.0 |
-| [Soulcalibur: Broken Destiny recomp (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny) | tyrannotorus | Recompiled game module used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.0.1 | 2026-11-11 | GPL-3.0 |
+| [Soulcalibur: Broken Destiny recomp (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny) | tyrannotorus | Recompiled game module used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.1.1 | 2026-12-15 | GPL-3.0 |
 | [StellarFishery](https://github.com/everlastingfarewell/StellarFishery) | everlastingfarewell | Student ocean-simulation project with a CPU-rendered handheld demo for the Brick Pro stock OS; its notes record the PowerVR limits it ran into. | Stock OS | - | 2026-11-27 | Apache-2.0 |
 | [Tekken 3 recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.3.1 | 2026-11-07 | other |
 | [trimui brick cartridge assets](https://github.com/jkingston/trimui-brick-cartridge-assets) | jkingston | Production cartridge and optical-disc assets for TrimUI Brick firmware | - | v0.2.2 | 2026-11-05 | MIT |
