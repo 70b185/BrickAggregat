@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-36 entries, generated 2026-12-16 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+36 entries, generated 2026-12-19 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,13 +17,12 @@ Music, radio, podcast and audiobook players.
 | [Musicdisk – Module Player](https://github.com/evolver79/nextui-musicdisk-pak) | evolver79 | MOD/S3M/XM/IT module player with pattern view and per-channel scopes. NextUI. | NextUI | v0.2.0 | 2026-11-24 | MIT |
 | [Navidrome](https://github.com/AntonyKor/navidrome-client-pak) | AntonyKor | Navidrome/Subsonic client for NextUI. | NextUI | v0.1.0 | 2026-10-24 | no licence |
 | [NXT Retro Music](https://github.com/SpringThong/NXT-Retro-Music) | SpringThong | Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only. | Stock OS, NextUI, NX Redux | v2.5.3 | 2026-12-03 | GPL-3.0 |
-| [Rockbox (hi-res fork)](https://github.com/fanium/rockbox) | fanium | high resolution for GKD Pixel 2, trimui brick | NextUI | 4.0.92 | 2026-09-19 | no licence |
 | [Rockbox Classic Revival](https://github.com/sharuru3501/rockbox-classic-revival-brick) | sharuru3501 | Rockbox + Classic Revival theme optimised for the TrimUI Brick (Knulli): 640x480, CJK fonts, perspective cover art | KNULLI, PortMaster | - | 2026-10-25 | other |
-| [SaranPod for NextUI](https://github.com/SirSharanChakradhar/saranpod-nextui) | SirSharanChakradhar | Two NextUI paks in Rust, an iOS-style home screen and a Navidrome/Subsonic player that keeps playing in the background. A separate project from the GammaOS SaranPod launcher. | NextUI | - | 2026-12-16 | MIT |
+| [SaranPod for NextUI](https://github.com/SirSharanChakradhar/saranpod-nextui) | SirSharanChakradhar | Two NextUI paks in Rust, an iOS-style home screen and a Navidrome/Subsonic player that keeps playing in the background. A separate project from the GammaOS SaranPod launcher. | NextUI | store | 2026-12-19 | MIT |
 | [SonataBrick](https://github.com/Shizzle904/SonataBrick) | Shizzle904 | Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI. Stock OS; with UsbAudioBrick installed it sends 32-bit audio at the file's own sample rate to a USB-C DAC. | Stock OS | v1.3.1 | 2026-12-16 | GPL-3.0 |
 | [StoryBoy](https://github.com/abhi5794/StoryBoy) | abhi5794 | Audiobook player for SBC game consoles like the Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TRIMUI Brick/Hammer, and TRIMUI Smart Pro/S | NextUI, spruce | - | 2026-11-08 | GPL-3.0 |
 | [Tape Deck](https://github.com/Clinteastman/brick-tapedeck) | Clinteastman | Cassette-deck style remote and player for a Music Assistant server, with the LEDs following the album art. KNULLI port, tested on a Brick Pro. | KNULLI | v1.3.0 | 2026-12-09 | MIT |
-| [Trimpod Classic](https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak) | tyrannotorus | iPod Classic style player with MilkDrop visualisations; USB-C and Bluetooth audio. | NextUI | v1.1.2 | 2026-12-14 | no licence |
+| [Trimpod Classic](https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak) | tyrannotorus | iPod Classic style player with MilkDrop visualisations; USB-C and Bluetooth audio. | NextUI | v1.1.3 | 2026-12-18 | no licence |
 | [TrimUI Music Player & Scrobbler](https://github.com/ExpandedPlum/trimui-brick-music-player-with-scrobbling-pak) | ExpandedPlum | A TrimUI Brick app wrapping the built-in Music Player app for MinUI - Trying to add LastFM scrobbling | NextUI, MinUI | 0.4.2 | 2026-10-11 | MIT (scripts) |
 | [Truepod](https://github.com/duyquang6/truepod) | duyquang6 | Bit-perfect hi-res player for the Brick Pro (tested to 88.2 kHz). | spruce, Stock OS | v2026.10.03 | 2026-10-03 | other (no source) |
 | [UIPod](https://github.com/famiclone/UIPod) | famiclone | iPod-style player for local files, Navidrome and Jellyfin: lossless, audiobooks, NSF/GSF, MIDI with SoundFonts, EQ. | NextUI | v0.13.4 | 2026-12-05 | no licence |
@@ -40,5 +39,6 @@ Music, radio, podcast and audiobook players.
 | [NextUI Music Player (original)](https://github.com/mohammadsyuhada/nextui-music-player) | mohammadsyuhada | Original of the NextUI music player (local files, radio, podcasts). | NextUI, NX Redux | v1.7.6 | 2026-04-28 | MIT |
 | [PlexMusic](https://github.com/thwonp/PlexMusicPak) | thwonp | Plex music client for NextUI. | NextUI, Stock OS | 1.0.31 | 2026-05-03 | no licence |
 | [Rockbox](https://github.com/IncognitoMan/rockbox) | IncognitoMan | Read-only mirror of rockbox' main repository | NextUI | 4.0.92 | 2026-05-09 | no licence |
+| [Rockbox (hi-res fork)](https://github.com/fanium/rockbox) | fanium | high resolution for GKD Pixel 2, trimui brick | NextUI | 4.0.92 | 2026-09-19 | no licence |
 | [SideB](https://github.com/CharlexH/SideB) | CharlexH | Cassette-style player with Spotify Connect, offline favourites, MP3 and USB DAC output. | NextUI | v1.2.2 | 2026-06-29 | Apache-2.0 |
 | [Storiies](https://github.com/pcorbel/storiies) | pcorbel | A simple, intuitive and kid-friendly MP3 player for retro-handhelds | NextUI, muOS | v1.0.4 | 2025-10-13 | Apache-2.0 |

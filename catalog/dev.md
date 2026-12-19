@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-61 entries, generated 2026-12-16 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+61 entries, generated 2026-12-19 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,9 +10,9 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
 | [brick-ui](https://github.com/Clinteastman/brick-ui) | Clinteastman | Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks. | KNULLI | v0.7.2 | 2026-12-07 | MIT |
-| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.7.4 | 2026-12-15 | GPL-3.0 |
+| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.7.4 | 2026-12-16 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
-| [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-07 | MIT |
+| [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-18 | MIT |
 | [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-12-09 | GPL-2.0 |
 | [Deadstation Portable recomp SDK](https://github.com/tyrannotorus/emulator-deadstation-portable-recomp-sdk) | tyrannotorus | SDK used while developing the Deadstation Portable NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-12-15 | GPL-3.0 |
 | [DevBridge](https://github.com/bmpriest/nextui-dev-bridge) | bmpriest | Development access for NextUI devices: SSH/SFTP, remote commands, virtual controller input, launch automation. | - | 0.7.0 | 2026-12-15 | MIT |
@@ -38,7 +38,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [nextui-app-sdk](https://github.com/4fuu/nextui-app-sdk) | 4fuu | Framework-agnostic app integration SDK for NextUI: app<->system cooperation contract (HOME overlay hosting, volume/brightness HUD, sleep/wake handshake, battery/status) over the devserv protocol. Independent of Apostrophe/borealis. | - | - | 2026-11-19 | MIT |
 | [NixOS on the TrimUI Brick](https://github.com/brittonr/trimui-brick-nixos) | brittonr | Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering. | - | - | 2026-12-03 | GPL-2.0 |
 | [plastron](https://github.com/ericreinsmidt/plastron) | ericreinsmidt | a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2 | - | brick-linux-4.9.191-base | 2026-12-01 | GPL-3.0 |
-| [PocketLAB](https://github.com/saivishnu2299/pocketlab) | saivishnu2299 | Create mini apps for your Brick Pro with your coding agent. | - | v1.1.0 | 2026-11-30 | MIT |
+| [PocketLAB](https://github.com/saivishnu2299/pocketlab) | saivishnu2299 | Create mini apps for your Brick Pro with your coding agent. | - | v2.0.0 | 2026-12-17 | MIT |
 | [Rally Cross recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.1.2 | 2026-11-07 | other |
 | [Report](https://github.com/josegonzalez/minui-report-pak) | josegonzalez | A MinUI app that generates a report on the device for development purposes | - | 0.11.0 | 2026-09-27 | MIT (scripts) |
 | [Restart ADB](https://github.com/Pobega/adbd-restart-pak) | Pobega | NextUI tool pak that brings adb back on Anbernic H700 devices running BaseOS, without a reboot | - | v0.1.1 | 2026-10-16 | MIT (scripts) |
@@ -48,9 +48,8 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [Tekken 3 recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.3.1 | 2026-11-07 | other |
 | [trimui brick cartridge assets](https://github.com/jkingston/trimui-brick-cartridge-assets) | jkingston | Production cartridge and optical-disc assets for TrimUI Brick firmware | - | v0.2.2 | 2026-11-05 | MIT |
 | [TrimUI Brick emulator](https://github.com/imrmnabil/trimui-brick-emu) | imrmnabil | Runs the Brick's stock system on a Linux PC, for testing without the device. | - | v0.1.1 | 2026-11-11 | GPL-2.0 |
-| [TrimUI Brick resources (audio apps)](https://github.com/sydilaxe/Trimui-Brick-Resources) | sydilaxe | Hardware notes for audio apps on Brick, Hammer and Brick Pro: audio path, buffers, USB audio/MIDI, LEDs, input, sysfs paths, with confidence tags and drop-in C code. | - | - | 2026-11-15 | no licence |
+| [TrimUI Brick resources (audio apps)](https://github.com/sydilaxe/Trimui-Brick-Resources) | sydilaxe | Hardware notes for audio apps on Brick, Hammer and Brick Pro: audio path, buffers, USB audio/MIDI, LEDs, input, sysfs paths, with confidence tags and drop-in C code. | - | - | 2026-12-17 | no licence |
 | [trimui brickpro tos](https://github.com/islove659-max/trimui-brickpro-tos) | islove659-max | TrimUI Brick Pro: glremote - GPU + audio for 32-bit ARMHF games (PowerVR GLES remoting), TOS firmware tooling | - | v4.0 | 2026-10-09 | MIT |
-| [trimui inputrs](https://github.com/Ultramarine-Linux/trimui-inputrs) | Ultramarine-Linux | userspace driver implementation for the trimui GPIO gamepads | - | - | 2026-09-19 | GPL-3.0 |
 | [trimui smart pro toolchain](https://github.com/geniot/trimui-smart-pro-toolchain) | geniot | TrimUI Smart Pro Toolchain (GoLang + Rust) | - | - | 2026-10-10 | no licence (no source) |
 | [trimui tools](https://github.com/nborodikhin/trimui-tools) | nborodikhin | Tools and docs on handheld gaming conosoles, mainly TrimUI | - | - | 2026-10-11 | no licence (no source) |
 | [trimui-fixes](https://github.com/jaezdev/trimui-fixes) | jaezdev | Workarounds for the Brick on NextUI, including routing SDL audio to a USB audio card when the stock library pins ALSA to the internal codec. | - | - | 2026-10-26 | no licence (scripts) |
@@ -63,6 +62,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [nextui assets](https://github.com/ericreinsmidt/nextui-assets) | ericreinsmidt | Assets for working with TrimUI Smart Pro, Smart Pro S, Brick and Brick Hammer devices | - | v1.0.0 | 2026-06-09 | MIT (no source) |
 | [NextUI tg5040 toolchain](https://github.com/LoveRetro/tg5040-toolchain) | LoveRetro | Docker toolchain image NextUI uses for the tg5040 platform (Brick, Smart Pro). | - | - | 2026-02-04 | no licence (scripts) |
 | [Trimui Inputd](https://github.com/Jpe230/Trimui_Inputd) | Jpe230 | User-space input daemon for the TrimUI family. | - | - | 2026-09-01 | GPL-3.0 |
+| [trimui inputrs](https://github.com/Ultramarine-Linux/trimui-inputrs) | Ultramarine-Linux | userspace driver implementation for the trimui GPIO gamepads | - | - | 2026-09-19 | GPL-3.0 |
 | [TrimUI SD base package (Brick Pro)](https://github.com/trimui/assets_brickpro) | trimui | Brick Pro TG4040 SD base package | - | v1.0.0-20260626 | 2026-07-18 | no licence (no source) |
 | [TrimUI SD base package (Brick)](https://github.com/trimui/assets_brick) | trimui | TRIMUI Brick (TG3040) SD base package | - | 20241105 | 2024-11-13 | no licence (no source) |
 | [TrimUI SDK (TG5040)](https://github.com/trimui/toolchain_sdk_smartpro) | trimui | TrimUI's official SDK and toolchain for the TG5040 platform (same platform as the Brick). | - | 20231018 | 2024-01-07 | no licence (no source) |

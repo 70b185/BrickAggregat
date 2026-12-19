@@ -1,9 +1,310 @@
 [
  {
+  "url": "https://github.com/kilon/draconsynth",
+  "title": "kilon/draconsynth",
+  "desc": "Dragon Synth: tracker for TrimUI Brick (LÖVE/Lua)",
+  "date": "2026-12-19",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/dominusbelial/Tumblefly",
+  "title": "dominusbelial/Tumblefly",
+  "desc": "Eight-track synthesizer and tracker for Linux handhelds (TrimUI Brick Pro): chaotic Lorenz 'Butterfly' and physics 'Tumbler' note generators, live FX, recording and WAV export. C + SDL2, GPL-3.0.",
+  "date": "2026-12-19",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "topic:trimui",
+   "topic:trimui-brick"
+  ]
+ },
+ {
+  "url": "https://github.com/SirSharanChakradhar/saran-os",
+  "title": "SirSharanChakradhar/saran-os",
+  "desc": "iOS 27 / Liquid Glass home screen and Navidrome player for NextUI on the TrimUI Brick, in Rust",
+  "date": "2026-12-19",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "nextui"
+  ]
+ },
+ {
+  "url": "https://github.com/hiepnm93/tg4070-rocknix",
+  "title": "hiepnm93/tg4070-rocknix",
+  "desc": "TrimUI Brick Hammer Pro U (TG4070) chạy Linux ROCKNIX: fix Wi-Fi WCN3990, công cụ cài đặt và ghi chú",
+  "date": "2026-12-19",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/gizlet/os",
+  "title": "gizlet/os",
+  "desc": "Linux base system and SD card images for Gizlet devices",
+  "date": "2026-12-19",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/plasticore/TwillMove",
+  "title": "plasticore/TwillMove",
+  "desc": "Twill Move, a GPL-3.0 standalone groovebox based on Twill Studio",
+  "date": "2026-12-19",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/audiodestrukt/freedj-3000",
+  "title": "audiodestrukt/freedj-3000",
+  "desc": "Open-hardware DJ deck",
+  "date": "2026-12-19",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/cauejs/ZyperOS",
+  "title": "cauejs/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-19",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/RosiePenguin/Foldlight-Brick",
+  "title": "RosiePenguin/Foldlight-Brick",
+  "desc": "Foldlight | A four-chapter 3D puzzle for TrimUI Brick Pro and desktop, built with C++17, SDL2 and OpenGL ES.",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/brainlessboy/BrickMangaka",
+  "title": "brainlessboy/BrickMangaka",
+  "desc": "A full manga comic production in your pocket: vector manga drawing for the Trimui Brick Pro with a Wacom tablet",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/Bigfjsh/SafeOff",
+  "title": "Bigfjsh/SafeOff",
+  "desc": "SafeOff for TrimUI Brick Pro TG4040 on StockOS 1.1.1. Check IRQ Split and Console Guard, review unexpected reboots, scan FAT32 cards and shut down safely.",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)",
+   "topic:trimui",
+   "topic:trimui-brick-pro"
+  ]
+ },
+ {
+  "url": "https://github.com/hagvalfar/PortalOS",
+  "title": "hagvalfar/PortalOS",
+  "desc": "PSP-style XMB and PortalRetro retro launcher for Trimui Smart Pro S, Smart Pro and Brick. Native RPG Maker (experimental mkxp-z, EasyRPG), PortalOS Sync, OldBits Hub, PortMaster and 25 apps.",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui",
+   "trimui brick (README)",
+   "nextui pak (README)",
+   "topic:trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/hagvalfar/PortalOS-Apps",
+  "title": "hagvalfar/PortalOS-Apps",
+  "desc": "App catalog for PortalOS (Trimui Smart Pro S): apps and services for the PortalOS App Store",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-Launcher",
+  "title": "SpringThong/NXT-Retro-Launcher",
+  "desc": "NXT Retro Launcher • TrimUI Smart Pro S & Brick Pro • Stock ROM • Bộ cài và cập nhật OTA",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/t0mg/yasumuOS",
+  "title": "t0mg/yasumuOS",
+  "desc": "Minimalist launcher with Switch-style parental controls for retro emulation handhelds.",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/waxfangs/raster",
+  "title": "waxfangs/raster",
+  "desc": "",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/waxfangs/ether",
+  "title": "waxfangs/ether",
+  "desc": "",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/cocaodev/ZyperOS",
+  "title": "cocaodev/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-18",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/Snoweron/ZyperOS",
+  "title": "Snoweron/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-18",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/Cfem/ZyperOS",
+  "title": "Cfem/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-18",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://jeremyetc.itch.io/lilt",
+  "title": "LILT",
+  "desc": "A musical grid for small computers",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "itch.io tools/tag-portmaster"
+  ]
+ },
+ {
+  "url": "https://jeremyetc.itch.io/momo",
+  "title": "MOMO",
+  "desc": "A small electronic creature that lives in your handheld",
+  "date": "2026-12-18",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "itch.io games/tag-portmaster"
+  ]
+ },
+ {
+  "url": "https://github.com/yazzang-homelab/d2r-handheld",
+  "title": "yazzang-homelab/d2r-handheld",
+  "desc": "Native ARM64 offline runtime & NVN-to-GLES3.2 translator for Diablo II: Resurrected on Linux handhelds (Trimui Brick & RG34XXSP, muOS)",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/NarcejaLmao/BrickOS",
+  "title": "NarcejaLmao/BrickOS",
+  "desc": "A TrimUI Smart Pro & TrimUI Brick CFW",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui"
+  ]
+ },
+ {
   "url": "https://github.com/cybrcafe/pocket-terrain-ii",
   "title": "cybrcafe/pocket-terrain-ii",
   "desc": "Pocket Terrain II for the TrimUI Brick and NextUI. Downloads and release notes.",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "nextui",
+   "trimui brick (README)",
+   "Pak Store: Miscellaneous Tools"
+  ]
+ },
+ {
+  "url": "https://github.com/cybrcafe/br34kspam",
+  "title": "cybrcafe/br34kspam",
+  "desc": "Break slicer, two-lane sampler and 8-bit synth for TrimUI Brick Pro running NextUI.",
+  "date": "2026-12-17",
   "fork": false,
   "links": [],
   "found_by": [
@@ -14,17 +315,219 @@
   ]
  },
  {
-  "url": "https://github.com/dominusbelial/Tumblefly",
-  "title": "dominusbelial/Tumblefly",
-  "desc": "Eight-track synthesizer and tracker for Linux handhelds (TrimUI Brick Pro): chaotic Lorenz 'Butterfly' and physics 'Tumbler' note generators, live FX, recording and WAV export. C + SDL2, GPL-3.0.",
+  "url": "https://github.com/Bigfjsh/OcarinaOfTime3D-BrickPro",
+  "title": "Bigfjsh/OcarinaOfTime3D-BrickPro",
+  "desc": "Offline Windows installer for TrimUI Brick Pro StockOS · Single Screen Experience 3.2.2 · Vietnamese and English · Requires your own matching USA ROM.",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/yangwu0411/XYZPod",
+  "title": "yangwu0411/XYZPod",
+  "desc": "小宇宙 · TrimUI Brick Pro 与 Smart Pro S 实体按键播客播放器，基于 WPE Browser，非官方",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/Bigfjsh/trimui-cover-studio",
+  "title": "Bigfjsh/trimui-cover-studio",
+  "desc": "A browser-based cover generator for TrimUI game ports. Drop in artwork and download icon.png.",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/etienne-laramee/send-to-retro-handheld",
+  "title": "etienne-laramee/send-to-retro-handheld",
+  "desc": "Right-click Windows Send To script for Miyoo (OnionOS) and TrimUI (SpruceOS) retro handhelds",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/JuggyMcNutty/dxlauncher",
+  "title": "JuggyMcNutty/dxlauncher",
+  "desc": "DXLauncher, a launcher for Deus Ex on DXEngine, for Linux, Windows, the TrimUI Smart Pro and the Xbox 360, and the original DeusEx.exe recreated for Linux.",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/frogCaller/Pietato",
+  "title": "frogCaller/Pietato",
+  "desc": "Turn your Raspberry Pi into an entertainment system. Use it on a GPi Case 2W or GPi Case 2, connect it to a TV or monitor with a game controller, or build your own setup. Enjoy live TV, videos, music, radio, photos, games, cameras, an AI bot, and smart home controls all in one place.",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/alex-boulanger/petri",
+  "title": "alex-boulanger/petri",
+  "desc": "",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/RGOS-CFW/RGOS-CFW.github.io",
+  "title": "RGOS-CFW/RGOS-CFW.github.io",
+  "desc": "",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/briwil/brickplayer",
+  "title": "briwil/brickplayer",
+  "desc": "",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/devops-research-lab/sinedied--mini-scraper",
+  "title": "devops-research-lab/sinedied--mini-scraper",
+  "desc": "CI replay of sinedied/mini-scraper for a research study; not maintained",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/waxfangs/stitch",
+  "title": "waxfangs/stitch",
+  "desc": "",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/Tetsuya81/yesterday-mission",
+  "title": "Tetsuya81/yesterday-mission",
+  "desc": "",
+  "date": "2026-12-17",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "brick pro knulli (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/rimoris/d2r-handheld",
+  "title": "rimoris/d2r-handheld",
+  "desc": "Native ARM64 offline runtime & NVN-to-GLES3.2 translator for Diablo II: Resurrected on Linux handhelds (Trimui Brick & RG34XXSP, muOS)",
+  "date": "2026-12-17",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/noerdk/fm1-emu",
+  "title": "noerdk/fm1-emu",
+  "desc": "Fork of fm1-emu: faster core, AArch64 translating engine and a TrimUI Brick (KNULLI) port with USB MIDI and audio",
+  "date": "2026-12-17",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)",
+   "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/sheldoncooper8668/d2r-handheld",
+  "title": "sheldoncooper8668/d2r-handheld",
+  "desc": "Native ARM64 offline runtime & NVN-to-GLES3.2 translator for Diablo II: Resurrected on Linux handhelds (Trimui Brick & RG34XXSP, muOS)",
+  "date": "2026-12-17",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/Rhada84/ZyperOS-RGB10Max2",
+  "title": "Rhada84/ZyperOS-RGB10Max2",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos.",
+  "date": "2026-12-17",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/moroboshi69/ZyperOS",
+  "title": "moroboshi69/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-17",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/cumasterns-cpu/ZyperOS",
+  "title": "cumasterns-cpu/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-17",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI",
+  "title": "Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI",
+  "desc": "Cassette music player and Bluetooth receiver for TrimUI Brick Pro on StockOS. English and Vietnamese.",
   "date": "2026-12-16",
   "fork": false,
   "links": [],
   "found_by": [
    "trimui brick",
    "trimui",
-   "topic:trimui",
-   "topic:trimui-brick"
+   "trimui brick (README)"
   ]
  },
  {
@@ -40,9 +543,9 @@
   ]
  },
  {
-  "url": "https://github.com/yangwu0411/XYZPod",
-  "title": "yangwu0411/XYZPod",
-  "desc": "小宇宙 · TrimUI Brick Pro 与 Smart Pro S 实体按键播客播放器，基于 WPE Browser，非官方",
+  "url": "https://github.com/vogaldo/Bitline",
+  "title": "vogaldo/Bitline",
+  "desc": "A minimalist pixel art theme for KNULLI on the TrimUI Brick. Browse up to 25 systems at once and switch between artwork and full-width game lists.",
   "date": "2026-12-16",
   "fork": false,
   "links": [],
@@ -64,62 +567,6 @@
   ]
  },
  {
-  "url": "https://github.com/etienne-laramee/send-to-retro-handheld",
-  "title": "etienne-laramee/send-to-retro-handheld",
-  "desc": "Right-click Windows Send To script for Miyoo (OnionOS) and TrimUI (SpruceOS) retro handhelds",
-  "date": "2026-12-16",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui"
-  ]
- },
- {
-  "url": "https://github.com/SpringThong/NXT-Retro-Launcher",
-  "title": "SpringThong/NXT-Retro-Launcher",
-  "desc": "NXT Retro Launcher • TrimUI Smart Pro S & Brick Pro • Stock ROM • Bộ cài và cập nhật OTA",
-  "date": "2026-12-16",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui"
-  ]
- },
- {
-  "url": "https://github.com/hagvalfar/PortalOS",
-  "title": "hagvalfar/PortalOS",
-  "desc": "PSP-style XMB frontend for the Trimui Smart Pro S (TG5050): PPSSPP 1.19.3 & 2.0 editions, media players, VSH menu, PSP color themes, Theme & App Store, USB file transfer (MTP), Wi-Fi OTA updates, NTP time sync, SD auto-resize.",
-  "date": "2026-12-16",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui",
-   "nextui pak (README)"
-  ]
- },
- {
-  "url": "https://github.com/frogCaller/Pietato",
-  "title": "frogCaller/Pietato",
-  "desc": "Turn your Raspberry Pi into an entertainment system. Use it on a GPi Case 2W or GPi Case 2, connect it to a TV or monitor with a game controller, or build your own setup. Enjoy live TV, videos, music, radio, photos, games, cameras, an AI bot, and smart home controls all in one place.",
-  "date": "2026-12-16",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/gizlet/os",
-  "title": "gizlet/os",
-  "desc": "Linux base system and SD card images for Gizlet devices",
-  "date": "2026-12-16",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
   "url": "https://github.com/aTanguay/FM1_CartRack",
   "title": "aTanguay/FM1_CartRack",
   "desc": "M-Vave FM-1 Firmware Tools for Knulli Handhelds",
@@ -132,9 +579,9 @@
   ]
  },
  {
-  "url": "https://github.com/waxfangs/raster",
-  "title": "waxfangs/raster",
-  "desc": "",
+  "url": "https://github.com/normative666/ALICE-FIELD",
+  "title": "normative666/ALICE-FIELD",
+  "desc": "Free creative musical instrument by UNBELIEVABLE. Rediscover the joy of making music.",
   "date": "2026-12-16",
   "fork": false,
   "links": [],
@@ -143,15 +590,14 @@
   ]
  },
  {
-  "url": "https://github.com/Tetsuya81/yesterday-mission",
-  "title": "Tetsuya81/yesterday-mission",
+  "url": "https://github.com/avemcree-byte/PRESSURE",
+  "title": "avemcree-byte/PRESSURE",
   "desc": "",
   "date": "2026-12-16",
   "fork": false,
   "links": [],
   "found_by": [
-   "trimui brick (README)",
-   "brick pro knulli (README)"
+   "trimui brick (README)"
   ]
  },
  {
@@ -164,6 +610,61 @@
   "found_by": [
    "trimui brick (forks)",
    "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/Jason3x/ZyperOS",
+  "title": "Jason3x/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos.",
+  "date": "2026-12-16",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/silentsudin/ZyperOS",
+  "title": "silentsudin/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-16",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/SFrost007/ZyperOS",
+  "title": "SFrost007/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-16",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://normative.itch.io/alice-field",
+  "title": "ALICE FIELD",
+  "desc": "Play the unexpected. A free dual-stick synthesizer for TrimUI Brick Pro.",
+  "date": "2026-12-16",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "itch.io tools/tag-trimui"
+  ]
+ },
+ {
+  "url": "https://shortfuse-arcade.itch.io/lanternfm",
+  "title": "Lantern.FM",
+  "desc": "A pocket ambient radio for your handheld.",
+  "date": "2026-12-16",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "itch.io tools/tag-portmaster"
   ]
  },
  {
@@ -181,32 +682,6 @@
   ]
  },
  {
-  "url": "https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI",
-  "title": "Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI",
-  "desc": "Cassette music player and Bluetooth receiver for TrimUI Brick Pro on StockOS. English and Vietnamese.",
-  "date": "2026-12-15",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick",
-   "trimui",
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/vogaldo/Bitline",
-  "title": "vogaldo/Bitline",
-  "desc": "A minimalist pixel art theme for KNULLI on the TrimUI Brick. Browse up to 25 systems at once and switch between artwork and full-width game lists.",
-  "date": "2026-12-15",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick",
-   "trimui",
-   "trimui brick (README)"
-  ]
- },
- {
   "url": "https://github.com/RhuanFelipe/trimui-skills",
   "title": "RhuanFelipe/trimui-skills",
   "desc": "",
@@ -218,31 +693,9 @@
   ]
  },
  {
-  "url": "https://github.com/hagvalfar/PortalOS-Apps",
-  "title": "hagvalfar/PortalOS-Apps",
-  "desc": "App catalog for PortalOS (Trimui Smart Pro S): apps and services for the PortalOS App Store",
-  "date": "2026-12-15",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui"
-  ]
- },
- {
   "url": "https://github.com/TRIGG-R/Terra",
   "title": "TRIGG-R/Terra",
   "desc": "Granular sampler",
-  "date": "2026-12-15",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/chrshys/brickade-club",
-  "title": "chrshys/brickade-club",
-  "desc": "Free pass-and-play game rules for Brickade",
   "date": "2026-12-15",
   "fork": false,
   "links": [],
@@ -313,31 +766,20 @@
   ]
  },
  {
-  "url": "https://github.com/alex-boulanger/spore",
-  "title": "alex-boulanger/spore",
-  "desc": "",
+  "url": "https://github.com/joerow/ZyperOS",
+  "title": "joerow/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
   "date": "2026-12-14",
-  "fork": false,
+  "fork": true,
   "links": [],
   "found_by": [
-   "trimui brick (README)"
+   "trimui brick (forks)"
   ]
  },
  {
-  "url": "https://github.com/briwil/brickplayer",
-  "title": "briwil/brickplayer",
-  "desc": "",
-  "date": "2026-12-14",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/Jason3x/ZyperOS",
-  "title": "Jason3x/ZyperOS",
-  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos.",
+  "url": "https://github.com/Keyallumas/ZyperOS",
+  "title": "Keyallumas/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
   "date": "2026-12-14",
   "fork": true,
   "links": [],
@@ -381,20 +823,9 @@
   ]
  },
  {
-  "url": "https://github.com/Chris-C42/namireel",
-  "title": "Chris-C42/namireel",
-  "desc": "",
-  "date": "2026-12-13",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick (README)"
-  ]
- },
- {
-  "url": "https://github.com/Rhada84/ZyperOS-RGB10Max2",
-  "title": "Rhada84/ZyperOS-RGB10Max2",
-  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos.",
+  "url": "https://github.com/JustPoweredOn/ZyperOS",
+  "title": "JustPoweredOn/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
   "date": "2026-12-13",
   "fork": true,
   "links": [],
@@ -484,21 +915,6 @@
   ]
  },
  {
-  "url": "https://github.com/Bigfjsh/SafeOff",
-  "title": "Bigfjsh/SafeOff",
-  "desc": "SafeOff for TrimUI Brick Pro TG4040 on StockOS 1.1.1. Check IRQ Split and Console Guard, review unexpected reboots, scan FAT32 cards and shut down safely.",
-  "date": "2026-12-12",
-  "fork": false,
-  "links": [],
-  "found_by": [
-   "trimui brick",
-   "trimui",
-   "trimui brick (README)",
-   "topic:trimui",
-   "topic:trimui-brick-pro"
-  ]
- },
- {
   "url": "https://github.com/mk-822/RetroGoForTrimuiModelS",
   "title": "mk-822/RetroGoForTrimuiModelS",
   "desc": "Bare-metal Retro-Go port for TRIMUI MODEL S (F1C200S) with NES, GB/GBC, SNES (SA-1/SPC7110), and GBA (gpSP ARM926 dynarec)",
@@ -530,6 +946,17 @@
   "links": [],
   "found_by": [
    "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/foxp4v/ZyperOS",
+  "title": "foxp4v/ZyperOS",
+  "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
+  "date": "2026-12-12",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
   ]
  },
  {
@@ -565,6 +992,7 @@
   "links": [],
   "found_by": [
    "YouTube: trimui brick groovebox",
+   "YouTube: trimui brick sequencer",
    "YouTube: trimui brick synth",
    "YouTube: trimui brick music app",
    "YouTube: trimui brick pro music",
@@ -600,6 +1028,28 @@
   "title": "nbsimmons/ZyperOS",
   "desc": "A fast, light OS for retro handhelds: the GKD Pixel 2, TrimUI Brick, TrimUI Smart Pro and R36S. Forty-five systems, PortMaster ports, and your music, audiobooks and videos.",
   "date": "2026-12-09",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=WK7zCe4oRYo",
+  "title": "Wait for the drop at 1:30 · drum & bass live on a handheld",
+  "desc": "channel ORUMET",
+  "date": "2026-12-08",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick groovebox"
+  ]
+ },
+ {
+  "url": "https://github.com/romwinter809201-lab/JukaHubV2",
+  "title": "romwinter809201-lab/JukaHubV2",
+  "desc": "Juka Shell - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer",
+  "date": "2026-12-04",
   "fork": true,
   "links": [],
   "found_by": [
