@@ -38,6 +38,7 @@ jobs:
             python3 scripts/repo_meta.py || echo "repo_meta failed; keeping the old numbers"
             python3 scripts/find_new.py || echo "find_new failed; keeping the old report"
             python3 scripts/discussions.py || echo "discussions failed; keeping the old list"
+            python3 scripts/drift.py
             python3 scripts/rebuild.py
           }
           git config user.name "brick-aggregat-bot"

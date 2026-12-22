@@ -24,7 +24,11 @@ Goal: find out what changed without reading every repo again. Most runs end with
    configured in `data/sources.yml`; finds in none of
    `data/projects.yml`, `data/candidates.yml`, `data/ignore.yml` go to `state/NEW.md`.
 4. `scripts/discussions.py`: the latest Discussions for the Ask tab.
-5. `scripts/rebuild.py`: `validate.py`, then `build.py` (website data, catalogue pages, knowledge pages, feed).
+5. `scripts/drift.py`: lists in `state/DRIFT.md` the listed entries the review run should read again: those whose
+   project changed since the entry was last compared with it (README, description, pak.json description, archived,
+   gone, no source any more; snapshots in `state/verified.json`), and a rotating batch of the 30 entries compared
+   longest ago, so every entry is read again within about two months.
+6. `scripts/rebuild.py`: `validate.py`, then `build.py` (website data, catalogue pages, knowledge pages, feed).
 
 The workflow only touches generated files. It never edits `data/`.
 
@@ -32,7 +36,8 @@ The workflow only touches generated files. It never edits `data/`.
 
 1. `git pull`. Run `python3 scripts/check_updates.py` and `python3 scripts/find_new.py` yourself if the workflow has
    not run since the last review (cheap; `find_new.py` needs `gh`).
-2. Read only `state/CHANGES.md` and `state/NEW.md`.
+2. Read only `state/CHANGES.md`, `state/NEW.md` and `state/DRIFT.md` (run `python3 scripts/drift.py` first if the
+   workflow has not).
 3. `state/CHANGES.md`:
    - `release`: nothing to do unless the project's `note` names a version or feature that is now wrong; then fix the note.
    - `licence`: check the repo's LICENSE; nothing else to do (it is read automatically).
@@ -48,12 +53,22 @@ The workflow only touches generated files. It never edits `data/`.
    - add it to `data/ignore.yml` with a one-line reason (other device, no description, copy of a listed repo, out of
      scope), or
    - put it in `data/candidates.yml` when the README does not settle it.
-5. Music apps get extra care: they are this index's focus. Check `runs_on` and `devices` against the README and
+5. `state/DRIFT.md`: keep the listed entries current. For every entry in both sections, read the project again
+   (README start as in step 4, the latest release notes for a repo; the download page for a `url:` entry) and compare
+   it with the whole entry: `name`, `note`, `category`, `runs_on`, `devices`, `repo`/`url`, `aliases`, `links`.
+   Fix what no longer matches, in our own words: a note that describes features the project dropped, misses the main
+   thing it does now, names the wrong firmware or device, or says "coming soon" for something released. A project that
+   was renamed keeps its `id` and gets the new `name` (old name in `aliases`). A project that stopped being about the
+   Brick (now another device only) or that is gone for good gets `hidden: true` with a comment saying why and when.
+   Leave a correct entry as it is. Then record every entry you compared, changed or not:
+   `python3 scripts/drift.py --done <ids>`. An entry you could not compare (page not reachable) stays listed.
+6. Music apps get extra care: they are this index's focus. Check `runs_on` and `devices` against the README and
    write the note (what it is, which firmware, notable hardware support such as USB MIDI or USB audio).
-6. New facts for developers (latency, USB, firmware quirks) found in a README or answered in Discussions go into
+7. New facts for developers (latency, USB, firmware quirks) found in a README or answered in Discussions go into
    `knowledge/` with a source key in `knowledge/SOURCES.md`. Read every Discussion in `export/discussions.json`, not
    only answered ones: when one reports a wrong entry (category, device, firmware, note), check it and fix the entry.
-7. `python3 scripts/check_updates.py --only <new ids>` (stores their baseline), `python3 scripts/check_updates.py --ack`,
+8. `python3 scripts/check_updates.py --only <new ids>` (stores their baseline), `python3 scripts/check_updates.py --ack`,
+   `python3 scripts/drift.py --done <new ids>` (a new entry has just been compared),
    set `checked:` in `data/projects.yml` to today, `python3 scripts/rebuild.py`, commit and push.
 
 ## Adding a project by hand
