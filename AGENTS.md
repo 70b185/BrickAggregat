@@ -23,6 +23,6 @@ and want the knowledge here, and **maintainers**, who change this repository.
   `python3 scripts/check_updates.py --only <id>` so its licence and version are read.
 - Notes (`note:`) are in our own words, one or two sentences: what it is, which firmware, notable hardware support.
   Never copy README paragraphs.
-- The review procedure (what to do with `state/CHANGES.md` and `state/NEW.md`) is in
+- The review procedure (what to do with `state/CHANGES.md`, `state/NEW.md` and `state/DRIFT.md`) is in
   [`docs/UPDATING.md`](docs/UPDATING.md).
 - No binaries, firmware images or other projects' code in this repo.

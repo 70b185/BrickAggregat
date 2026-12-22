@@ -49,12 +49,13 @@ def check(entry, old):
         new.pop("unreachable", None)
         ev.append({"what": "back online"})
     ts = tagset(rem["tags"])
-    if rem["head"] == old.get("head") and ts == old.get("tagset"):
-        return url, new, ev
+    if rem["head"] == old.get("head") and ts == old.get("tagset") and "readme_blob" in old:
+        return url, new, ev  # unchanged (repos read before readme_blob existed are read once more)
     try:
         info = read_repo(url, want_readme=False)
     except Exception as e:
         return url, old, [{"what": "read error", "detail": str(e)[:160]}]
+    new.pop("readme_blob", None)  # a README that was deleted must not keep its old id
     new.update({k: v for k, v in info.items() if k != "readme"})
     new["tagset"] = ts
     alltags = sorted(rem["tags"], key=version_key)

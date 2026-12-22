@@ -129,6 +129,13 @@ def read_repo(url: str, want_readme=True) -> dict:
         info["script_files"] = sum(1 for f in files if re.search(r"\.(sh|bash)$|(^|/)launch$", f))
         info["binary_files"] = sum(1 for f in files if re.search(r"\.(elf|so|zip|7z|pakz|bin|img|AppImage)$", f, re.I))
         top = [f for f in files if "/" not in f]
+        # blob id of the README (no blob download): scripts/drift.py notices a changed README by it
+        info["readme_blob"] = ""
+        for line in run(["git", "ls-tree", "HEAD"], cwd=tmp).splitlines():
+            meta_part, _, name = line.partition("\t")
+            if re.match(r"readme(\.md|\.markdown|\.txt|\.rst)?$", name, re.I) and meta_part.split()[1] == "blob":
+                info["readme_blob"] = meta_part.split()[2][:12]
+                break
 
         def show(path, limit=20000):
             try:
