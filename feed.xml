@@ -4,7 +4,238 @@
   <link href="https://70b185.github.io/BrickAggregat/"/>
   <link rel="self" href="https://70b185.github.io/BrickAggregat/feed.xml"/>
   <id>https://70b185.github.io/BrickAggregat/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <entry>
+    <title>ZyperOS: release test/v1.1.2-r36s-light-test.1</title>
+    <link href="https://github.com/tarikbc/ZyperOS"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-zyperos-release-test/v1.1.2-r36s-light-test.1</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷</summary>
+  </entry>
+  <entry>
+    <title>ZyperOS: release test/v1.1.2-r36s-clones.1</title>
+    <link href="https://github.com/tarikbc/ZyperOS"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-zyperos-release-test/v1.1.2-r36s-clones.1</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷</summary>
+  </entry>
+  <entry>
+    <title>ZyperOS: release test/v1.1.2-r46h-screen.1</title>
+    <link href="https://github.com/tarikbc/ZyperOS"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-zyperos-release-test/v1.1.2-r46h-screen.1</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷</summary>
+  </entry>
+  <entry>
+    <title>Wakapod for NextUI: release v0.1.8</title>
+    <link href="https://github.com/jeremieb/wakapod-clients"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-wakapod-nextui-release-v0.1.8</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the other Wakapod apps. Releases only in this repo.</summary>
+  </entry>
+  <entry>
+    <title>Twill Studio: release v0.9.10</title>
+    <link href="https://github.com/LiminalKid/TwillStudio"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-twill-studio-release-v0.9.10</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Piano-roll groovebox: eight tracks written note by note with the d-pad, 24 synth engines and a sampler. Developed on a Brick Pro with KNULLI; also packaged for NextUI and the stock OS.</summary>
+  </entry>
+  <entry>
+    <title>Twill Studio: release v0.10.0</title>
+    <link href="https://github.com/LiminalKid/TwillStudio"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-twill-studio-release-v0.10.0</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Piano-roll groovebox: eight tracks written note by note with the d-pad, 24 synth engines and a sampler. Developed on a Brick Pro with KNULLI; also packaged for NextUI and the stock OS.</summary>
+  </entry>
+  <entry>
+    <title>Twill Studio: release v0.11.0</title>
+    <link href="https://github.com/LiminalKid/TwillStudio"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-twill-studio-release-v0.11.0</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Piano-roll groovebox: eight tracks written note by note with the d-pad, 24 synth engines and a sampler. Developed on a Brick Pro with KNULLI; also packaged for NextUI and the stock OS.</summary>
+  </entry>
+  <entry>
+    <title>TortOS: release v2.4.0</title>
+    <link href="https://github.com/ericreinsmidt/TortOS"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-tortos-release-v2.4.0</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Custom firmware for games, music and audiobooks on the Brick and Brick Hammer, configured on the device itself. Built on plastron.</summary>
+  </entry>
+  <entry>
+    <title>Startup Speeder Upper: release 1.1.1</title>
+    <link href="https://github.com/pvaibhav/nextui-startup-speeder-upper-pak"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-startup-speeder-upper-release-1.1.1</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Makes the TrimUI Brick, Brick Hammer and Brick Pro start in under 6 seconds instead of 15. A NextUI pak.</summary>
+  </entry>
+  <entry>
+    <title>Slotlike: release v2.0.6</title>
+    <link href="https://github.com/Pobega/nextui-slotlike-pak"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-slotlike-release-v2.0.6</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>NextUI pak that shows a curated NextUI collection as a shelf of cartridges and discs and launches them with NextUI&#x27;s own emulators.</summary>
+  </entry>
+  <entry>
+    <title>Relay: release portable-021-alpha.50</title>
+    <link href="https://github.com/Tim-Peyote/Relay"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-relay-release-portable-021-alpha.50</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Live sequencer with 12 tracks of clips, step tracker, piano roll, 27 synth engines and sampling; crossfades between two projects. App for the Brick Pro&#x27;s stock OS, also for Anbernic handhelds.</summary>
+  </entry>
+  <entry>
+    <title>Relay: release portable-021-alpha.51</title>
+    <link href="https://github.com/Tim-Peyote/Relay"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-relay-release-portable-021-alpha.51</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Live sequencer with 12 tracks of clips, step tracker, piano roll, 27 synth engines and sampling; crossfades between two projects. App for the Brick Pro&#x27;s stock OS, also for Anbernic handhelds.</summary>
+  </entry>
+  <entry>
+    <title>PortMaster ports: release 2026-12-19_2234</title>
+    <link href="https://github.com/PortsMaster/PortMaster-New"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-portmaster-new-release-2026-12-19_2234</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>New PortMaster repo</summary>
+  </entry>
+  <entry>
+    <title>pocket-ui: release v0.12.1-beta.7</title>
+    <link href="https://github.com/robbyczgw-cla/pocket-ui"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-pocket-ui-release-v0.12.1-beta.7</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped.</summary>
+  </entry>
+  <entry>
+    <title>pocket-ui: release v0.12.1-beta.8</title>
+    <link href="https://github.com/robbyczgw-cla/pocket-ui"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-pocket-ui-release-v0.12.1-beta.8</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped.</summary>
+  </entry>
+  <entry>
+    <title>pocket-ui: release v0.12.1-beta.9</title>
+    <link href="https://github.com/robbyczgw-cla/pocket-ui"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-pocket-ui-release-v0.12.1-beta.9</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped.</summary>
+  </entry>
+  <entry>
+    <title>OZMA: release v0.9.8</title>
+    <link href="https://github.com/Manticorees/OZMA"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-ozma-release-v0.9.8</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for most Brick firmwares; stock, CrossMix, NextUI and MinUI are marked experimental.</summary>
+  </entry>
+  <entry>
+    <title>NXT Retro Tube: release v2.8.8</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-Tube"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-nxt-retro-tube-release-v2.8.8</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>NXT Retro Tube: release v2.8.9</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-Tube"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-nxt-retro-tube-release-v2.8.9</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary></summary>
+  </entry>
+  <entry>
+    <title>NeoRetro: release v1.3.0</title>
+    <link href="https://github.com/websanya/muos-neoretro"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-muos-neoretro-release-v1.3.0</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions.</summary>
+  </entry>
+  <entry>
+    <title>JukaHubV2: release JukaHub-20261222003750</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-jukahubv2-release-JukaHub-20261222003750</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
+    <title>JukaHubV2: release JukaHub-20261222003804</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-jukahubv2-release-JukaHub-20261222003804</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
+    <title>JukaHubV2: release JukaHub-20261222012857</title>
+    <link href="https://github.com/jukaLang/JukaHubV2"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-jukahubv2-release-JukaHub-20261222012857</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
+  </entry>
+  <entry>
+    <title>FEZ: release v0.12.6</title>
+    <link href="https://github.com/jonphilpott/fez"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-fez-release-v0.12.6</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
+  </entry>
+  <entry>
+    <title>FEZ: release v0.12.7</title>
+    <link href="https://github.com/jonphilpott/fez"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-fez-release-v0.12.7</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
+  </entry>
+  <entry>
+    <title>D-TRK: release v2.3.1</title>
+    <link href="https://github.com/deemonoise/D-TRK"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-d-trk-release-v2.3.1</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>16-track tracker with its own synth engine, first built as ESP32/Teensy hardware; the Brick port runs on KNULLI, opens the sound card through ALSA directly and can record from the built-in microphone.</summary>
+  </entry>
+  <entry>
+    <title>D-TRK: release v2.3.2</title>
+    <link href="https://github.com/deemonoise/D-TRK"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-d-trk-release-v2.3.2</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>16-track tracker with its own synth engine, first built as ESP32/Teensy hardware; the Brick port runs on KNULLI, opens the sound card through ALSA directly and can record from the built-in microphone.</summary>
+  </entry>
+  <entry>
+    <title>D-TRK: release v2.3.3</title>
+    <link href="https://github.com/deemonoise/D-TRK"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-d-trk-release-v2.3.3</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>16-track tracker with its own synth engine, first built as ESP32/Teensy hardware; the Brick port runs on KNULLI, opens the sound card through ALSA directly and can record from the built-in microphone.</summary>
+  </entry>
+  <entry>
+    <title>ChaOS: release v2.9.2-test</title>
+    <link href="https://github.com/SkyWalker541/ChaOS"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-chaos-release-v2.9.2-test</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Firmware built on TortOS with shaders, overlays, cheats, PortMaster, RomM, music and audiobooks; one card works in the Brick, Brick Hammer and Brick Pro.</summary>
+  </entry>
+  <entry>
+    <title>BrickToDAP: new in the index</title>
+    <link href="https://github.com/Shizzle904/BrickToDAP"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-bricktodap-added-</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Turns the Brick on the stock OS into a music player: own desktop with the Sonata, Kikoeru and Jellyfin apps, USB DAC and Bluetooth audio, equaliser and power tuning. Successor of the author&#x27;s separate apps.</summary>
+  </entry>
+  <entry>
+    <title>Amalthea: release build-244</title>
+    <link href="https://github.com/nzimas/amalthea"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-amalthea-release-build-244</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Own Linux distribution that replaces the TrimUI system on the Brick and Brick Pro with a growing set of instruments: tracker, effect rack, effect networks and more. USB audio out; hosts the M-VAVE FM-1.</summary>
+  </entry>
+  <entry>
+    <title>Amalthea: release build-246</title>
+    <link href="https://github.com/nzimas/amalthea"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-amalthea-release-build-246</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Own Linux distribution that replaces the TrimUI system on the Brick and Brick Pro with a growing set of instruments: tracker, effect rack, effect networks and more. USB audio out; hosts the M-VAVE FM-1.</summary>
+  </entry>
+  <entry>
+    <title>AM2ARM: release v1.6.5</title>
+    <link href="https://github.com/PatchDev-AM2ARM/AM2ARM"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-22-am2arm-release-v1.6.5</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>AM2ARM — The unified AM2R launcher for Android and Linux</summary>
+  </entry>
   <entry>
     <title>ZyperOS: release v1.1.2</title>
     <link href="https://github.com/tarikbc/ZyperOS"/>
@@ -31,14 +262,14 @@
     <link href="https://github.com/sydilaxe/Trimui-RadioScan-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-19-trimui-radioscan-release-v1.0</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>RadioScan synth: scans and processes internet radio streams. muOS.</summary>
+    <summary>Rhythm instrument played with internet radio: two stations become voices with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
   </entry>
   <entry>
     <title>RadioScan: licence None -&gt; GPL-3.0</title>
     <link href="https://github.com/sydilaxe/Trimui-RadioScan-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-19-trimui-radioscan-licence-None -&gt; GPL-3.0</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>RadioScan synth: scans and processes internet radio streams. muOS.</summary>
+    <summary>Rhythm instrument played with internet radio: two stations become voices with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
   </entry>
   <entry>
     <title>Jaffedrone: release v1.1</title>
@@ -115,7 +346,7 @@
     <link href="https://github.com/Tim-Peyote/Relay"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-19-relay-release-portable-021-alpha.49</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Live sequencer with tracker, 14 synth engines, sampler and a two-deck mixer with crossfader. Installed under Apps on internal storage.</summary>
+    <summary>Live sequencer with 12 tracks of clips, step tracker, piano roll, 27 synth engines and sampling; crossfades between two projects. App for the Brick Pro&#x27;s stock OS, also for Anbernic handhelds.</summary>
   </entry>
   <entry>
     <title>PortMaster: release 2026.12.16-1557</title>
@@ -171,7 +402,7 @@
     <link href="https://github.com/Manticorees/OZMA"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-19-ozma-release-v0.9.7</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for Brick firmwares and other handhelds.</summary>
+    <summary>Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for most Brick firmwares; stock, CrossMix, NextUI and MinUI are marked experimental.</summary>
   </entry>
   <entry>
     <title>NX Redux Patch (Russian): release v1.3</title>
@@ -185,244 +416,13 @@
     <link href="https://github.com/websanya/muos-neoretro"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-19-muos-neoretro-release-v1.2.1-rc8</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Dark &amp; Light themes for muOS Andromeda 2606.0+ (5 resolutions: RG40XX, RG34XX, CubeXX, TrimUI Brick/Smart Pro) with Explore carousel, opaque Pickles HUDs, and Companion pack.</summary>
+    <summary>A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions.</summary>
   </entry>
   <entry>
     <title>NeoRetro: release v1.2.1-rc9</title>
     <link href="https://github.com/websanya/muos-neoretro"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-19-muos-neoretro-release-v1.2.1-rc9</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Dark &amp; Light themes for muOS Andromeda 2606.0+ (5 resolutions: RG40XX, RG34XX, CubeXX, TrimUI Brick/Smart Pro) with Explore carousel, opaque Pickles HUDs, and Companion pack.</summary>
-  </entry>
-  <entry>
-    <title>NeoRetro: release v1.2.1-rc10</title>
-    <link href="https://github.com/websanya/muos-neoretro"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-muos-neoretro-release-v1.2.1-rc10</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Dark &amp; Light themes for muOS Andromeda 2606.0+ (5 resolutions: RG40XX, RG34XX, CubeXX, TrimUI Brick/Smart Pro) with Explore carousel, opaque Pickles HUDs, and Companion pack.</summary>
-  </entry>
-  <entry>
-    <title>MinUI Zero: release v1.12.0</title>
-    <link href="https://github.com/Zero-Labs-CFW/MinUI-Zero"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-minui-zero-release-v1.12.0</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>MinUI Zero: Same simple MinUI. Tuned end to end.</summary>
-  </entry>
-  <entry>
-    <title>MinUI Zero: release v1.12.1</title>
-    <link href="https://github.com/Zero-Labs-CFW/MinUI-Zero"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-minui-zero-release-v1.12.1</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>MinUI Zero: Same simple MinUI. Tuned end to end.</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261219042711</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-jukahubv2-release-JukaHub-20261219042711</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261219044139</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-jukahubv2-release-JukaHub-20261219044139</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261219070149</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-jukahubv2-release-JukaHub-20261219070149</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>Goblin Link: release v0.1.1-dev.1</title>
-    <link href="https://github.com/travis-mcdevitt/goblin-link"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-goblin-link-release-v0.1.1-dev.1</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Goblin Link: Your agent on your gaming handheld</summary>
-  </entry>
-  <entry>
-    <title>Goblin Link: release v1.2.0</title>
-    <link href="https://github.com/travis-mcdevitt/goblin-link"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-goblin-link-release-v1.2.0</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Goblin Link: Your agent on your gaming handheld</summary>
-  </entry>
-  <entry>
-    <title>Gamebuino Classic pak: release v1.1.0</title>
-    <link href="https://github.com/wil-low/nextui-gbuc-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-gbuc-pak-release-v1.1.0</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>NextUI Gamebuino Classic Pak</summary>
-  </entry>
-  <entry>
-    <title>FEZ: release v0.12.3</title>
-    <link href="https://github.com/jonphilpott/fez"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-fez-release-v0.12.3</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
-  </entry>
-  <entry>
-    <title>FEZ: release v0.12.4</title>
-    <link href="https://github.com/jonphilpott/fez"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-fez-release-v0.12.4</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
-  </entry>
-  <entry>
-    <title>FEZ: release v0.12.5</title>
-    <link href="https://github.com/jonphilpott/fez"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-fez-release-v0.12.5</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
-  </entry>
-  <entry>
-    <title>ChooChooTracker: release v1.0.28-beta</title>
-    <link href="https://github.com/paiheulevrai/Choochootracker"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-choochootracker-release-v1.0.28-beta</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Multi-engine tracker that started as a ChipNomad fork: sound chips, synths, samples. NextUI pak.</summary>
-  </entry>
-  <entry>
-    <title>ChaOS Installer: release v1.1.1</title>
-    <link href="https://github.com/SkyWalker541/ChaOS-Installer"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-chaos-installer-release-v1.1.1</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary></summary>
-  </entry>
-  <entry>
-    <title>ChaOS: release v2.8.13</title>
-    <link href="https://github.com/SkyWalker541/ChaOS"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-chaos-release-v2.8.13</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Brick firmware with shaders, overlays, PortMaster, RomM, music and audiobooks.</summary>
-  </entry>
-  <entry>
-    <title>ChaOS: release v2.8.16-test</title>
-    <link href="https://github.com/SkyWalker541/ChaOS"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-chaos-release-v2.8.16-test</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Brick firmware with shaders, overlays, PortMaster, RomM, music and audiobooks.</summary>
-  </entry>
-  <entry>
-    <title>ChaOS: release v2.9.0</title>
-    <link href="https://github.com/SkyWalker541/ChaOS"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-chaos-release-v2.9.0</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Brick firmware with shaders, overlays, PortMaster, RomM, music and audiobooks.</summary>
-  </entry>
-  <entry>
-    <title>Amalthea: release build-233</title>
-    <link href="https://github.com/nzimas/amalthea"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-amalthea-release-build-233</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines.</summary>
-  </entry>
-  <entry>
-    <title>Amalthea: release build-235</title>
-    <link href="https://github.com/nzimas/amalthea"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-amalthea-release-build-235</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines.</summary>
-  </entry>
-  <entry>
-    <title>Amalthea: release build-236</title>
-    <link href="https://github.com/nzimas/amalthea"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-amalthea-release-build-236</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines.</summary>
-  </entry>
-  <entry>
-    <title>1Retro Sync: release v0.13.0</title>
-    <link href="https://github.com/one-retro/1retro-nextui"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-19-1retro-sync-release-v0.13.0</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>NextUI Pak Store publishing repo</summary>
-  </entry>
-  <entry>
-    <title>ZyperOS: release test/v1.1.2-smartpro-gpu.2</title>
-    <link href="https://github.com/tarikbc/ZyperOS"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-zyperos-release-test/v1.1.2-smartpro-gpu.2</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷</summary>
-  </entry>
-  <entry>
-    <title>ZyperOS: release test/v1.1.2-smartpros.try.7</title>
-    <link href="https://github.com/tarikbc/ZyperOS"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-zyperos-release-test/v1.1.2-smartpros.try.7</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷</summary>
-  </entry>
-  <entry>
-    <title>ZyperOS: release test/v1.1.2-smartpros.try.8</title>
-    <link href="https://github.com/tarikbc/ZyperOS"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-zyperos-release-test/v1.1.2-smartpros.try.8</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷</summary>
-  </entry>
-  <entry>
-    <title>Wakapod for NextUI: release v0.1.5</title>
-    <link href="https://github.com/jeremieb/wakapod-clients"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-wakapod-nextui-release-v0.1.5</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the other Wakapod apps. Releases only in this repo.</summary>
-  </entry>
-  <entry>
-    <title>Wakapod for NextUI: release v0.1.6</title>
-    <link href="https://github.com/jeremieb/wakapod-clients"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-wakapod-nextui-release-v0.1.6</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the other Wakapod apps. Releases only in this repo.</summary>
-  </entry>
-  <entry>
-    <title>Twill Studio: release v0.9.9</title>
-    <link href="https://github.com/LiminalKid/TwillStudio"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-twill-studio-release-v0.9.9</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Piano-roll groovebox: eight tracks written note by note with the d-pad. NextUI pak.</summary>
-  </entry>
-  <entry>
-    <title>Trimpod Classic: release v1.1.2</title>
-    <link href="https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-trimpod-classic-release-v1.1.2</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>iPod Classic style player with MilkDrop visualisations; USB-C and Bluetooth audio.</summary>
-  </entry>
-  <entry>
-    <title>Slotlike: release v2.0.5</title>
-    <link href="https://github.com/Pobega/nextui-slotlike-pak"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-slotlike-release-v2.0.5</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>NextUI pak that shows a curated NextUI collection as a shelf of cartridges and discs and launches them with NextUI&#x27;s own emulators.</summary>
-  </entry>
-  <entry>
-    <title>PSP (Deadstation Portable): release 1.4.1</title>
-    <link href="https://github.com/tyrannotorus/emulator-deadstation-portable"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-psp-deadstation-portable-release-1.4.1</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules</summary>
-  </entry>
-  <entry>
-    <title>PSP (Deadstation Portable): release 1.4.2</title>
-    <link href="https://github.com/tyrannotorus/emulator-deadstation-portable"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-psp-deadstation-portable-release-1.4.2</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules</summary>
-  </entry>
-  <entry>
-    <title>PortMaster ports: release 2026-12-13_2238</title>
-    <link href="https://github.com/PortsMaster/PortMaster-New"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-portmaster-new-release-2026-12-13_2238</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>New PortMaster repo</summary>
-  </entry>
-  <entry>
-    <title>PortMaster: release 2026.12.14-0242</title>
-    <link href="https://github.com/PortsMaster/PortMaster-GUI"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-16-portmaster-gui-release-2026.12.14-0242</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>PortMaster: installs and launches game ports on most firmwares, the Brick&#x27;s included.</summary>
+    <summary>A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions.</summary>
   </entry>
 </feed>

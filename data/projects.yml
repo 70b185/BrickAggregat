@@ -33,6 +33,18 @@
 
 checked: '2026-12-11'
 projects:
+- id: bricktodap
+  name: BrickToDAP
+  author: Shizzle904
+  category: music-play
+  repo: https://github.com/Shizzle904/BrickToDAP
+  runs_on:
+  - stock
+  devices:
+  - brick
+  note: 'Turns the Brick on the stock OS into a music player: own desktop with the Sonata, Kikoeru and Jellyfin apps, USB
+    DAC and Bluetooth audio, equaliser and power tuning. Successor of the author''s separate apps.'
+  added: '2026-12-22'
 - id: mkplay
   name: MKPLAY
   author: monokromomusic
@@ -72,18 +84,20 @@ projects:
   devices:
   - brick-pro
   note: Brick Pro app that plays the Orbit Board FX VST3 effect in FL Studio over the local network from the buttons and
-    sticks; the audio runs in the Windows plugin, which is distributed separately.
+    sticks; the audio runs in the Windows plugin, which comes in the same release ZIP.
   added: '2026-12-05'
 - id: ernte
   name: ERNTE
   author: grosserd5
   category: music-make
   url: https://grosserd5.gumroad.com/l/ernte
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
-  note: Listening sampler that turns incoming sound into playable pads, for the Brick (separate RG40XX H build). Gumroad
-    download, no public source.
+  - brick-pro
+  note: Listening sampler that turns incoming sound (mic, USB audio or files) into playable pads, with a pattern grid, send
+    effects, MIDI in and clock. KNULLI on the Brick and Brick Pro. Gumroad download, no public source.
   links:
     video: https://www.youtube.com/watch?v=Ei_p5zmD9jY
   added: '2026-12-05'
@@ -358,7 +372,8 @@ projects:
   author: bey-jp
   category: app
   repo: https://github.com/bey-jp/trimui-brick-ha-switch
-  runs_on: []
+  runs_on:
+  - stock
   devices:
   - brick-pro
   - brick
@@ -1098,8 +1113,9 @@ projects:
   runs_on:
   - stock
   devices:
-  - brick-hammer
   - brick
+  - brick-hammer
+  - brick-pro
   - smart-pro
   added: '2026-11-24'
 - id: paws-productivity-and-workflow-system
@@ -1586,6 +1602,7 @@ projects:
   - nextui
   devices:
   - brick
+  - brick-hammer
   - smart-pro
   added: '2026-11-24'
 - id: nextui-knulli-savesync
@@ -2205,6 +2222,7 @@ projects:
   - minui
   devices:
   - brick
+  - brick-pro
   - smart-pro
   pak_store:
     name: PPSSPP
@@ -2731,8 +2749,9 @@ projects:
   runs_on:
   - nextui
   devices:
-  - brick-hammer
   - brick
+  - brick-hammer
+  - brick-pro
   - smart-pro
   pak_store:
     name: PSP (Deadstation Portable)
@@ -2970,6 +2989,7 @@ projects:
   - stock
   devices:
   - brick
+  - brick-pro
   added: '2026-11-24'
 - id: trimui-port
   name: trimui port
@@ -3051,6 +3071,7 @@ projects:
   - nextui
   devices:
   - brick
+  - brick-pro
   - smart-pro
   added: '2026-11-24'
 - id: mpv-for-trimui-brick
@@ -3179,8 +3200,8 @@ projects:
   - brick-pro
   - brick
   - smart-pro
-  note: Modular synth with patch cables, built from open Eurorack module DSP (Plaits, Rings, Beads, Tides, Peaks). NextUI on the Brick
-    Pro.
+  note: 'Modular synth with patch cables: 29 modules after open Eurorack firmware (Plaits, Rings, Beads, Tides, Marbles).
+    Made for the Brick Pro on NextUI; its README (v0.1) says it has not run on real hardware yet.'
   added: '2026-11-24'
 - id: mgba-midisync
   name: mgba-midisync
@@ -3203,7 +3224,8 @@ projects:
   - knulli
   devices:
   - brick
-  note: 64-pad sampler with chopping, multiband effects, USB audio and on-device stem separation. KNULLI.
+  note: 'Groovebox and sampler: 8-track step sequencer with up to 128 steps, song mode, 60 live performance effects, chopping,
+    on-device stem separation, two-way MIDI and USB audio. KNULLI only.'
   added: '2026-11-24'
 - id: brixeq
   name: BRIXEQ
@@ -3215,7 +3237,8 @@ projects:
   devices:
   - brick
   - smart-pro
-  note: Tracker-style sequencer pak for NextUI.
+  note: Five-track groovebox and step sequencer in a tracker style; every step can hold its own snapshot of the whole instrument.
+    NextUI pak.
   pak_store:
     name: BRIXEQ
     categories:
@@ -3250,6 +3273,7 @@ projects:
   - nextui
   devices:
   - brick
+  - brick-pro
   - smart-pro
   note: Four-track euclidean sequencer, each track with its own synth voice and effects. NextUI pak.
   links:
@@ -3310,7 +3334,8 @@ projects:
   - brick-hammer
   - brick
   - smart-pro
-  note: Controller-first chiptune tracker for NextUI with music export.
+  note: Controller-first chiptune and synth tracker with built-in synths, a sampler and export for classic sound systems.
+    NextUI package for the Brick Hammer; also on Android and Steam Deck.
   pak_store:
     name: ThorTracker
     categories:
@@ -3360,11 +3385,12 @@ projects:
   repo: https://github.com/kidbee85-beep/TrackWerk
   runs_on:
   - knulli
+  - portmaster
   devices:
   - brick
   - brick-hammer
-  note: 'Music studio: tracker sequencing, synthesis, sampling and performance effects (formerly Pocket Tracker Extreme). Android handhelds
-    and the Brick/Hammer with KNULLI.'
+  note: 'Eight-track music studio: tracker sequencing, synthesis, sampling and performance effects (formerly Pocket Tracker
+    Extreme). Android handhelds, the Brick/Hammer with KNULLI, and a PortMaster package.'
   added: '2026-11-24'
 - id: m8c
   name: m8c
@@ -3388,11 +3414,13 @@ projects:
   - nextui
   - knulli
   - portmaster
+  - stock
   devices:
   - brick-pro
   - brick
   - smart-pro
-  note: 'Piano-roll groovebox: eight tracks written note by note with the d-pad. NextUI pak.'
+  note: 'Piano-roll groovebox: eight tracks written note by note with the d-pad, 24 synth engines and a sampler. Developed
+    on a Brick Pro with KNULLI; also packaged for NextUI and the stock OS.'
   links:
     itch.io: https://liminalkid.itch.io/twill-studio
   pak_store:
@@ -3416,8 +3444,8 @@ projects:
   - stock
   devices:
   - brick
-  note: 'Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages for Brick
-    firmwares and other handhelds.'
+  note: 'Groovebox and tracker: clips, sampler, effects, live tools, MIDI in/out and clock; uses both USB ports. Packages
+    for most Brick firmwares; stock, CrossMix, NextUI and MinUI are marked experimental.'
   links:
     itch.io: https://orumet.itch.io/ozma
   added: '2026-11-24'
@@ -3430,11 +3458,13 @@ projects:
   - Bricklab
   runs_on:
   - knulli
+  - portmaster
   devices:
   - brick-pro
   - brick
-  note: 'Chord machine in the style of the HiChord: chords, virtual-analog synth, strums, arps and drums. Bricklab is its groovebox
-    edition with drum pads and song mode. KNULLI on Brick and Brick Pro.'
+  note: 'Chord machine in the style of the HiChord: chords, virtual-analog synth, strums, arps and drums. Also in the repo:
+    Bricklab (groovebox), Brickchop (sampler) and Brickglide. KNULLI, tested on the Brick Pro; PortMaster zips for other
+    firmwares.'
   links:
     website: https://michaeltietjen.github.io/brickchord/
   added: '2026-11-24'
@@ -3458,9 +3488,9 @@ projects:
   runs_on:
   - knulli
   - muos
-  devices:
-  - brick
-  note: m8c builds for muOS and KNULLI handhelds, with controller cheat sheets.
+  devices: []
+  note: m8c builds for muOS and KNULLI on Allwinner H700 handhelds (RG35XX, RG40XX), with printable controller cheat sheets
+    and a Teensy case. The Brick is not named, so untested there.
   added: '2026-11-24'
 - id: brickpad
   name: BrickPad
@@ -3499,7 +3529,8 @@ projects:
   - knulli
   devices:
   - smart-pro
-  note: 16-pad sample sequencer with MIDI via the ALSA sequencer. Written for the Smart Pro on KNULLI (same platform as the Brick).
+  note: Sample sequencer and sampler with 64 pads in four banks, chopping, song mode and MIDI notes and clock via the ALSA
+    sequencer. Written for the Smart Pro on KNULLI (same platform as the Brick).
   added: '2026-11-24'
 - id: little-piggy-tracker
   name: Little Piggy Tracker
@@ -3539,7 +3570,8 @@ projects:
   devices:
   - brick
   - smart-pro
-  note: Records the M8's 24-channel USB audio on the Brick into 12 stereo files per take (NextUI/MinUI).
+  note: Records the M8's 24-channel USB audio on the Brick into 12 stereo files per take (NextUI/MinUI). The repo also holds
+    SongVerk Studio, the recorder merged with a song mode for the Elektron Tonverk.
   added: '2026-11-24'
 - id: portmaster-littlegptracker
   name: PortMaster LittleGPTracker
@@ -3600,7 +3632,8 @@ projects:
   - brick-pro
   - brick-hammer
   - brick
-  note: HI5 drum/groove app with clock out, Wi-Fi tempo sync between units and USB MIDI clock. muOS.
+  note: Five-voice FM glitch beat generator with euclidean sequencing, clock output, Wi-Fi tempo sync between units and USB
+    MIDI clock in and out. muOS.
   added: '2026-11-24'
 - id: trimui-jaffedrone
   name: Jaffedrone
@@ -3626,7 +3659,8 @@ projects:
   - brick-pro
   - brick-hammer
   - brick
-  note: 'RadioScan synth: scans and processes internet radio streams. muOS.'
+  note: 'Rhythm instrument played with internet radio: two stations become voices with euclidean rhythms, cross-modulation,
+    filter and echo. Live input from a USB audio interface, MIDI learn. muOS.'
   added: '2026-11-24'
 - id: trimui-trimfx
   name: TrimFX
@@ -3663,9 +3697,9 @@ projects:
   - brick
   - brick-pro
   - smart-pro
-  note: Eight-track tracker in the spirit of LSDj and LGPT with sampler, SoundFont, FM and Braids-based macrosynth instruments,
-    a sample editor, send effects and stem export. NextUI zip for the Brick, Brick Pro and Smart Pro, PortMaster zip for other
-    handhelds.
+  note: Eight-track tracker in the spirit of LSDj and LGPT with sampler, SoundFont, FM, Braids-based macrosynth and external
+    MIDI instruments, a sample editor, send effects and stem export. NextUI zip for the Brick, Brick Pro and Smart Pro, PortMaster
+    zip for other handhelds.
   added: '2026-11-24'
 - id: polytracker
   name: PolyTracker
@@ -3674,10 +3708,12 @@ projects:
   repo: https://github.com/vitaliso/polytracker
   runs_on:
   - knulli
+  - nextui
   devices:
   - brick-pro
   - brick
-  note: Polyend Tracker CE on the Brick under KNULLI, with USB MIDI (host) and USB audio out.
+  note: PolyBrik (Polyend Tracker CE on the Brick and Brick Pro) with USB MIDI (host) and USB audio out added; both need
+    a kernel with snd-usb-audio, so it is aimed at KNULLI.
   added: '2026-11-24'
 - id: little-xm-tracker
   name: Little XM Tracker
@@ -3729,6 +3765,7 @@ projects:
   - minui
   devices:
   - brick
+  - brick-hammer
   - smart-pro
   added: '2026-11-24'
 - id: mono
@@ -3742,7 +3779,8 @@ projects:
   devices:
   - brick
   - smart-pro
-  note: Minimal MP3 player with Bluetooth A2DP for NextUI/MinUI.
+  note: 'Music player for NextUI/MinUI: MP3, FLAC, OGG and WAV, equaliser, Bluetooth, Spotify Connect receiver, YouTube Music
+    streaming and downloads.'
   pak_store:
     name: Mono
     categories:
@@ -3784,10 +3822,13 @@ projects:
   repo: https://github.com/CharlexH/SideB
   runs_on:
   - nextui
+  - stock
+  - crossmix
   devices:
   - brick
   - smart-pro
-  note: Cassette-style player with Spotify Connect, offline favourites, MP3 and USB DAC output.
+  note: Cassette-style player with Spotify Connect, offline favourites, MP3 and USB DAC output. NextUI, stock OS and CrossMix;
+    KNULLI and muOS packages are test builds.
   pak_store:
     name: SideB
     categories:
@@ -3863,7 +3904,8 @@ projects:
   - brick-hammer
   - brick
   - smart-pro
-  note: 'iPod-style player for local files, Navidrome and Jellyfin: lossless, audiobooks, NSF/GSF, MIDI with SoundFonts, EQ.'
+  note: 'iPod-style player for local files, Navidrome and Jellyfin: lossless, audiobooks, NES/GBA chiptunes, MIDI with SoundFonts,
+    EQ and DJ crossfade; also plays video and reads e-books. NextUI.'
   pak_store:
     name: UIPod
     categories:
@@ -3921,7 +3963,7 @@ projects:
   - brick-hammer
   - brick
   - smart-pro
-  note: Original of the NextUI music player (local files, radio, podcasts).
+  note: Original of the NextUI music player (local files, radio, podcasts). Archived; nborodikhin's fork continues it.
   added: '2026-11-24'
 - id: music-player-nborodikhin
   name: Music Player
@@ -3948,6 +3990,7 @@ projects:
   runs_on:
   - nextui
   - muos
+  - knulli
   devices:
   - brick
   - smart-pro
@@ -3963,6 +4006,7 @@ projects:
   repo: https://github.com/Ponjen/Vibe-A-Vibecoded-Music-Player-for-the-TrimUI-Brick
   runs_on:
   - crossmix
+  - stock
   devices:
   - brick
   added: '2026-11-24'
@@ -4064,7 +4108,8 @@ projects:
   - brick-pro
   - brick
   - smart-pro
-  note: 'Music player for NextUI and CrossMix: local files, Spotify streaming, YouTube Music downloads, synced lyrics.'
+  note: 'Music player for NextUI, CrossMix and KNULLI: local files, internet radio, Spotify streaming, YouTube Music downloads,
+    synced lyrics.'
   pak_store:
     name: Boombrick
     categories:
@@ -4224,8 +4269,9 @@ projects:
   category: os
   repo: https://github.com/LordNordyx/Slot-Brick
   devices:
-  - brick-hammer
   - brick
+  - brick-hammer
+  - brick-pro
   added: '2026-11-24'
 - id: nextui
   name: NextUI
@@ -4234,9 +4280,10 @@ projects:
   repo: https://github.com/LoveRetro/NextUI
   devices:
   - brick
+  - brick-pro
   - smart-pro
-  note: 'MinUI fork that became its own firmware: rebuilt emulation engine, shaders, overlays, Wi-Fi, LED control, Pak Store. The most
-    used launcher on the Brick; platform folder tg5040.'
+  note: 'MinUI fork that became its own firmware: rebuilt emulation engine, shaders, overlays, Wi-Fi, LED control, Pak Store.
+    The most used launcher on the Brick; platform folder tg5040. PolyForm Noncommercial licence since August 2026.'
   added: '2026-11-24'
 - id: pingo-os
   name: Pingo OS
@@ -4312,9 +4359,11 @@ projects:
   category: os
   repo: https://github.com/SkyWalker541/ChaOS
   devices:
-  - brick-hammer
   - brick
-  note: Brick firmware with shaders, overlays, PortMaster, RomM, music and audiobooks.
+  - brick-hammer
+  - brick-pro
+  note: Firmware built on TortOS with shaders, overlays, cheats, PortMaster, RomM, music and audiobooks; one card works in
+    the Brick, Brick Hammer and Brick Pro.
   added: '2026-11-24'
 - id: spruceos
   name: spruceOS
@@ -4561,9 +4610,11 @@ projects:
   - minui
   - nx-redux
   - portmaster
+  - muos
   devices:
-  - brick-pro
   - brick
+  - brick-hammer
+  - brick-pro
   - smart-pro
   added: '2026-11-24'
 - id: trimui-chroot-ubuntu-portmaster
@@ -4688,6 +4739,7 @@ projects:
   repo: https://github.com/djaysan/StockMix-better-APP-icons
   runs_on:
   - crossmix
+  - stock
   devices:
   - brick
   - smart-pro
@@ -4712,6 +4764,7 @@ projects:
   - nextui
   devices:
   - brick
+  - brick-hammer
   - smart-pro
   pak_store:
     name: Fontleroy
@@ -4727,6 +4780,7 @@ projects:
   - nextui
   devices:
   - brick
+  - brick-hammer
   - smart-pro
   pak_store:
     name: Fugazi
@@ -4842,7 +4896,6 @@ projects:
   category: theme
   repo: https://github.com/spruceUI/PyUI-Themes
   runs_on:
-  - nextui
   - spruce
   devices: []
   added: '2026-11-24'
@@ -4878,11 +4931,12 @@ projects:
   author: ijnekenamay
   category: music-make
   repo: https://github.com/ijnekenamay/PocketEuclidean
-  runs_on: []
+  runs_on:
+  - portmaster
   devices:
-  - brick
-  note: 'C++17 groovebox: eight-track euclidean sequencer, WAV sampler and swappable synth voices, for desktops and handhelds. Early,
-    unfinished.'
+  - brick-pro
+  note: 'C++17 groovebox: eight-track euclidean sequencer, WAV sampler and swappable synth voices. Early, unfinished; the
+    PortMaster package has only been run on an R36S, the Brick Pro with NextUI is unverified.'
   added: '2026-11-24'
 - id: portmaster-music-megalist
   name: Megalist of PortMaster music apps
@@ -4981,7 +5035,12 @@ projects:
   author: mxmgorin
   category: app
   repo: https://github.com/mxmgorin/retsurf
-  runs_on: []
+  runs_on:
+  - nextui
+  - nx-redux
+  - crossmix
+  - spruce
+  - portmaster
   devices:
   - brick
   added: '2026-11-24'
@@ -4990,7 +5049,9 @@ projects:
   author: keewhi
   category: port
   repo: https://github.com/keewhi/openrct2-pocket
-  runs_on: []
+  runs_on:
+  - nextui
+  - nx-redux
   devices:
   - brick
   added: '2026-11-24'
@@ -5014,13 +5075,15 @@ projects:
   devices:
   - brick
   - smart-pro
+  note: Syncs game saves with the 1Retro cloud service, across handhelds, MiSTer, RetroArch and others. NextUI and MinUI.
   added: '2026-11-24'
 - id: handheld-link-cores
   name: handheld-link-cores
   author: bronzedragon
   category: app
   repo: https://github.com/bronzedragon/handheld-link-cores
-  runs_on: []
+  runs_on:
+  - knulli
   devices: []
   added: '2026-11-24'
 - id: cheevoscraper
@@ -5067,6 +5130,7 @@ projects:
   - nextui
   devices:
   - brick
+  - brick-hammer
   - smart-pro
   added: '2026-11-24'
 - id: cuphead-nextui
@@ -5118,21 +5182,23 @@ projects:
   runs_on:
   - knulli
   devices:
+  - brick
   - brick-pro
-  note: 'Groovebox for the Brick Pro on KNULLI: four tracks with three module slots and a sequencer each, mixer, master effects, pattern
-    and song mode. Gumroad download, no public source.'
+  note: 'Groovebox for the Brick and Brick Pro on KNULLI: 16 tracks for sound or MIDI with three module slots each, song
+    timeline, piano roll, automation, mixer, master effects and MIDI clock out. Gumroad download, no public source.'
   added: '2026-11-24'
 - id: spur
   name: SPUR
   author: grosserd5
   category: music-make
   url: https://grosserd5.gumroad.com/l/spur
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick-pro
   - brick
-  note: 'Step sequencer and groovebox for the Brick and Brick Pro: built-in sound engine or MIDI out to synths, drum machines and a
-    DAW. Gumroad download, no public source.'
+  note: 'Step sequencer and groovebox for the Brick and Brick Pro on KNULLI: up to 32 lanes, built-in sound engine or MIDI
+    over USB, Bluetooth and Wi-Fi. Gumroad download, no public source.'
   added: '2026-11-24'
   links:
     video: https://www.youtube.com/watch?v=Mm7ulI-3JFI
@@ -5147,7 +5213,8 @@ projects:
   - portmaster
   devices:
   - brick
-  note: Four-track recorder and tracker with MIDI in, Launchpad workflow and audio/mic recording. itch.io download, no public source.
+  note: 'Four-track workstation: a drum track and three synth tracks, per-step effects, tape deck for recording and resampling,
+    MIDI in with a Launchpad workflow. Early access. NextUI, KNULLI and PortMaster. itch.io download, no public source.'
   added: '2026-11-24'
 - id: brickworld
   name: BrickWorld
@@ -5165,8 +5232,10 @@ projects:
   - knulli
   devices:
   - brick
-  note: 'Set of music apps for the Brick on KNULLI: BrickSampler, BrickLooper (five-track loop station), BrickTape (four-track recorder),
-    BrickFX and BrickAmbientFX. The repo holds the website.'
+  - brick-pro
+  note: 'Free music apps on KNULLI: BrickSampler, BrickLooper (five-track loop station), BrickTape (four-track recorder),
+    BrickFX, BrickAmbientFX and BrickCompanion (oscillators for an analog synth, beta). Only BrickAmbientFX names the Brick
+    Pro. The repo holds the website.'
   added: '2026-11-24'
 - id: swine-tracker
   name: Swine Tracker
@@ -5219,12 +5288,13 @@ projects:
   author: grosserd5
   category: music-make
   url: https://grosserd5.gumroad.com/l/kette
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
   - brick-pro
-  note: 'Multi-effects unit for the Brick and Brick Pro: shimmer and convolution reverb, stutter, tape stop, cabinet IRs. Gumroad download,
-    no public source.'
+  note: 'Multi-effects unit for the Brick and Brick Pro on KNULLI: 47 effects in up to four chains, looper, setlists, impulse
+    responses, MIDI clock and USB audio interfaces. Gumroad download, no public source.'
   links:
     video: https://www.youtube.com/watch?v=8APqtgTQMBA
   added: '2026-11-24'
@@ -5233,11 +5303,13 @@ projects:
   author: grosserd5
   category: music-make
   url: https://grosserd5.gumroad.com/l/schleife
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
   - brick-pro
-  note: Live looper for the Brick and Brick Pro. Gumroad download, no public source.
+  note: 'Live looper for the Brick and Brick Pro on KNULLI: six tracks with four clip slots each, overdub, performance effects,
+    MIDI and USB audio interfaces. Gumroad download, no public source.'
   links:
     video: https://www.youtube.com/watch?v=-ahVANTZxRo
   added: '2026-11-24'
@@ -5246,11 +5318,13 @@ projects:
   author: grosserd5
   category: music-make
   url: https://grosserd5.gumroad.com/l/rekorder
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
   - brick-pro
-  note: Gesture sampler for the Brick and Brick Pro with send effects and MIDI. Gumroad download, no public source.
+  note: 'Gesture sampler for the Brick and Brick Pro on KNULLI: plays the waveform in eight modes with send effects, gesture
+    recording and MIDI. Gumroad download, no public source.'
   links:
     video: https://www.youtube.com/watch?v=R5Cdyc0ROfE
   added: '2026-11-24'
@@ -5259,11 +5333,13 @@ projects:
   author: grosserd5
   category: music-make
   url: https://grosserd5.gumroad.com/l/tracker
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
   - brick-pro
-  note: Pocket tracker for the Brick and Brick Pro with mixer, performance effects and live mode. Gumroad download, no public source.
+  note: 'Eight-track pocket tracker for the Brick and Brick Pro on KNULLI: sampler, synth, FM, drum and MIDI instruments,
+    send effects, live mode, MIDI clock and WAV stems. Gumroad download, no public source.'
   links:
     video: https://www.youtube.com/watch?v=vnLPPlKrh8A
   added: '2026-11-24'
@@ -5272,10 +5348,13 @@ projects:
   author: grosserd5
   category: music-make
   url: https://grosserd5.gumroad.com/l/stellwerk
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
-  note: 'MIDI hub for the Brick: router, filter, arpeggiator and clock. Gumroad download, no public source.'
+  - brick-pro
+  note: 'MIDI hub for the Brick and Brick Pro on KNULLI: routing matrix, filters, arpeggiator and clock across USB, Bluetooth
+    and Wi-Fi, with analog clock out. Gumroad download, no public source.'
   links:
     video: https://www.youtube.com/watch?v=sSwOmbcx7Hc
   added: '2026-11-24'
@@ -5284,11 +5363,13 @@ projects:
   author: grosserd5
   category: app
   url: https://grosserd5.gumroad.com/l/lightbrick
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
   - brick-pro
-  note: DMX lighting control and show player for the Brick and Brick Pro. Gumroad download, no public source.
+  note: DMX show player and lighting remote for LightStage shows on the Brick and Brick Pro with KNULLI; output over USB-DMX
+    or Art-Net. Gumroad download, no public source.
   links:
     video: https://www.youtube.com/watch?v=_qbex-4kK8E
   added: '2026-11-24'
@@ -5297,10 +5378,13 @@ projects:
   author: Strange Units
   category: music-make
   url: https://strangeunits.gumroad.com/l/brickslicer-le
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
-  note: 'Pocket slicer and glitch groovebox: record, slice, play and export samples. Gumroad download, no public source.'
+  - brick-pro
+  note: 'Pocket slicer and glitch groovebox for the Brick and Brick Pro on KNULLI: eight lanes, auto-slicing, effect sequencer,
+    recording from mic or USB audio, stem export. Gumroad download, no public source.'
   links:
     video: https://www.youtube.com/watch?v=BaVotHgpNQs
   added: '2026-11-24'
@@ -5324,6 +5408,7 @@ projects:
   - portmaster
   devices:
   - brick
+  - smart-pro
   note: Analog-style dub siren with four sound slots for live performance, on the ChooChooTracker engine.
   added: '2026-11-24'
 - id: choochoo-hacker
@@ -5335,7 +5420,10 @@ projects:
   - nextui
   devices:
   - brick
-  note: Patcher that turns on the built-in microphone and USB audio input, for music apps that record.
+  - brick-pro
+  - smart-pro
+  note: Patcher that turns on the built-in microphone for music apps that record. USB audio input is experimental and Smart
+    Pro only. NextUI.
   added: '2026-11-24'
 - id: chipnomad
   name: ChipNomad Tracker
@@ -5365,8 +5453,11 @@ projects:
   repo: https://github.com/fnune/pocket-controller
   runs_on:
   - nextui
+  - stock
   devices:
   - brick
+  - brick-pro
+  - smart-pro
   added: '2026-11-24'
 - id: zyperos
   name: ZyperOS
@@ -5375,6 +5466,8 @@ projects:
   repo: https://github.com/tarikbc/ZyperOS
   devices:
   - brick
+  - brick-pro
+  - smart-pro
   added: '2026-11-24'
 - id: tubehero
   name: TubeHero
@@ -5386,8 +5479,13 @@ projects:
   - nextui
   - nx-redux
   - spruce
+  - muos
+  - knulli
   devices:
   - brick
+  - brick-hammer
+  - brick-pro
+  - smart-pro
   added: '2026-11-24'
 - id: brickdeck-os
   name: BrickDeck OS
@@ -5464,9 +5562,16 @@ projects:
   author: CreatonDevelopment
   category: port
   repo: https://github.com/CreatonDevelopment/RetroHero-App
-  runs_on: []
+  runs_on:
+  - stock
+  - nextui
+  - nx-redux
+  - crossmix
   devices:
   - brick
+  - brick-hammer
+  - brick-pro
+  - smart-pro
   added: '2026-11-24'
 - id: specular
   name: Specular
@@ -5475,6 +5580,7 @@ projects:
   repo: https://github.com/bravenewaiworld/specular
   devices:
   - brick
+  - brick-hammer
   added: '2026-11-24'
 - id: crystaline-os
   name: Crystaline OS
@@ -5483,6 +5589,7 @@ projects:
   repo: https://github.com/bravenewaiworld/crystaline-os
   devices:
   - brick
+  - brick-hammer
   added: '2026-11-24'
 - id: senos
   name: SenOS
@@ -5507,7 +5614,8 @@ projects:
   author: SkyWalker541
   category: theme
   repo: https://github.com/SkyWalker541/PT-SkyWalker541
-  runs_on: []
+  runs_on:
+  - nextui
   devices:
   - brick
   added: '2026-11-24'
@@ -5551,6 +5659,7 @@ projects:
   repo: https://github.com/LoadState/portpicker
   devices:
   - brick
+  - brick-pro
   added: '2026-11-24'
 - id: ruffle-handheld
   name: Ruffle Handheld
@@ -5559,6 +5668,8 @@ projects:
   repo: https://github.com/SilverPsychoo/Ruffle-Handheld
   runs_on:
   - portmaster
+  - nextui
+  - muos
   devices:
   - brick
   added: '2026-11-24'
@@ -5617,18 +5728,28 @@ projects:
   author: SpringThong
   category: media
   repo: https://github.com/SpringThong/NXT-Retro-Tube
-  runs_on: []
+  runs_on:
+  - stock
+  - nextui
+  - nx-redux
+  - knulli
+  - muos
   devices:
   - brick
+  - brick-pro
   added: '2026-11-24'
 - id: nxt-retro-booknest
   name: NXT Retro BookNest
   author: SpringThong
   category: media
   repo: https://github.com/SpringThong/NXT-Retro-BookNest
-  runs_on: []
+  runs_on:
+  - stock
+  - nextui
+  - nx-redux
+  - knulli
   devices:
-  - brick
+  - brick-pro
   added: '2026-11-24'
 - id: ppsspp-spruce
   name: PPSSPP for spruceOS
@@ -5639,6 +5760,7 @@ projects:
   - spruce
   devices:
   - brick
+  - smart-pro
   added: '2026-11-24'
 - id: oakmoss
   name: oakMOSS
@@ -5681,7 +5803,7 @@ projects:
   category: emulator
   repo: https://github.com/Ca-h9j9n/Tsugaru-ARM64-Handheld
   runs_on:
-  - portmaster
+  - knulli
   devices:
   - brick
   added: '2026-11-24'
@@ -5703,6 +5825,7 @@ projects:
   - nextui
   devices:
   - brick
+  - smart-pro
   added: '2026-11-24'
 - id: weather-pak
   name: weather.pak
@@ -5714,24 +5837,31 @@ projects:
   - minui
   devices:
   - brick
+  - brick-hammer
   added: '2026-11-24'
 - id: advanced-drastic
   name: advanced_drastic
   author: trngaje
   category: emulator
   repo: https://github.com/trngaje/advanced_drastic
-  runs_on: []
+  runs_on:
+  - knulli
+  - crossmix
+  - spruce
   devices:
   - brick
+  - smart-pro
   added: '2026-11-24'
 - id: fun-drastic
   name: Fun Drastic
   author: Utility-Muffin-Research-Kitchen
   category: emulator
   repo: https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src
-  runs_on: []
+  runs_on:
+  - nextui
   devices:
   - brick
+  - smart-pro
   added: '2026-11-24'
 - id: ds-emu-dac
   name: ds-emu-dac
@@ -5742,6 +5872,8 @@ projects:
   - nextui
   devices:
   - brick
+  note: Python tool for a computer that converts 3DS analog-control cheats for DS games into codes an emulator can use; builds
+    the cheat file bundled with the DSperate paks.
   added: '2026-11-24'
 - id: gone-fishing
   name: Gone Fishing
@@ -5769,17 +5901,19 @@ projects:
   repo: https://github.com/almighty-atlas/nextui-mkxp
   runs_on:
   - nextui
-  devices:
-  - brick
+  devices: []
+  note: RPG Maker XP runtime for NextUI, so far only verified on Anbernic H700 handhelds; no public binary.
   added: '2026-11-24'
 - id: pocketplex
   name: pocketplex
   author: sleepdebt
   category: media
   repo: https://github.com/sleepdebt/pocketplex
-  runs_on: []
+  runs_on:
+  - nextui
+  - knulli
   devices:
-  - brick
+  - brick-pro
   added: '2026-11-24'
 - id: ytc
   name: ytc
@@ -5795,9 +5929,15 @@ projects:
   author: PatchDev-AM2ARM
   category: port
   repo: https://github.com/PatchDev-AM2ARM/AM2ARM
-  runs_on: []
+  runs_on:
+  - nextui
+  - knulli
+  - muos
+  - stock
+  - spruce
   devices:
   - brick
+  - brick-pro
   added: '2026-11-24'
 - id: h-stick
   name: H-Stick
@@ -5806,16 +5946,28 @@ projects:
   url: https://placebo-yue.itch.io/h-stick
   runs_on:
   - knulli
+  - portmaster
   devices: []
-  note: Turns the handheld into a PC joystick. itch.io download.
+  note: Turns a PortMaster handheld into a joystick for a Windows PC over USB; developed on an Anbernic RG40XXH with KNULLI.
+    itch.io download.
   added: '2026-11-24'
 - id: merge-up-blast
   name: Merge Up Blast
   author: codebeans
   category: port
   url: https://codebeans.itch.io/merge-up-blast
-  runs_on: []
-  devices: []
+  runs_on:
+  - nextui
+  - knulli
+  - spruce
+  - stock
+  - crossmix
+  - portmaster
+  devices:
+  - brick
+  - brick-hammer
+  - brick-pro
+  - smart-pro
   note: Physics fruit-merge game, tagged for TrimUI on itch.io.
   added: '2026-11-24'
 - id: amalthea
@@ -5826,7 +5978,9 @@ projects:
   runs_on: []
   devices:
   - brick
-  note: Own Linux distribution that replaces the Brick firmware and turns it into a dedicated instrument with three musical engines.
+  - brick-pro
+  note: 'Own Linux distribution that replaces the TrimUI system on the Brick and Brick Pro with a growing set of instruments:
+    tracker, effect rack, effect networks and more. USB audio out; hosts the M-VAVE FM-1.'
   added: '2026-11-24'
 - id: random-game-plus
   name: Random Game Plus
@@ -5838,6 +5992,8 @@ projects:
   - minui
   devices:
   - brick
+  - brick-hammer
+  - smart-pro
   added: '2026-11-24'
 - id: kikoerubrick
   name: KikoeruBrick
@@ -5848,7 +6004,8 @@ projects:
   - stock
   devices:
   - brick
-  note: Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS.
+  note: Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS. Archived;
+    continued in BrickToDAP.
   added: '2026-12-01'
 - id: pocket-rocket
   name: Pocket Rocket
@@ -5925,6 +6082,7 @@ projects:
   - stock
   devices:
   - brick
+  note: Jellyfin client for video and music with offline downloads. Stock OS. Archived; continued in BrickToDAP.
   added: '2026-12-01'
 - id: tailscalebrick
   name: TailscaleBrick
@@ -5935,6 +6093,7 @@ projects:
   - stock
   devices:
   - brick
+  note: Tailscale and Headscale VPN manager with QR login. Stock OS. Archived; continued in BrickToDAP.
   added: '2026-12-01'
 - id: usbaudiobrick
   name: UsbAudioBrick
@@ -5945,7 +6104,8 @@ projects:
   - stock
   devices:
   - brick
-  note: Syncs system volume to USB-C DACs and adds a system-wide 10-band ALSA equaliser. Stock OS.
+  note: Syncs system volume to USB-C DACs and adds a system-wide 10-band ALSA equaliser. Stock OS. Archived; continued in
+    BrickToDAP.
   added: '2026-12-01'
 - id: brick-ps5-remote-play
   name: Brick PS5 Remote Play
@@ -6088,6 +6248,7 @@ projects:
   repo: https://github.com/gianghamk-hash/GameScreenTranslator-PortMaster
   runs_on:
   - stock
+  - portmaster
   devices:
   - brick
   - brick-pro
@@ -6147,8 +6308,8 @@ projects:
   - stock
   devices:
   - brick
-  note: Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI. Stock OS; with
-    UsbAudioBrick installed it sends 32-bit audio at the file's own sample rate to a USB-C DAC.
+  note: Hi-res local music player forked from Vibe, decoding through FFmpeg, with a Chinese/English UI and bit-perfect output
+    to USB-C DACs. Stock OS. Archived; continued in BrickToDAP.
   added: '2026-12-03'
 - id: jammr
   name: Jammr
@@ -6192,7 +6353,11 @@ projects:
   category: os
   repo: https://github.com/chaochao0808/nx-handheld-CN
   runs_on: []
-  devices: []
+  devices:
+  - brick
+  - brick-hammer
+  - brick-pro
+  - smart-pro
   note: Fork of NX Redux that adds a Simplified Chinese interface through a lookup table at draw time.
   added: '2026-12-03'
 - id: armn64-pak
@@ -6283,6 +6448,7 @@ projects:
   - stock
   devices:
   - brick
+  note: Power display, CPU underclocking and thermal tuning, USB OTG control. Stock OS. Archived; continued in BrickToDAP.
   added: '2026-12-03'
 - id: nxt-retro-music
   name: NXT Retro Music
@@ -6308,6 +6474,7 @@ projects:
   runs_on:
   - stock
   - nx-redux
+  - nextui
   devices:
   - brick
   - brick-pro
@@ -6340,10 +6507,12 @@ projects:
   author: henrim3
   category: music-make
   repo: https://github.com/henrim3/samplerboy
-  runs_on: []
+  runs_on:
+  - knulli
   devices:
   - brick
-  note: 'Early SDL3 starting point for a Brick sampler: WAV soundmaker with chopping; sequencer and mixer pages are placeholders.'
+  note: Sampler with sequencer and mixer for the Brick on KNULLI, written with SDL2; record search through Discogs and experimental
+    sampling from a phone over USB. In development.
   added: '2026-12-04'
 - id: mrg-player
   name: MRG Player
@@ -6409,8 +6578,8 @@ projects:
   - stock
   devices:
   - brick-pro
-  note: Live sequencer with tracker, 14 synth engines, sampler and a two-deck mixer with crossfader. Installed under Apps on internal
-    storage.
+  note: Live sequencer with 12 tracks of clips, step tracker, piano roll, 27 synth engines and sampling; crossfades between
+    two projects. App for the Brick Pro's stock OS, also for Anbernic handhelds.
   added: '2026-12-07'
 - id: brick-ui-clinteastman
   name: brick-ui

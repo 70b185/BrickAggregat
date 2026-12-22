@@ -5,7 +5,7 @@ Generated from `data/projects.yml` (checked 2026-12-11). Do not edit by hand.
 | List | What | Entries |
 | --- | --- | --- |
 | [Make music](music-make.md) | Instruments, trackers, sequencers, samplers, effects and M8 clients | 76 |
-| [Listen](music-play.md) | Music, radio, podcast and audiobook players | 36 |
+| [Listen](music-play.md) | Music, radio, podcast and audiobook players | 37 |
 | [Firmware](os.md) | Custom firmwares, launchers and frontends | 52 |
 | [Apps & tools](app.md) | Stores, system tools, network, sync, ROM management and everything else on the device | 147 |
 | [Emulators](emulator.md) | Emulator paks and cores | 60 |

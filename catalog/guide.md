@@ -2,7 +2,7 @@
 
 Guides, docs, installers and companion apps on a computer or phone.
 
-26 entries, generated 2026-12-19 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+26 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,10 +20,10 @@ Guides, docs, installers and companion apps on a computer or phone.
 | [ReminisLink](https://github.com/tfournier/ReminisLink) | tfournier | iPhone companion for retro handhelds: manage games, saves, save states, cheats, patches and apps on a TrimUI Brick running NextUI, over local Wi-Fi. Go pak + SwiftUI app, QR pairing, end-to-end on your network. | - | v1.1.0 | 2026-11-23 | MIT |
 | [Spruce Collections](https://github.com/juanchuj/Spruce-Collections) | juanchuj |  | - | - | 2026-11-17 | no licence |
 | [spruceOS Installer](https://github.com/spruceUI/spruceOS-Installer) | spruceUI | spruceOS-Installer | - | beta-rg351p-single-card | 2026-11-23 | other |
-| [TortOS Installer](https://github.com/ericreinsmidt/TortOS-Installer) | ericreinsmidt | Puts TortOS on a microSD card for the TrimUI Brick or the GKD Pixel 2 | - | v3.0.0 | 2026-10-25 | GPL-3.0 |
+| [TortOS Installer](https://github.com/ericreinsmidt/TortOS-Installer) | ericreinsmidt | Puts TortOS on a microSD card for the TrimUI Brick or the GKD Pixel 2 | - | v3.0.0 | 2026-12-20 | GPL-3.0 |
 | [TrimUI Brick 101](https://github.com/LinuxDroidMaster/TrimUI-Brick-101) | LinuxDroidMaster | The long-running beginner guide: firmwares, PortMaster, PICO-8, hacks, community links. | - | - | 2026-11-24 | no licence |
 | [trimui brick easy setup](https://github.com/Hkattelu/trimui-brick-easy-setup) | Hkattelu | One-command NextUI setup for the TrimUI Brick: installer scripts + guide that download NextUI and the emulator/tool paks onto an exFAT SD card. Bring your own ROMs. | - | - | 2026-11-28 | MIT |
-| [trimui brick skill](https://github.com/Sanssssssssssssssss/trimui-brick-skill) | Sanssssssssssssssss | Codex skill for TRIMUI Brick and Brick Pro: save protection, cheat matching, themes, shaders, and DS layouts. | - | - | 2026-10-22 | MIT |
+| [trimui brick skill](https://github.com/Sanssssssssssssssss/trimui-brick-skill) | Sanssssssssssssssss | Codex skill for TRIMUI Brick and Brick Pro: save protection, cheat matching, themes, shaders, and DS layouts. | - | - | 2026-12-21 | MIT |
 | [Trimui Smart Hub](https://github.com/ryuuzera/Trimui-Smart-Hub) | ryuuzera | Unofficial Trimui Software | - | alpha-0.0.2 | 2026-10-17 | no licence |
 | [TrimUIBrickPro StockOS Guide](https://github.com/toky0s/TrimUIBrickPro_StockOS_Guide) | toky0s |  | - | - | 2026-09-26 | no licence (no source) |
 | [cartwright](https://github.com/chiotas/cartwright) | chiotas | Build the SD card of a modern retro handheld with Claude Code. TrimUI Brick Pro / NextUI verified, portable to any libretro handheld. | - | - | 2026-09-10 | MIT |

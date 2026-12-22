@@ -2,29 +2,29 @@
 
 Emulator paks and cores.
 
-60 entries, generated 2026-12-19 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+60 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
-| [advanced_drastic](https://github.com/trngaje/advanced_drastic) | trngaje |  | - | rocknix_rgds | 2026-11-01 | no licence (scripts) |
+| [advanced_drastic](https://github.com/trngaje/advanced_drastic) | trngaje |  | KNULLI, CrossMix, spruce | rocknix_rgds | 2026-11-01 | no licence (scripts) |
 | [Arduboy](https://github.com/amayer5125/nextui-arduboy-pak) | amayer5125 | A NextUI Pak for playing Arduboy games via a Libretro core | NextUI | 0.2.0 | 2026-10-13 | MIT (scripts) |
 | [armGBA pak](https://github.com/bmpriest/nextui-arqgba-pak) | bmpriest | arqGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy | NextUI | v1.2.0 | 2026-12-07 | MIT |
 | [CrossMix OS DC](https://github.com/kantonin/CrossMix-OS_DC) | kantonin | Performance Launcher for Dreamcast flycast standalone | CrossMix | - | 2026-11-17 | no licence (scripts) |
 | [Discrete Integrated Circuit Emulator (DICE)](https://github.com/tsolfan/dice-libretro-nextui) | tsolfan | DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.  dice-libretro is a Libretro port of DICE, to run in RetroArch. | NextUI | v1.0.0 | 2026-11-05 | GPL-3.0 |
-| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.3.2 | 2026-12-18 | GPL-2.0 |
+| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.3.2 | 2026-12-20 | GPL-2.0 |
 | [Dreamcast (Flycast)](https://github.com/josegonzalez/minui-dreamcast-pak) | josegonzalez | A MinUI Emu pak for Dreamcast | NextUI, MinUI | 0.6.5 | 2026-10-22 | MIT (scripts) |
 | [Dreamcast (Flycastrophe)](https://github.com/Pobega/nextui-flycastrophe-pak) | Pobega | Sega Dreamcast (Flycastrophe) libretro Pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
 | [dsperate-lr](https://github.com/thwonp/dsperate-lr) | thwonp | libretro core around DSperate, the Nintendo DS emulator (plorpOS) | - | v4.6.0-lr.1 | 2026-12-14 | GPL-3.0 |
 | [EKA2L1 Handheld](https://github.com/aweigit/EKA2L1-Handheld) | aweigit | This is a port of EKA2L1 for the Linux platform, supporting aarch64 handhelds (Trimui Brick, Miyoo Flip) and x64 Ubuntu | - | v1.1 | 2026-12-05 | GPL-3.0 |
 | [Flycastrophe muOS Test](https://github.com/raiod/Flycastrophe-muOS_Test) | raiod | Flycastrophe Libretro Core for TrimUI Brick / muOS | muOS | - | 2026-11-24 | no licence (scripts) |
-| [Fun Drastic](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src) | Utility-Muffin-Research-Kitchen | Mirror of tenlevels' Fun Drastic source, donated for Leaf. Fun Drastic is tenlevels' work; PolyForm Noncommercial 1.0.0. | - | - | 2026-11-01 | other |
+| [Fun Drastic](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src) | Utility-Muffin-Research-Kitchen | Mirror of tenlevels' Fun Drastic source, donated for Leaf. Fun Drastic is tenlevels' work; PolyForm Noncommercial 1.0.0. | NextUI | - | 2026-12-20 | other |
 | [Gamate](https://github.com/evolver79/nextui-gamate-pak) | evolver79 | Gamate (Bit Corporation, 1990) emulator pak for NextUI, with its own libretro core | NextUI | v1.0.0 | 2026-11-22 | MIT |
 | [Game & Watch (MAME)](https://github.com/usasha/nextui-gw-mame-pak) | usasha | Native standalone MAME 0.223 for Game & Watch on TrimUI Brick / Smart Pro (NextUI). G&W-only build with performance patches; bundled 56-game NextUI menu artwork (.media) and readable display names (map.txt). Requires your own MAME romset zips in Roms/Game & Watch MAME (GW_MAME)/ and matching MAME case-artwork zips in its .artwork/ subfolder. | NextUI | v0.2.0 | 2026-11-23 | no licence |
 | [Gamebuino Classic pak](https://github.com/wil-low/nextui-gbuc-pak) | wil-low | NextUI Gamebuino Classic Pak | NextUI | v1.1.0 | 2026-12-18 | MIT (scripts) |
 | [Gametank](https://github.com/Sundownersport/nextui-gametank-pak) | Sundownersport | GameTankEmulator standalone pak for NextUI (aarch64) | NextUI, spruce | v1.0.1 | 2026-10-10 | MIT (scripts) |
 | [Magnavox Odyssey 2/Philips Videopac](https://github.com/tsolfan/libretro-o2em-nextui) | tsolfan | Port of O2EM to the libretro API, an Odyssey 2 / VideoPac emulator. | NextUI | v1.0.0 | 2026-11-07 | other |
 | [Mega Duck](https://github.com/evolver79/nextui-megaduck-pak) | evolver79 | Mega Duck / Cougar Boy emulator pak for NextUI (SameDuck core) | NextUI | v1.0.1 | 2026-11-20 | MIT (scripts) |
-| [mkxp for NextUI](https://github.com/almighty-atlas/nextui-mkxp) | almighty-atlas |  | NextUI | - | 2026-10-29 | no licence |
+| [mkxp for NextUI](https://github.com/almighty-atlas/nextui-mkxp) | almighty-atlas | RPG Maker XP runtime for NextUI, so far only verified on Anbernic H700 handhelds; no public binary. | NextUI | - | 2026-10-29 | no licence |
 | [MRG Player](https://github.com/laomou/MRG-Player) | laomou | MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive. | Stock OS | v0.1.10 | 2026-12-05 | no licence |
 | [N64](https://github.com/Pobega/nextui-mupen64plus-rearmed-pak) | Pobega | Nintendo 64 (Mupen64Plus-ReARMed) GLES libretro pak for NextUI (tg5040 & h700) | NextUI | 0.1.0 | 2026-11-21 | GPL-2.0 (scripts) |
 | [NEC PC Engine SuperGrafx](https://github.com/tsolfan/beetle-supergrafx-libretro-nextui) | tsolfan | Standalone port of Mednafen PCE Fast to libretro. This one only emulates a SuperGrafx TG-16. | NextUI | v1.0.0 | 2026-11-05 | GPL-2.0 |
@@ -38,14 +38,14 @@ Emulator paks and cores.
 | [Playstation (Deadstation 1)](https://github.com/tyrannotorus/emulator-deadstation-1) | tyrannotorus | Deadstation - A PS1 emulator for Trimui Brick / Hammer | NextUI | 1.0.2 | 2026-12-09 | GPL-2.0 |
 | [PPSSPP](https://github.com/ben16w/minui-psp) | ben16w | A MinUI and NextUI Emu Pak for PSP, wrapping the standalone PPSSPP emulator. | NextUI, MinUI | 7.0.0 | 2026-11-25 | MIT (scripts) |
 | [PPSSPP for spruceOS](https://github.com/spruceUI/PPSSPP-spruce) | spruceUI | PPSSPP standalone builds for SpruceOS | spruce | beta-darkmoss3326-vulkan | 2026-11-14 | no licence |
-| [PSP (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable) | tyrannotorus | A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules | NextUI | 1.4.2 | 2026-12-15 | GPL-2.0 |
-| [Ruffle Handheld](https://github.com/SilverPsychoo/Ruffle-Handheld) | SilverPsychoo | Community Flash runtime integration for ARM64 Linux handhelds, with per-game controller profiles and compatibility tracking. | PortMaster | v6.0 | 2026-11-16 | MIT |
+| [PSP (Deadstation Portable)](https://github.com/tyrannotorus/emulator-deadstation-portable) | tyrannotorus | A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules | NextUI | 1.4.2 | 2026-12-20 | GPL-2.0 |
+| [Ruffle Handheld](https://github.com/SilverPsychoo/Ruffle-Handheld) | SilverPsychoo | Community Flash runtime integration for ARM64 Linux handhelds, with per-game controller profiles and compatibility tracking. | PortMaster, NextUI, muOS | v6.0 | 2026-11-16 | MIT |
 | [ruffle miyooflip](https://github.com/aweigit/ruffle-handheld) | aweigit | An Adobe Flash Player emulator based on Ruffle, specifically optimized SDL2 frontend for handheld devices (Trimui Brick, Miyoo Flip) and desktop Linux. | - | v1.0 | 2026-12-05 | Apache-2.0 |
 | [ScummVM Standalone](https://github.com/Helaas/nextui-scummvm-standalone-pak) | Helaas | Standalone ScummVM pak for NextUI (tg5040) — reproducible build of SCUMMVMSA.pak.zip | NextUI, MinUI | v1.0.2 | 2026-10-16 | MIT |
 | [Sega Saturn (Yabadabadoo)](https://github.com/elderica/yabadabadoo-nextui) | elderica | Yabadabadoo (Sega Saturn) pak for NextUI | NextUI | v0.4.0.2 | 2026-11-06 | no licence (scripts) |
 | [Supervision](https://github.com/evolver79/nextui-supervision-pak) | evolver79 | Watara Supervision emulator pak for NextUI (Potator core) | NextUI | v1.0.0 | 2026-11-13 | MIT (scripts) |
 | [TIC-80](https://github.com/amayer5125/nextui-tic-80-pak) | amayer5125 | A NextUI Pak for playing TIC-80 games via a Libretro core | NextUI | 0.5.0 | 2026-10-13 | MIT (scripts) |
-| [Tsugaru (FM TOWNS) handheld](https://github.com/Ca-h9j9n/Tsugaru-ARM64-Handheld) | Ca-h9j9n | Unofficial ARM64 handheld build of the Tsugaru FM TOWNS emulator with controller support and KNULLI integration. | PortMaster | v1.2 | 2026-11-08 | no licence |
+| [Tsugaru (FM TOWNS) handheld](https://github.com/Ca-h9j9n/Tsugaru-ARM64-Handheld) | Ca-h9j9n | Unofficial ARM64 handheld build of the Tsugaru FM TOWNS emulator with controller support and KNULLI integration. | KNULLI | v1.2 | 2026-11-08 | no licence |
 | [vector trimui](https://github.com/escoman/vector-trimui) | escoman |  | - | godot-8b8 | 2026-10-12 | no licence |
 | [Vectrex](https://github.com/evolver79/nextui-vectrex-pak) | evolver79 | Vectrex emulator pak for NextUI (vecx core built for NextUI) | NextUI | v1.0.0 | 2026-11-13 | MIT |
 | [WASM-4](https://github.com/amayer5125/nextui-wasm-4-pak) | amayer5125 | A NextUI Pak for playing WASM-4 games via a Libretro core | NextUI | 0.2.0 | 2026-10-13 | MIT (scripts) |
