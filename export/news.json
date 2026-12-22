@@ -19,6 +19,18 @@
  },
  {
   "date": "2026-12-22",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.3-brickfreeze.1"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.3-y3506usb.1"
+ },
+ {
+  "date": "2026-12-22",
   "id": "wakapod-nextui",
   "what": "release",
   "detail": "v0.1.8"
@@ -139,6 +151,12 @@
  },
  {
   "date": "2026-12-22",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261222032019"
+ },
+ {
+  "date": "2026-12-22",
   "id": "fez",
   "what": "release",
   "detail": "v0.12.6"
@@ -148,6 +166,12 @@
   "id": "fez",
   "what": "release",
   "detail": "v0.12.7"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "dreamcast-deadcast",
+  "what": "release",
+  "detail": "1.3.3"
  },
  {
   "date": "2026-12-22",
@@ -166,6 +190,12 @@
   "id": "d-trk",
   "what": "release",
   "detail": "v2.3.3"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "d-trk",
+  "what": "release",
+  "detail": "v2.4.0"
  },
  {
   "date": "2026-12-22",
@@ -1168,35 +1198,5 @@
   "id": "retroshelf",
   "what": "release",
   "detail": "v0.8.5"
- },
- {
-  "date": "2026-12-10",
-  "id": "retroshelf",
-  "what": "release",
-  "detail": "v0.8.6"
- },
- {
-  "date": "2026-12-10",
-  "id": "relay",
-  "what": "release",
-  "detail": "portable-021-alpha.39"
- },
- {
-  "date": "2026-12-10",
-  "id": "relay",
-  "what": "release",
-  "detail": "portable-021-alpha.42"
- },
- {
-  "date": "2026-12-10",
-  "id": "relay",
-  "what": "release",
-  "detail": "portable-021-alpha.43"
- },
- {
-  "date": "2026-12-10",
-  "id": "portmaster-new",
-  "what": "release",
-  "detail": "2026-12-08_0036"
  }
 ]

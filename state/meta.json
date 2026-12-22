@@ -384,7 +384,7 @@
   ],
   "checked": "2026-12-22",
   "description": "Preview releases of Bloom. Full release coming soon.",
-  "stars": 19,
+  "stars": 20,
   "created": "2026-12-06",
   "pushed": "2026-12-08",
   "fork": false,
@@ -3594,7 +3594,7 @@
    "2026-12-19_2234"
   ],
   "description": "New PortMaster repo",
-  "stars": 458,
+  "stars": 459,
   "created": "2023-12-10",
   "script_files": 1629,
   "binary_files": 2577,
@@ -4356,7 +4356,7 @@
   ],
   "checked": "2026-12-22",
   "description": "A free, relaxing pixel-art fishing game for PortMaster handhelds, made with LÖVE. Cast with real physics across five places, from an autumn lake to the Columbia River under Mt. Hood, and catch 42 fish that each fight their own way. Lures, bobbers, boats, trolling motors, weather, three save slots and a dog or cat for company.",
-  "stars": 17,
+  "stars": 18,
   "created": "2026-10-17",
   "pushed": "2026-10-31",
   "fork": false,
@@ -5268,7 +5268,7 @@
   "description": null,
   "stars": 0,
   "created": "2026-05-24",
-  "pushed": "2026-12-20",
+  "pushed": "2026-12-22",
   "fork": false,
   "readme_blob": "b7b2230bfc1f"
  },
@@ -7865,7 +7865,7 @@
    "v1.3.0"
   ],
   "description": "Enhanced OS for the TrimUI Smart Pro",
-  "stars": 1023,
+  "stars": 1024,
   "created": "2024-05-28",
   "script_files": 607,
   "binary_files": 416,
@@ -7992,7 +7992,7 @@
   ],
   "checked": "2026-12-22",
   "description": "Android music tracker inspired by M8 and LGPT",
-  "stars": 130,
+  "stars": 131,
   "created": "2025-12-12",
   "pushed": "2026-12-21",
   "fork": false,
@@ -8085,22 +8085,22 @@
   "readme_blob": "c6df8f6c21f0"
  },
  "https://github.com/deemonoise/D-TRK": {
-  "head": "982948e1a9590b9984d9249719b189d160ef8ab4",
-  "last_commit": "2026-12-21",
-  "files": 899,
+  "head": "976e59a14a99769b3f0264769aff2462c195d52e",
+  "last_commit": "2026-12-22",
+  "files": 903,
   "code_files": 764,
   "script_files": 14,
   "binary_files": 0,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "has_pak_dir": false,
-  "tagset": "7ecb15e2a78b",
+  "tagset": "a2c8699deb3b",
   "tags": [
-   "v2.2.4",
    "v2.3.0",
    "v2.3.1",
    "v2.3.2",
-   "v2.3.3"
+   "v2.3.3",
+   "v2.4.0"
   ],
   "tags_all": [
    "v1.0.0",
@@ -8116,15 +8116,16 @@
    "v2.3.0",
    "v2.3.1",
    "v2.3.2",
-   "v2.3.3"
+   "v2.3.3",
+   "v2.4.0"
   ],
   "checked": "2026-12-22",
   "description": "Tracker based on WT32-SC01 Plus and teensy 4.1",
   "stars": 32,
   "created": "2026-10-06",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-22",
   "fork": false,
-  "readme_blob": "ccbdb799275c"
+  "readme_blob": "8b9527467c7d"
  },
  "https://github.com/dennougorilla/nextui-favorite-toggle": {
   "head": "8d2a3d0e7a2c7a053ea79a8d256538fe7ec024e0",
@@ -8663,7 +8664,7 @@
    "v2.4.0"
   ],
   "description": "A fast, focused custom firmware for games, music and audiobooks on the TrimUI Brick, Brick Hammer and GKD Pixel 2.",
-  "stars": 63,
+  "stars": 64,
   "created": "2026-08-22",
   "script_files": 7,
   "binary_files": 0,
@@ -11113,7 +11114,7 @@
   ],
   "checked": "2026-12-22",
   "description": "FEZ: Personal Sound Computer: a forth programmable virtual analog synth engine",
-  "stars": 6,
+  "stars": 7,
   "created": "2026-11-25",
   "pushed": "2026-12-21",
   "fork": false,
@@ -13170,28 +13171,27 @@
   "readme_blob": "81549523a093"
  },
  "https://github.com/jukaLang/JukaHubV2": {
-  "head": "cdf4075cee2b4920f414efb3157cd5d7806e22db",
+  "head": "6a321d189b7e60393c96dbbcdb5ce955278cdd41",
   "last_commit": "2026-12-21",
-  "files": 3748,
-  "code_files": 3107,
+  "files": 3765,
+  "code_files": 3110,
   "license_file": "LICENSE",
   "license": "AGPL-3.0",
   "has_pak_dir": false,
   "tags": [
-   "JukaHub-20261222002114",
    "JukaHub-20261222002239",
    "JukaHub-20261222003750",
    "JukaHub-20261222003804",
-   "JukaHub-20261222012857"
+   "JukaHub-20261222012857",
+   "JukaHub-20261222032019"
   ],
   "description": "Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer",
   "stars": 16,
   "created": "2025-01-02",
   "script_files": 58,
   "binary_files": 8,
-  "tagset": "7b23700ad09a",
+  "tagset": "839550b9cbb2",
   "tags_all": [
-   "JukaHub-20261214210521",
    "JukaHub-20261214210648",
    "JukaHub-20261215021541",
    "JukaHub-20261215031321",
@@ -13250,7 +13250,8 @@
    "JukaHub-20261222002239",
    "JukaHub-20261222003750",
    "JukaHub-20261222003804",
-   "JukaHub-20261222012857"
+   "JukaHub-20261222012857",
+   "JukaHub-20261222032019"
   ],
   "checked": "2026-12-22",
   "pushed": "2026-12-22",
@@ -13511,7 +13512,7 @@
   "has_pak_dir": false,
   "tags": [],
   "description": "Knulli Documentation website",
-  "stars": 302,
+  "stars": 303,
   "created": "2024-04-07",
   "tagset": "da39a3ee5e6b",
   "tags_all": [],
@@ -13864,7 +13865,7 @@
   "has_pak_dir": false,
   "tags": [],
   "description": "Mainline Linux + U-Boot port for the TrimUI Smart Pro (Allwinner A133)",
-  "stars": 9,
+  "stars": 10,
   "created": "2026-09-07",
   "script_files": 74,
   "binary_files": 0,
@@ -14750,9 +14751,9 @@
   ],
   "checked": "2026-12-22",
   "description": "Web browser for handhelds and beyond, built on Servo. Runs on Miyoo, Anbernic and TrimUI handhelds, Kindle, Android and desktop",
-  "stars": 106,
+  "stars": 107,
   "created": "2025-09-05",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-22",
   "fork": false,
   "readme_blob": "9b282f6c1258"
  },
@@ -15486,9 +15487,9 @@
   "readme_blob": "4253ae02cf1f"
  },
  "https://github.com/nx-redux/nx-handheld": {
-  "head": "ddae6363b35d00b9966545399c2640793bc100d5",
+  "head": "11a0ce4e43e9377a854a9db9e217b93f7c8b13af",
   "last_commit": "2026-12-22",
-  "files": 3641,
+  "files": 3643,
   "code_files": 1806,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
@@ -15503,7 +15504,7 @@
   "description": "A fork of NextUI CFW for Trimui based handheld devices.",
   "stars": 144,
   "created": "2026-01-29",
-  "script_files": 449,
+  "script_files": 450,
   "binary_files": 11,
   "tagset": "288d6dc8b5a3",
   "tags_all": [
@@ -15915,7 +15916,7 @@
   "checked": "2026-12-22",
   "stars": 86,
   "created": "2026-08-09",
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-22",
   "fork": false,
   "readme_blob": "880b95530b95"
  },
@@ -16657,8 +16658,8 @@
   "readme_blob": "5b72e173e214"
  },
  "https://github.com/rommapp/grout": {
-  "head": "a01f68c986d3ae6487d701847082c6b32e751f01",
-  "last_commit": "2026-12-15",
+  "head": "6c991534341637cd878eb38f1d313aab6c394f86",
+  "last_commit": "2026-12-21",
   "files": 541,
   "code_files": 289,
   "license_file": "LICENSE",
@@ -16752,7 +16753,7 @@
    "v5.4.1.0"
   ],
   "checked": "2026-12-22",
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-22",
   "fork": false,
   "readme_blob": "6cd15da13a90"
  },
@@ -17802,20 +17803,20 @@
   "readme_blob": "e3c145eedb2f"
  },
  "https://github.com/tarikbc/ZyperOS": {
-  "head": "785542ee721fa72f3bbd2f9806c35097b3b30529",
-  "last_commit": "2026-12-21",
-  "files": 6191,
-  "code_files": 2229,
-  "script_files": 212,
+  "head": "bc40e0b8eb48859e7601a4f23b9a74a662c687be",
+  "last_commit": "2026-12-22",
+  "files": 6213,
+  "code_files": 2234,
+  "script_files": 213,
   "binary_files": 190,
   "license_file": "LICENSE",
   "license": "GPL-3.0",
   "has_pak_dir": false,
-  "tagset": "5c4032bb1a97",
+  "tagset": "bbad6c305da0",
   "tags": [
-   "test/v1.1.2-r36s-clones.1",
-   "test/v1.1.2-r36s-light-test.1",
    "test/v1.1.2-r46h-screen.1",
+   "test/v1.1.3-brickfreeze.1",
+   "test/v1.1.3-y3506usb.1",
    "cores-2026-11-11",
    "cores-2026-11-16"
   ],
@@ -17851,12 +17852,14 @@
    "test/v1.1.2-r36s-clones.1",
    "test/v1.1.2-r36s-light-test.1",
    "test/v1.1.2-r46h-screen.1",
+   "test/v1.1.3-brickfreeze.1",
+   "test/v1.1.3-y3506usb.1",
    "cores-2026-11-11",
    "cores-2026-11-16"
   ],
   "checked": "2026-12-22",
   "description": "A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
-  "stars": 117,
+  "stars": 119,
   "created": "2026-11-07",
   "pushed": "2026-12-22",
   "fork": false,
@@ -18178,7 +18181,7 @@
    "archive/pokedaisy-parity-9506907"
   ],
   "checked": "2026-12-22",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-22",
   "fork": true,
   "readme_blob": "230349454fc7"
  },
@@ -18970,15 +18973,15 @@
   "readme_blob": "66210ae5d612"
  },
  "https://github.com/tyrannotorus/emulator-dreamcast-deadcast": {
-  "head": "c0f04a729eb842e071566857eee00953583fdec2",
-  "last_commit": "2026-12-20",
+  "head": "c43a32476f0cdb7aa5ffea75309eb3fe44e0a266",
+  "last_commit": "2026-12-21",
   "files": 4211,
   "code_files": 2200,
   "license_file": "LICENSE",
   "license": "GPL-2.0",
   "pak": {
    "name": "DC-DEADCAST",
-   "version": "1.3.2",
+   "version": "1.3.3",
    "type": "EMU",
    "description": "A performance-focused Dreamcast emulator with recomp modules.",
    "author": "tyrannotorus",
@@ -18989,16 +18992,16 @@
   },
   "has_pak_dir": false,
   "tags": [
-   "1.2.7",
    "1.2.8",
    "1.3.0",
    "1.3.1",
-   "1.3.2"
+   "1.3.2",
+   "1.3.3"
   ],
   "description": "A performance-focused Dreamcast emulator with recomp support.",
   "script_files": 17,
   "binary_files": 159,
-  "tagset": "9e8b86bcd7f5",
+  "tagset": "bd82d879b6f2",
   "tags_all": [
    "1.1.0",
    "1.1.1",
@@ -19013,7 +19016,8 @@
    "1.2.8",
    "1.3.0",
    "1.3.1",
-   "1.3.2"
+   "1.3.2",
+   "1.3.3"
   ],
   "checked": "2026-12-22",
   "stars": 6,
