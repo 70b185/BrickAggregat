@@ -535,4 +535,110 @@ ignore:
 - url: https://www.youtube.com/watch?v=C-bD_nXHiDI
   reason: video of listed grosserd5 apps running on the Smart Pro
 - url: https://www.youtube.com/watch?v=NZCzJh_TfX8
-  reason: second video of FUNDUS, already a candidate
+  reason: second video of the listed FUNDUS
+- repo: https://github.com/Cfem/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/Jason3x/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/JustPoweredOn/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/Keyallumas/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/R-cYtek/ZyperOS_rus
+  reason: "Russian translation fork of the listed ZyperOS"
+- repo: https://github.com/Rhada84/ZyperOS-RGB10Max2
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/SFrost007/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/Snoweron/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/cauejs/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/cocaodev/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/cumasterns-cpu/ZyperOS
+  reason: "fork of the listed ZyperOS, only Korean font commits"
+- repo: https://github.com/foxp4v/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/joerow/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/moroboshi69/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/nbsimmons/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/silentsudin/ZyperOS
+  reason: "fork of the listed ZyperOS without changes of its own (2026-12-22)"
+- repo: https://github.com/JangYeongSil69420/gta-vice-city-trimui-smart-pro
+  reason: "port for the Smart Pro only"
+- repo: https://github.com/JimmySantaDev/JimmyOS
+  reason: "firmware for the Miyoo Flip"
+- repo: https://github.com/Multisoft1978/Sega-Saturn-port-Erings-v1.3.0
+  reason: "Smart Pro S only"
+- repo: https://github.com/NarcejaLmao/BrickOS
+  reason: "repository with a title only, no description or files to judge"
+- repo: https://github.com/Primitheus/trimui-smartpro-emu
+  reason: "Smart Pro emulator for development, not the Brick"
+- repo: https://github.com/RGOS-CFW/RGOS-CFW.github.io
+  reason: "names the Brick as unsupported"
+- repo: https://github.com/RhuanFelipe/Trimui-App-down-unistall
+  reason: "Smart Pro only"
+- repo: https://github.com/RhuanFelipe/tema-trimui
+  reason: "Smart Pro only"
+- repo: https://github.com/RhuanFelipe/trimui-skills
+  reason: "Smart Pro only"
+- repo: https://github.com/ednelsonsantos/Emumanager-Retroshelf
+  reason: "ROM library manager for Windows"
+- repo: https://github.com/enryutddxd/TGxTRIMUI
+  reason: "downloader for games and ports on the Smart Pro"
+- repo: https://github.com/etienne-laramee/send-to-retro-handheld
+  reason: "Windows script for other handhelds"
+- repo: https://github.com/flaviomartil/Dotcleaner-Multi-Software
+  reason: "fork of an ignored desktop tool"
+- repo: https://github.com/hagvalfar/PortalOS-Apps
+  reason: "app catalogue of the listed PortalOS"
+- repo: https://github.com/marcocot/sproutkit
+  reason: "spruceOS toolkit tested on the Smart Pro S only"
+- repo: https://github.com/mk-822/RetroGoForTrimuiModelS
+  reason: "TrimUI Model S"
+- repo: https://github.com/poplar0713/trimui-smart-pro-manager
+  reason: "Smart Pro only"
+- repo: https://github.com/rimoris/d2r-handheld
+  reason: "fork of the listed d2r-handheld"
+- repo: https://github.com/sheldoncooper8668/d2r-handheld
+  reason: "fork of the listed d2r-handheld"
+- repo: https://github.com/romwinter809201-lab/JukaHubV2
+  reason: "fork of the listed JukaHubV2"
+- repo: https://github.com/saidulislam/the-rose-of-alhamra
+  reason: "Smart Pro S only"
+- repo: https://github.com/sthbernabel847-tech/Foldlight-Brick
+  reason: "fork of the candidate RosiePenguin/Foldlight-Brick"
+- repo: https://github.com/weimingtom/onscripter-libretro_fork
+  reason: "general libretro core fork, work in progress"
+- repo: https://github.com/winxcy/gt4-trimui-smart-pro-s
+  reason: "Smart Pro S only"
+- repo: https://github.com/yangwu0411/WPE-Browser-for-Trimui-smart-pro-s
+  reason: "Smart Pro S only"
+- repo: https://github.com/pvaibhav/plorpOS
+  reason: "fork of the listed plorpOS with six commits of its own, 142 behind upstream and quiet since 2026-12-01"
+- url: https://jeremyetc.itch.io/lilt
+  reason: "general PortMaster app for 640x480 handhelds, no TrimUI device named"
+- url: https://jeremyetc.itch.io/momo
+  reason: "general PortMaster game for 640x480 handhelds, no TrimUI device named"
+- url: https://shortfuse-arcade.itch.io/lanternfm
+  reason: "general handheld app, names Miyoo and Anbernic only"
+- url: https://seldomstatic.itch.io/90s-cassette-rockbox
+  reason: "Rockbox themes for iPod and Anbernic, no TrimUI device named"
+- url: https://www.youtube.com/watch?v=uzhJik-txro
+  reason: "video of the listed PRESSURE"
+- url: https://www.youtube.com/watch?v=eyZ4O65cubg
+  reason: "video about using a Brick with an MPC, no app named"
+- url: https://www.youtube.com/watch?v=8LO7PMbIQiY
+  reason: "overview video of the listed grosserd5 apps"
+- url: https://www.youtube.com/watch?v=GH5xOjMjVWU
+  reason: "update video of the listed GLEIS"
+- url: https://www.youtube.com/watch?v=8MNtGdQMzmA
+  reason: "general video about music on the Brick Pro"
+- url: https://www.youtube.com/watch?v=pBsWE3WliYA
+  reason: "video of a stand and grip prototype, not software"
+- url: https://www.youtube.com/watch?v=YJFx6CfNPyc
+  reason: "video of Brickglide, part of the listed brickchord"

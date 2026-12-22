@@ -54,8 +54,8 @@ The workflow only touches generated files. It never edits `data/`.
      scope), or
    - put it in `data/candidates.yml` when the README does not settle it.
 5. `state/DRIFT.md`: keep the listed entries current. For every entry in both sections, read the project again
-   (README start as in step 4, the latest release notes for a repo; the download page for a `url:` entry) and compare
-   it with the whole entry: `name`, `note`, `category`, `runs_on`, `devices`, `repo`/`url`, `aliases`, `links`.
+   (the whole README, searched for every firmware and device name, not just its start; the latest release notes for
+   a repo; the download page for a `url:` entry) and compare it with the whole entry: `name`, `note`, `category`, `runs_on`, `devices`, `repo`/`url`, `aliases`, `links`.
    Fix what no longer matches, in our own words: a note that describes features the project dropped, misses the main
    thing it does now, names the wrong firmware or device, or says "coming soon" for something released. A project that
    was renamed keeps its `id` and gets the new `name` (old name in `aliases`). A project that stopped being about the

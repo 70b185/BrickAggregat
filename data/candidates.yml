@@ -2,35 +2,15 @@
 # Each: {repo, note, seen}. The update run looks at them again; move an entry to projects.yml or ignore.yml when clear.
 
 projects:
-- url: https://grosserd5.gumroad.com/l/pruefstand
-  name: PRUEFSTAND (grosserd5)
-  note: linked from every grosserd5 video; purpose not checked yet
-  seen: '2026-11-24'
-- url: https://www.youtube.com/watch?v=YJFx6CfNPyc
-  name: Brickglide (Michael Tietjen)
-  note: ambient chord machine; maybe part of the brickchord repo, not confirmed
-  seen: '2026-11-24'
-- url: https://www.youtube.com/watch?v=E_IcQmzGuyg
-  name: EMBER (BeatsOfThings)
-  note: hybrid synth for the Brick Pro, announced as coming soon
-  seen: '2026-11-24'
 - url: https://www.youtube.com/watch?v=9P8S9z7_Qrc
   name: Pocketron (dzaxy)
   note: music software announced for the Brick Pro, coming soon
-  seen: '2026-11-24'
-- repo: https://github.com/shawil71-ux/sub-lab-updates
-  name: SUB-LAB
-  note: release-only builds for the Brick; what SUB-LAB does is not said in the repo
   seen: '2026-11-24'
 - url: https://www.youtube.com/watch?v=PvyIAN2mgbg
   name: GrainForge (El Magico)
   note: granular sampler El Magico built for the Brick on KNULLI; a different project from GrainBrick (ETRNLIAM); no download page found
     yet
   seen: '2026-11-24'
-- repo: https://github.com/pvaibhav/plorpOS
-  name: plorpOS (pvaibhav)
-  note: fork of thwonp/plorpOS with commits of its own, last 2026-11-16; unclear whether it is released separately
-  seen: '2026-12-01'
 - url: https://www.youtube.com/watch?v=IVi8i68XjG4
   name: ChordBrick test (Rack and Wave)
   note: video description not read yet
@@ -52,22 +32,6 @@ projects:
   name: Beat making on the Brick Pro (Ave Mcree)
   note: video description not read yet; possibly Pocket Rocket
   seen: '2026-12-04'
-- repo: https://github.com/yangwu0411/BrickRead
-  name: BrickRead (yangwu0411)
-  note: empty repository so far, described as an EPUB/TXT/Markdown reader for TrimUI Linux handhelds; list once files are pushed
-  seen: '2026-12-05'
-- repo: https://github.com/mandresve/EndlessSky-ARM-Port
-  name: Endless Sky port (PortMaster)
-  note: in development, not released yet; developed on the Brick Pro
-  seen: '2026-12-07'
-- repo: https://github.com/luka-sj/slot-brick
-  name: slot-brick fork (luka-sj)
-  note: fork described as a Brick build of slot; its README is still the Anbernic upstream one
-  seen: '2026-12-07'
-- url: https://www.youtube.com/watch?v=XmTuaAnMggw
-  name: 'FUNDUS: 12 retro synths (grosserd)'
-  note: video description not read yet; Gumroad link in the title data
-  seen: '2026-12-07'
 - url: https://www.youtube.com/watch?v=m8Icmwhtj9k
   name: 'Ambient Drone #001 (jksn)'
   note: video description not read yet
@@ -88,11 +52,43 @@ projects:
   name: this game is my synth (sporemesh)
   note: probably the same app as HOP; video page not readable from the review session
   seen: '2026-12-11'
-- url: https://www.youtube.com/watch?v=nBevDzzh2Xc
-  name: ZENTRALE (grosserd)
-  note: updater for music apps by grosserd; download page not checked, video page not readable from the review session
-  seen: '2026-12-11'
-- url: https://www.youtube.com/watch?v=GUNLCl05b5o
-  name: GLEIS (grosserd)
-  note: groovebox, slicer and looper chain on one handheld; download page not checked, video page not readable from the review session
-  seen: '2026-12-11'
+- repo: https://github.com/RosiePenguin/Foldlight-Brick
+  name: "Foldlight"
+  note: "3D box-pushing puzzle for the Brick Pro stock OS; early version, build not yet tried on the device"
+  seen: '2026-12-22'
+- repo: https://github.com/audiodestrukt/freedj-3000
+  name: "OpenDeck (FreeDJ-3000)"
+  note: "DJ player with Pro DJ Link; the README gives Brick measurements, but there is no Brick package or instructions"
+  seen: '2026-12-22'
+- repo: https://github.com/gonecase/trimui-brick-music-composer
+  name: "Brick Minizart"
+  note: "music sketching apps planned for NextUI on the Brick; runs on the desktop only so far"
+  seen: '2026-12-22'
+- repo: https://github.com/yazzang-homelab/yeoul
+  name: "Yeoul"
+  note: "groovebox for the Brick with an M-VAVE FM-1 as keyboard; browser demo only, no device download yet"
+  seen: '2026-12-22'
+- repo: https://github.com/honkbadonk/BrickDial
+  name: "BrickDial"
+  note: "offline preview of the interface only"
+  seen: '2026-12-22'
+- repo: https://github.com/hiepnm93/tg4070-rocknix
+  name: "ROCKNIX on the Brick Hammer Pro U"
+  note: "install notes for the TG4070, a different Qualcomm-based model; list once the index covers that device"
+  seen: '2026-12-22'
+- repo: https://github.com/nvcuong1312/Brawlhalla-Portmaster
+  name: "Brawlhalla (PortMaster)"
+  note: "unfinished, stops while loading on the Brick"
+  seen: '2026-12-22'
+- repo: https://github.com/JuggyMcNutty/port-ex-machina
+  name: "Port Ex Machina"
+  note: "Deus Ex port; plays on the Smart Pro, only starts and draws on the Brick so far"
+  seen: '2026-12-22'
+- url: https://www.youtube.com/watch?v=nJXeQGL929U
+  name: "Live video synth from 90s cable TV (Kevin Aaronson)"
+  note: "video page not readable from the review session"
+  seen: '2026-12-22'
+- url: https://www.youtube.com/watch?v=tov0mzUVMV4
+  name: "MY-DAW 1.7 (David Amo)"
+  note: "music studio for Miyoo, Anbernic and TrimUI handhelds; download page not found, video page not readable from the review session"
+  seen: '2026-12-22'

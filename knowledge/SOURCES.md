@@ -54,3 +54,4 @@ Keys used in the knowledge pages. Dates are when we read them.
 | `{stellarfishery}` | [everlastingfarewell/StellarFishery: docs/brick.md](https://github.com/everlastingfarewell/StellarFishery/blob/HEAD/docs/brick.md) | 2026-12-03 |
 | `{m8-headless-trimui}` | [oskar-szulc/m8-headless-trimui: README](https://github.com/oskar-szulc/m8-headless-trimui) | 2026-12-05 |
 | `{xinced}` | [kaitopenguin/xinced: README](https://github.com/kaitopenguin/xinced) | 2026-12-07 |
+| `{brickpro-skill}` | [mongtong/trimui-brick-pro-skill: SKILL.md](https://github.com/mongtong/trimui-brick-pro-skill/blob/main/skills/trimui-brick-pro-dev/SKILL.md) | 2026-12-22 |

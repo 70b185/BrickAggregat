@@ -2,12 +2,13 @@
 
 Themes, overlays, shaders, fonts, LEDs.
 
-22 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+24 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Aesthetic Spruce](https://github.com/CatalyticArkun/aesthetic-spruce) | CatalyticArkun | On-device theme creator for spruceOS handhelds. Pick colours, gradient, font and layout on the device and it writes a ready-to-use PyUI theme. Unofficial port of Aesthetic by Jonathan Avila, not affiliated with either project. | spruce | nightly-20261109-109284e | 2026-11-08 | MIT |
 | [authentic shaders](https://github.com/pvaibhav/authentic-shaders) | pvaibhav | Authentic reflective-LCD shaders and bezel overlays for Game Boy, GBC and GBA on NextUI | NextUI | v1.0.0 | 2026-11-02 | GPL-3.0 |
+| [Bitline](https://github.com/vogaldo/Bitline) | vogaldo | Black pixel-art theme for KNULLI made for the Brick's 1024x768 screen. | KNULLI | v1.3.1 | 2026-12-16 | MIT (no source) |
 | [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions. | muOS | v1.3.0 | 2026-12-22 | MIT |
 | [nextui community overlays](https://github.com/LoveRetro/nextui-community-overlays) | LoveRetro | A collection of community-created overlays for various emulators. | NextUI | - | 2026-11-22 | no licence (no source) |
 | [NT Theme](https://github.com/nhuthangl24/NT-Theme) | nhuthangl24 | NT Theme Store & Custom Themes for TrimUI Brick Pro (Stock OS) | Stock OS | v1.3.4 | 2026-12-06 | no licence (no source) |
@@ -15,6 +16,7 @@ Themes, overlays, shaders, fonts, LEDs.
 | [PyUI Themes](https://github.com/spruceUI/PyUI-Themes) | spruceUI | A collection of community-authored themes compatible with PyUI-based OSes | spruce | 1 | 2026-12-09 | no licence |
 | [Status LED](https://github.com/apommel/nextui-status-led-pak) | apommel | NextUI Pak to control a device status LED (currently Miyoo Flip only) | NextUI | v1.0.0 | 2026-10-24 | MIT |
 | [StockMix better APP icons](https://github.com/djaysan/StockMix-better-APP-icons) | djaysan | App icons that fits better with the dark thems of StockMix for the Trimui Brick | CrossMix, Stock OS | v1.0.8 | 2026-12-18 | no licence (no source) |
+| [TrimUI Cover Studio](https://github.com/Bigfjsh/trimui-cover-studio) | Bigfjsh | Browser tool that turns a picture into port covers and app icons sized for the Brick Pro stock OS; works offline. | Stock OS | - | 2026-12-17 | no licence |
 | [Aesthetics](https://github.com/redria7/nextui-aesthetics) | redria7 | Download, apply, clear, and export NextUI aesthetic components (themes!) | NextUI | v1.1.0 | 2025-11-03 | MIT |
 | [Bling](https://github.com/ericreinsmidt/nextui-bling) | ericreinsmidt | Theme manager for NextUI on TrimUI handhelds | NextUI | v0.1.0 | 2026-06-19 | MIT |
 | [es theme xmb psp](https://github.com/barretstorck/es-theme-xmb-psp) | barretstorck | A PSP XMB-style theme for batocera-emulationstation, built and tuned for Knulli on the TrimUI Brick. Twelve PSP-month colorsets, an animated XMB wave, three gamelist styles and five tuned aspect ratios. | KNULLI | - | 2026-09-12 | other |

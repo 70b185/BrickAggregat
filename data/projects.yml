@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-11'
+checked: '2026-12-22'
 projects:
 - id: bricktodap
   name: BrickToDAP
@@ -96,9 +96,11 @@ projects:
   devices:
   - brick
   - brick-pro
+  - smart-pro
   note: Listening sampler that turns incoming sound (mic, USB audio or files) into playable pads, with a pattern grid, send
     effects, MIDI in and clock. KNULLI on the Brick and Brick Pro. Gumroad download, no public source.
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/ernte-smartpro
     video: https://www.youtube.com/watch?v=Ei_p5zmD9jY
   added: '2026-12-05'
 - id: wakapod-nextui
@@ -2083,8 +2085,9 @@ projects:
   repo: https://github.com/sydilaxe/Brickio-dev
   devices:
   - brick
-  note: 'Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex,
-    hot-plug.'
+  - brick-hammer
+  - brick-pro
+  note: "Shared C library for USB audio, MIDI and sync in the sydilaxe apps on muOS: direct ALSA access, real-time threads, full duplex, hot-plug. NextUI support is new and not yet run on a Brick."
   added: '2026-11-24'
 - id: trimui-brick-resources
   name: TrimUI Brick resources (audio apps)
@@ -2800,6 +2803,7 @@ projects:
   - brick
   - smart-pro
   added: '2026-11-24'
+  hidden: true  # repository gone since 2026-12-01 (checked 2026-12-22)
 - id: nextui-web-dashboard
   name: nextui web dashboard
   author: aaronhoogstraten
@@ -5184,9 +5188,12 @@ projects:
   devices:
   - brick
   - brick-pro
+  - smart-pro
   note: 'Groovebox for the Brick and Brick Pro on KNULLI: 16 tracks for sound or MIDI with three module slots each, song
     timeline, piano roll, automation, mixer, master effects and MIDI clock out. Gumroad download, no public source.'
   added: '2026-11-24'
+  links:
+    Smart Pro edition: https://shop.grosserd.com/l/mimmlmomml-smartpro
 - id: spur
   name: SPUR
   author: grosserd5
@@ -5197,10 +5204,12 @@ projects:
   devices:
   - brick-pro
   - brick
+  - smart-pro
   note: 'Step sequencer and groovebox for the Brick and Brick Pro on KNULLI: up to 32 lanes, built-in sound engine or MIDI
     over USB, Bluetooth and Wi-Fi. Gumroad download, no public source.'
   added: '2026-11-24'
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/spur-smartpro
     video: https://www.youtube.com/watch?v=Mm7ulI-3JFI
 - id: 4trkmini
   name: 4TRKmini
@@ -5293,9 +5302,11 @@ projects:
   devices:
   - brick
   - brick-pro
+  - smart-pro
   note: 'Multi-effects unit for the Brick and Brick Pro on KNULLI: 47 effects in up to four chains, looper, setlists, impulse
     responses, MIDI clock and USB audio interfaces. Gumroad download, no public source.'
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/kette-smartpro
     video: https://www.youtube.com/watch?v=8APqtgTQMBA
   added: '2026-11-24'
 - id: schleife
@@ -5308,9 +5319,11 @@ projects:
   devices:
   - brick
   - brick-pro
+  - smart-pro
   note: 'Live looper for the Brick and Brick Pro on KNULLI: six tracks with four clip slots each, overdub, performance effects,
     MIDI and USB audio interfaces. Gumroad download, no public source.'
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/schleife-smartpro
     video: https://www.youtube.com/watch?v=-ahVANTZxRo
   added: '2026-11-24'
 - id: rekorder
@@ -5323,9 +5336,11 @@ projects:
   devices:
   - brick
   - brick-pro
+  - smart-pro
   note: 'Gesture sampler for the Brick and Brick Pro on KNULLI: plays the waveform in eight modes with send effects, gesture
     recording and MIDI. Gumroad download, no public source.'
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/rekorder-smartpro
     video: https://www.youtube.com/watch?v=R5Cdyc0ROfE
   added: '2026-11-24'
 - id: tracker-grosserd
@@ -5338,9 +5353,11 @@ projects:
   devices:
   - brick
   - brick-pro
+  - smart-pro
   note: 'Eight-track pocket tracker for the Brick and Brick Pro on KNULLI: sampler, synth, FM, drum and MIDI instruments,
     send effects, live mode, MIDI clock and WAV stems. Gumroad download, no public source.'
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/tracker-smartpro
     video: https://www.youtube.com/watch?v=vnLPPlKrh8A
   added: '2026-11-24'
 - id: stellwerk
@@ -5353,9 +5370,11 @@ projects:
   devices:
   - brick
   - brick-pro
+  - smart-pro
   note: 'MIDI hub for the Brick and Brick Pro on KNULLI: routing matrix, filters, arpeggiator and clock across USB, Bluetooth
     and Wi-Fi, with analog clock out. Gumroad download, no public source.'
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/stellwerk-smartpro
     video: https://www.youtube.com/watch?v=sSwOmbcx7Hc
   added: '2026-11-24'
 - id: lightbrick
@@ -5469,6 +5488,7 @@ projects:
   - brick-pro
   - smart-pro
   added: '2026-11-24'
+  note: "Fast system for 13 handhelds from one project, including the Brick, Brick Pro and Smart Pro: box art, saves synced between devices, PortMaster ports, music, audiobooks and video."
 - id: tubehero
   name: TubeHero
   author: CreatonDevelopment
@@ -5609,6 +5629,7 @@ projects:
   devices:
   - brick
   added: '2026-11-24'
+  hidden: true  # repository and account gone since 2026-12-01 (checked 2026-12-22)
 - id: pt-skywalker541
   name: PT SkyWalker541 shader
   author: SkyWalker541
@@ -6341,10 +6362,12 @@ projects:
   devices:
   - brick-pro
   - brick
+  - smart-pro
   note: Drum slicer that cuts a loop, the microphone or a file into steps played like a sequencer, up to four tracks.
     KNULLI on the Brick Pro (stick-free mode for the Brick); MIDI in, clock and Bluetooth MIDI, USB audio input.
     Gumroad download, no public source.
   links:
+    Smart Pro edition: https://shop.grosserd.com/l/axt-smartpro
     video: https://www.youtube.com/watch?v=qo2vE4zVqds
   added: '2026-12-03'
 - id: nx-handheld-cn
@@ -6678,6 +6701,7 @@ projects:
   note: Two NextUI paks in Rust, an iOS-style home screen and a Navidrome/Subsonic player that keeps playing in the background.
     A separate project from the GammaOS SaranPod launcher.
   added: '2026-12-11'
+  hidden: true  # repository gone since 2026-12-22; the author now works on Saran OS (saran-os)
 - id: modul
   name: MODUL
   author: TRIGG-R
@@ -6716,3 +6740,826 @@ projects:
   note: Single-deck DJ player for the Brick Pro on KNULLI with hot cues, loops, tap tempo and Master Tempo time-stretching;
     early milestone, no automatic BPM detection yet.
   added: '2026-12-11'
+- id: draconsynth
+  name: "DraconSynth"
+  author: kilon
+  category: music-make
+  repo: https://github.com/kilon/draconsynth
+  runs_on:
+  - portmaster
+  devices:
+  - brick
+  note: "16-track tracker with a modular synthesizer (layered instruments, wavetables, modulation matrix), played entirely with the Brick's buttons. PortMaster package; also for Linux and Windows. A companion app samples hardware synths and sends the result to the Brick over Wi-Fi."
+  added: '2026-12-22'
+- id: orca-smartpro
+  name: "Orca for the Smart Pro"
+  author: nullband
+  category: music-make
+  repo: https://github.com/nullband/Orca-SmartPro
+  runs_on:
+  - knulli
+  devices:
+  - smart-pro
+  note: "The Orca grid sequencer in C++ with a built-in 16-channel synth and sampler. Made and tried on the Smart Pro with KNULLI only; the author offers no support."
+  added: '2026-12-22'
+- id: lamina-smartpro
+  name: "Lamina for the Smart Pro"
+  author: nullband
+  category: music-make
+  repo: https://github.com/nullband/Lamina-SmartPro
+  runs_on:
+  - knulli
+  devices:
+  - smart-pro
+  note: "Path sequencer: pulses travel along lines drawn on stacked dot grids and play the notes they pass; built-in 16-channel synth. Made and tried on the Smart Pro with KNULLI only; the author offers no support."
+  added: '2026-12-22'
+- id: tumblefly
+  name: "Tumblefly"
+  author: dominusbelial
+  category: music-make
+  repo: https://github.com/dominusbelial/Tumblefly
+  runs_on:
+  - stock
+  - portmaster
+  - nextui
+  devices:
+  - brick-pro
+  - brick
+  note: "Eight-track synthesizer and tracker with 20 engines, 18 generators that write or vary parts, sampling, MIDI in/out with clock, and WAV and stem export. Packages for the stock OS, PortMaster and NextUI; the last two are marked experimental."
+  added: '2026-12-22'
+- id: norns-handheld
+  name: "norns handheld"
+  author: seajaysec
+  category: music-make
+  repo: https://github.com/seajaysec/norns-handheld
+  runs_on:
+  - nextui
+  - portmaster
+  devices:
+  - brick-pro
+  - brick
+  note: "Runs the monome norns environment and its script library on handhelds. NextUI pak for the Brick and Brick Pro (tested on the Brick Pro only), PortMaster build for Anbernic. Pre-release."
+  added: '2026-12-22'
+- id: br34kspam
+  name: "BR34KSPAM"
+  author: cybrcafe
+  category: music-make
+  repo: https://github.com/cybrcafe/br34kspam
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  note: "Two-lane sampler and break slicer with a sequencer and an 8-bit synth for the Brick Pro on NextUI. Plays melodies from MIDI files; songs can be packed and moved between cards. Releases only, no source in the repo."
+  added: '2026-12-22'
+- id: twill-move
+  name: "Twill Move"
+  author: plasticore
+  category: music-make
+  repo: https://github.com/plasticore/TwillMove
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  note: "Groovebox fork of Twill Studio with a session view, 26 synth engines, five sampler modes with tempo warp and four macros on the Brick Pro's sticks. NextUI pak."
+  added: '2026-12-22'
+- id: ether
+  name: "ETHER"
+  author: waxfangs
+  category: music-make
+  repo: https://github.com/waxfangs/ether
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Turns the surroundings into a drone: nearby Wi-Fi networks become voices by signal strength and channel, Bluetooth devices ring as chimes. It only listens and stores nothing about devices. Brick Pro stock OS."
+  added: '2026-12-22'
+- id: petri
+  name: "Petri"
+  author: alex-boulanger
+  category: music-make
+  repo: https://github.com/alex-boulanger/petri
+  runs_on:
+  - nextui
+  devices:
+  - brick
+  note: "Generative grid instrument: pulses travel between placed blocks and trigger four tracks with five sound engines, echo and reverb. Beta for NextUI, tested on the Brick only."
+  added: '2026-12-22'
+- id: fm1-cartrack
+  name: "CartRack"
+  author: aTanguay
+  category: music-make
+  repo: https://github.com/aTanguay/FM1_CartRack
+  runs_on:
+  - knulli
+  devices:
+  - brick-pro
+  note: "Firmware library for the M-VAVE FM-1 synth: browse a catalogue, keep versions, and install, back up and restore over USB. Contains no firmware. Public alpha for the Brick Pro on KNULLI."
+  added: '2026-12-22'
+- id: brick-fm
+  name: "Brick FM"
+  author: RayceTV
+  category: music-make
+  url: https://raycetv.itch.io/brick-fm
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  note: "Backs up and flashes the M-VAVE FM-1 synth over USB from a Brick or Brick Pro on KNULLI, with an online firmware catalogue over Wi-Fi. itch.io download, no public source."
+  added: '2026-12-22'
+- id: alice-field
+  name: "ALICE FIELD"
+  author: normative666
+  category: music-make
+  repo: https://github.com/normative666/ALICE-FIELD
+  runs_on: []
+  devices:
+  - brick-pro
+  note: "Synthesizer played with both sticks of the Brick Pro: 14 performance modes, about 1,500 sounds, sampler and drum engine, gesture and MIDI capture. The ALICE LINK companion sends wireless MIDI to a Mac or Windows DAW. Installs into the Apps folder; no source in the repo."
+  links:
+    itch.io: https://normative.itch.io/alice-field
+  added: '2026-12-22'
+- id: pressure
+  name: "PRESSURE"
+  author: avemcree-byte
+  category: music-make
+  repo: https://github.com/avemcree-byte/PRESSURE
+  runs_on:
+  - knulli
+  devices:
+  - brick-pro
+  note: "Sampling drum workstation with 16 pads, eight tracks, song mode, built-in synths, chopping, time stretch and a looper. KNULLI on the Brick Pro and Anbernic RG40XX H; projects move to and from the Windows version."
+  links:
+    website: https://6teenlevels.com/pages/pressure
+  added: '2026-12-22'
+- id: sk3tch
+  name: "SK3TCH"
+  author: vedsgim
+  category: music-make
+  repo: https://github.com/vedsgim/SK3TCH
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: "Sample-based pocket beat maker for the Brick on KNULLI; records from the microphone or a USB audio interface. Releases only, no source in the repo."
+  added: '2026-12-22'
+- id: fm1-emu-brick
+  name: "FM-1 on the Brick (fm1-emu fork)"
+  author: noerdk
+  category: music-make
+  repo: https://github.com/noerdk/fm1-emu
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  note: "Runs M-VAVE FM-1 synth firmwares in real time on the Brick and Brick Pro under KNULLI by translating their code to ARM64, with the FM-1 screen and panel mapped to the handheld. You bring the firmware files."
+  added: '2026-12-22'
+- id: polybrik-knulli
+  name: "PolyBrik for KNULLI"
+  author: KhasMek
+  category: music-make
+  repo: https://github.com/KhasMek/polybrik-KNULLI
+  runs_on:
+  - knulli
+  - nextui
+  devices:
+  - brick
+  - brick-pro
+  note: "Fork of PolyBrik (Polyend Tracker Community Edition) that adds a KNULLI build, tested on the plain Brick. No MIDI, USB audio or audio input."
+  added: '2026-12-22'
+- id: brickbeat
+  name: "BrickBeat"
+  author: Bigfjsh
+  category: music-make
+  repo: https://github.com/Bigfjsh/BrickBeat_Metronome_TRIMUI_Brick_Pro
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Metronome for the Brick Pro stock OS: 30 to 300 BPM, subdivisions, accents per beat, practice timer with vibration. Releases only, no source in the repo."
+  added: '2026-12-22'
+- id: brickmemo
+  name: "BrickMemo"
+  author: honkbadonk
+  category: music-make
+  repo: https://github.com/honkbadonk/BrickMemo
+  runs_on:
+  - knulli
+  devices:
+  - brick-pro
+  note: "Voice recorder that writes WAV files, with a desktop exporter that also collects GrainBrick and BrickSlicer recordings. Experimental KNULLI port for the Brick Pro; microphone capture not yet tested on the device."
+  added: '2026-12-22'
+- id: sub-lab
+  name: "SUB-LAB"
+  author: shawil71-ux
+  category: music-make
+  repo: https://github.com/shawil71-ux/sub-lab-updates
+  runs_on:
+  - stock
+  devices:
+  - brick
+  note: "Music app with projects, synth presets and a sample library for the stock OS, also for the Steam Deck; updates itself over Wi-Fi. Recording and radio do not work on the Brick yet. Builds only, no source in the repo."
+  added: '2026-12-22'
+- id: ember-brick
+  name: "EMBER Brick"
+  author: Beatsofthings
+  category: music-make
+  url: https://mpctoolkit.com/downloads/ember-brick-free-synth-groovebox-for-trimui-brick-pro/
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Synth, sampler and groovebox for the Brick Pro stock OS: three synth tracks (analog, FM, wavetable, granular), eight drum parts, piano roll, song mode, USB MIDI keyboard input and MIDI import/export. Free download, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=E_IcQmzGuyg
+  added: '2026-12-22'
+- id: fundus
+  name: "FUNDUS"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/fundus
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Twelve emulated retro synths with 720 presets, layering of up to four at once, effects chain and WAV/MP3 recording. USB and Bluetooth MIDI in, USB audio. KNULLI, paid, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=XmTuaAnMggw
+    Smart Pro edition: https://shop.grosserd.com/l/fundus-smartpro
+  added: '2026-12-22'
+- id: gleis
+  name: "GLEIS"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/gleis
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Host that runs several grosserd apps at once and routes audio and MIDI between them, with mixer, MIDI tools, audio input and stem recording. Needs at least one compatible app. KNULLI, paid, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=GUNLCl05b5o
+    Smart Pro edition: https://shop.grosserd.com/l/gleis-smartpro
+  added: '2026-12-22'
+- id: viktor
+  name: "VIKTOR"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/viktor
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "MIDI step sequencer in which a matrix of chances picks the next step; four pages, 16 patterns, song mode, built-in drum kit. USB and Bluetooth MIDI with clock in and out. KNULLI, paid, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=B1ZKxSRkZjE
+    Smart Pro edition: https://shop.grosserd.com/l/viktor-smartpro
+  added: '2026-12-22'
+- id: griff
+  name: "GRIFF"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/griff
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Chord machine that turns single notes into voiced or strummed chords and sends them over MIDI, with chord memories, progression recorder and arpeggiator. KNULLI, paid, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=KcARnFkdXms
+    Smart Pro edition: https://shop.grosserd.com/l/griff-smartpro
+  added: '2026-12-22'
+- id: wirbel
+  name: "WIRBEL"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/wirbel
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Step arpeggiator on a grid with chords, chance and ratchets; makes no sound itself and sends MIDI over USB or Bluetooth. KNULLI, paid, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=KcARnFkdXms
+    Smart Pro edition: https://shop.grosserd.com/l/wirbel-smartpro
+  added: '2026-12-22'
+- id: motiv
+  name: "MOTIV"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/motiv
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "MIDI phrase player with 16 slots started from the buttons or a keyboard, quantized launch, piano roll and .mid import/export. Makes no sound itself. KNULLI, paid, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=KcARnFkdXms
+    Smart Pro edition: https://shop.grosserd.com/l/motiv-smartpro
+  added: '2026-12-22'
+- id: studio-grosserd
+  name: "STUDIO"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/studio
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "16-track recorder and mixer: up to eight tracks at once as 24-bit WAV from the microphone or a USB audio interface, MIDI tracks, inserts, sends, automation, mixdown and stems. KNULLI, paid, no public source."
+  links:
+    Smart Pro edition: https://shop.grosserd.com/l/studio-smartpro
+  added: '2026-12-22'
+- id: pd-host
+  name: "PD-Host"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/pdhost
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Plays Pure Data patches, including many made for the Organelle, with parameters on sticks, buttons and MIDI; a USB audio interface provides the input. No patches included. KNULLI, paid, no public source."
+  links:
+    Smart Pro edition: https://shop.grosserd.com/l/pdhost-smartpro
+  added: '2026-12-22'
+- id: zentrale
+  name: "ZENTRALE"
+  author: grosserd5
+  category: app
+  url: https://shop.grosserd.com/l/zentrale
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Free hub that installs and updates the grosserd music apps over Wi-Fi. KNULLI."
+  links:
+    video: https://www.youtube.com/watch?v=nBevDzzh2Xc
+    Smart Pro edition: https://shop.grosserd.com/l/zentrale-smartpro
+  added: '2026-12-22'
+- id: pruefstand
+  name: "PRÜFSTAND"
+  author: grosserd5
+  category: app
+  url: https://grosserd5.gumroad.com/l/pruefstand
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Free three-minute test that shows whether a KNULLI handheld can run the grosserd music apps (display, audio, CPU, input, MIDI, network) and writes a log. The Brick and Brick Pro are the reference devices."
+  links:
+    Smart Pro edition: https://shop.grosserd.com/l/pruefstand-smartpro
+  added: '2026-12-22'
+- id: komplize
+  name: "KOMPLIZE"
+  author: grosserd5
+  category: app
+  url: https://shop.grosserd.com/l/komplize
+  runs_on: []
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Free Android app that acts as remote, mixer and keyboard for the grosserd music apps on the handheld, over Wi-Fi or the GLEIS hotspot."
+  links:
+    video: https://www.youtube.com/watch?v=nYZSQh2GIUg
+  added: '2026-12-22'
+- id: brickplayer
+  name: "BrickPlayer"
+  author: briwil
+  category: music-play
+  repo: https://github.com/briwil/brickplayer
+  runs_on:
+  - knulli
+  devices:
+  - brick-hammer
+  note: "FLAC player for the Brick Hammer on KNULLI with record and cassette screens, playlists and controls that work with the screen off."
+  added: '2026-12-22'
+- id: cassette-brick
+  name: "Cassette Brick"
+  author: Bigfjsh
+  category: music-play
+  repo: https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Cassette-style music player for the Brick Pro stock OS that also works as a Bluetooth receiver. Releases only, no source in the repo."
+  added: '2026-12-22'
+- id: xyzpod
+  name: "XYZPod"
+  author: yangwu0411
+  category: music-play
+  repo: https://github.com/yangwu0411/XYZPod
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Unofficial player for public podcasts from the Chinese service Xiaoyuzhou, with 102 preset channels and OPML import. Stock OS on the Brick Pro and Smart Pro S; needs a connection."
+  added: '2026-12-22'
+- id: saran-os
+  name: "Saran OS"
+  author: SirSharanChakradhar
+  category: os
+  repo: https://github.com/SirSharanChakradhar/saran-os
+  devices:
+  - brick
+  note: "Home screen, music player, control centre and everyday apps in Rust that start on top of the Brick's stock firmware from internal memory; removable. By the author of SaranPod."
+  added: '2026-12-22'
+- id: cobbui
+  name: "COBBui"
+  author: SapphoPaige
+  category: os
+  repo: https://github.com/SapphoPaige/COBBui
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Fork of ZyperOS with its own CRT shader, colour-accurate Game Boy Color and Advance modes and Nintendo DS controls. One system for 13 handhelds including the Brick, Brick Pro and Smart Pro."
+  added: '2026-12-22'
+- id: gizlet-os
+  name: "Gizlet OS"
+  author: gizlet
+  category: os
+  repo: https://github.com/gizlet/os
+  devices:
+  - brick-pro
+  note: "Debian-based system with a current mainline kernel for several ARM handheld families including the Brick Pro: game launcher, app store, Flutter apps, PipeWire audio."
+  added: '2026-12-22'
+- id: portalos
+  name: "PortalOS"
+  author: hagvalfar
+  category: os
+  repo: https://github.com/hagvalfar/PortalOS
+  devices:
+  - brick
+  - smart-pro
+  note: "Replaces the stock menu on the Brick, Smart Pro and Smart Pro S with a native console-style interface, music player and store; the Brick uses the PortalRetro layout."
+  added: '2026-12-22'
+- id: brickby
+  name: "Brickby"
+  author: MrTurcotte
+  category: os
+  repo: https://github.com/MrTurcotte/Brickby
+  devices:
+  - brick
+  note: "Small gaming system for the Brick descended from ChaOS and TortOS, with a read-only system image, signed A/B updates and automatic recovery. Also plays music and audiobooks."
+  links:
+    downloads: https://github.com/MrTurcotte/brickby-releases
+  added: '2026-12-22'
+- id: yasumuos
+  name: "yasumuOS"
+  author: t0mg
+  category: os
+  repo: https://github.com/t0mg/yasumuOS
+  runs_on:
+  - muos
+  devices:
+  - brick
+  - smart-pro
+  note: "Minimal launcher with parental controls (play time limits, web portal) for muOS. Names the Brick and Smart Pro as supported; tested on an Anbernic RG35XXSP."
+  added: '2026-12-22'
+- id: nxt-retro-launcher
+  name: "NXT Retro Launcher"
+  author: SpringThong
+  category: os
+  repo: https://github.com/SpringThong/NXT-Retro-Launcher
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Replacement launcher for the stock OS of the Brick Pro and Smart Pro S. Releases only, no source in the repo; Vietnamese."
+  added: '2026-12-22'
+- id: slot-brick-luka-sj
+  name: "slot-brick"
+  author: luka-sj
+  category: os
+  repo: https://github.com/luka-sj/slot-brick
+  devices:
+  - brick
+  note: "Port of the Game Boy-centred slot frontend to the Brick (not the Brick Pro), started from the card on the stock firmware; adds an LED settings page and a night mode. Separate from LordNordyx's port."
+  added: '2026-12-22'
+- id: nxt-installer
+  name: "NXT Installer"
+  author: SpringThong
+  category: guide
+  repo: https://github.com/SpringThong/NXT-Installer
+  devices:
+  - brick-pro
+  note: "Installs the NXT Retro launcher and apps and copies files over Wi-Fi (SSH) on the Brick Pro and Smart Pro S stock OS."
+  added: '2026-12-22'
+- id: zyperos-installer-android
+  name: "ZyperOS Installer for Android"
+  author: Jason3x
+  category: guide
+  repo: https://github.com/Jason3x/ZyperOS-Installer-Android
+  devices:
+  - brick
+  - smart-pro
+  note: "Writes a ZyperOS card from an Android phone with a USB card reader and checks the image."
+  added: '2026-12-22'
+- id: brick-sdk
+  name: "brick-sdk"
+  author: vuksavic
+  category: dev
+  repo: https://github.com/vuksavic/brick-sdk
+  devices:
+  - brick
+  note: "Starter kit for native NextUI apps on the Brick: GLES2 drawing, gamepad, PCM audio, an on-screen keyboard, and screen mirroring to a computer over USB. Tested on the Brick only."
+  added: '2026-12-22'
+- id: trimui-brick-pro-skill
+  name: "TrimUI Brick Pro agent skill"
+  author: mongtong
+  category: dev
+  repo: https://github.com/mongtong/trimui-brick-pro-skill
+  devices:
+  - brick-pro
+  note: "Instructions for coding agents on Brick Pro development: measured performance and audio buffers, key map, cross-compiling with Zig, adb, recovery image layout, starting a system from the card."
+  added: '2026-12-22'
+- id: raster
+  name: "RASTER"
+  author: waxfangs
+  category: media
+  repo: https://github.com/waxfangs/raster
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Video processor that plays and distorts your own clips live on the Brick Pro. Early proof of concept."
+  added: '2026-12-22'
+- id: brickmangaka
+  name: "BrickMangaka"
+  author: brainlessboy
+  category: app
+  repo: https://github.com/brainlessboy/BrickMangaka
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Vector drawing app for manga pages on the Brick Pro stock OS with a Wacom One S tablet on the USB port."
+  added: '2026-12-22'
+- id: brickread
+  name: "BrickRead"
+  author: yangwu0411
+  category: media
+  repo: https://github.com/yangwu0411/BrickRead
+  runs_on:
+  - stock
+  devices:
+  - brick
+  - brick-pro
+  note: "E-book reader (EPUB, TXT, Markdown) based on Pixel Reader, with a cover shelf and auto-scroll. Separate packages for the Brick/Brick Pro and the Smart Pro S; tested on a Brick Pro."
+  added: '2026-12-22'
+- id: bricklingo
+  name: "BrickLingo"
+  author: Lehoangf
+  category: app
+  repo: https://github.com/Lehoangf/bricklingo-site
+  url: https://bricklingo.t3st1cle.id.vn
+  runs_on:
+  - knulli
+  - stock
+  devices:
+  - brick-pro
+  note: "Language lessons with listening and speaking practice for the Brick Pro. Tested on KNULLI and the stock OS; builds for other firmwares are experimental. The repo holds the website only."
+  added: '2026-12-22'
+- id: safeoff
+  name: "SafeOff"
+  author: Bigfjsh
+  category: app
+  repo: https://github.com/Bigfjsh/SafeOff
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Diagnoses unexpected reboots on the Brick Pro stock OS 1.1.1, keeps evidence between restarts and shuts down safely. Release candidate."
+  added: '2026-12-22'
+- id: trimui-cover-studio
+  name: "TrimUI Cover Studio"
+  author: Bigfjsh
+  category: theme
+  repo: https://github.com/Bigfjsh/trimui-cover-studio
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Browser tool that turns a picture into port covers and app icons sized for the Brick Pro stock OS; works offline."
+  added: '2026-12-22'
+- id: bitline
+  name: "Bitline"
+  author: vogaldo
+  category: theme
+  repo: https://github.com/vogaldo/Bitline
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: "Black pixel-art theme for KNULLI made for the Brick's 1024x768 screen."
+  added: '2026-12-22'
+- id: pocket-terrain-ii
+  name: "Pocket Terrain II"
+  author: cybrcafe
+  category: app
+  repo: https://github.com/cybrcafe/pocket-terrain-ii
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  note: "Builds and animates small 3D landscapes with the controller. Beta for the Brick Pro on NextUI; also for Windows and Linux."
+  added: '2026-12-22'
+- id: pietato
+  name: "Pietato"
+  author: frogCaller
+  category: media
+  repo: https://github.com/frogCaller/Pietato
+  runs_on: []
+  devices:
+  - brick-pro
+  note: "Media centre for the Raspberry Pi (TV, music, radio, photos) with its own setup for the Brick Pro, which needs the Debian image from the repo first."
+  added: '2026-12-22'
+- id: nextui-gw-mame-pak
+  name: "Game & Watch (MAME) pak"
+  author: nickticket2u
+  category: emulator
+  repo: https://github.com/nickticket2u/nextui-gw-mame-pak
+  runs_on:
+  - nextui
+  devices:
+  - brick
+  note: "Native MAME 0.223 reduced to the Game & Watch titles with faster LCD drawing, built from source as a NextUI pak."
+  added: '2026-12-22'
+- id: j2me-native
+  name: "j2me-native"
+  author: aweigit
+  category: emulator
+  repo: https://github.com/aweigit/j2me-native
+  runs_on: []
+  devices:
+  - brick
+  note: "Java ME phone games without an Android layer: a port of the phoneME virtual machine for the Brick, Miyoo Flip and Miyoo Mini."
+  added: '2026-12-22'
+- id: oot3d-brickpro
+  name: "Ocarina of Time 3D (Brick Pro)"
+  author: Bigfjsh
+  category: port
+  repo: https://github.com/Bigfjsh/OcarinaOfTime3D-BrickPro
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "Unofficial Windows installer that builds the game folder from your own dump. No source in the repo."
+  added: '2026-12-22'
+- id: d2r-handheld
+  name: "Diablo II: Resurrected (d2r-handheld)"
+  author: yazzang-homelab
+  category: port
+  repo: https://github.com/yazzang-homelab/d2r-handheld
+  runs_on:
+  - muos
+  devices:
+  - brick
+  note: "Compatibility runtime for the Switch version on muOS, verified on the Brick. You bring your own dumped game files."
+  added: '2026-12-22'
+- id: project-aether
+  name: "Project Aether (God of War PSP ports)"
+  author: AeolusUX
+  category: port
+  repo: https://github.com/AeolusUX/ProjectAether
+  runs_on:
+  - muos
+  - knulli
+  devices:
+  - brick-pro
+  note: "Native ports of the two PSP God of War games. muOS support was tested on the Brick Pro, KNULLI support on another handheld. You bring your own copy."
+  added: '2026-12-22'
+- id: endless-sky-arm
+  name: "Endless Sky"
+  author: mandresve
+  category: port
+  repo: https://github.com/mandresve/EndlessSky-ARM-Port
+  runs_on:
+  - portmaster
+  - knulli
+  - muos
+  devices:
+  - brick-pro
+  note: "PortMaster package of the space trading game with gamepad play and UI zoom, developed on the Brick Pro."
+  added: '2026-12-22'
+- id: deadwater-run
+  name: "Deadwater Run"
+  author: nathan-standafer
+  category: port
+  repo: https://github.com/nathan-standafer/deadwater-run
+  runs_on:
+  - portmaster
+  devices:
+  - brick
+  added: '2026-12-22'
+- id: breakwater-ghostline
+  name: "Breakwater: Ghostline"
+  author: jonasnkb
+  category: port
+  repo: https://github.com/jonasnkb/breakwater-ghostline
+  runs_on:
+  - stock
+  devices:
+  - brick
+  added: '2026-12-22'
+- id: flip-wars
+  name: "FLIP WARS"
+  author: ZootedandRebooted
+  category: port
+  repo: https://github.com/ZootedandRebooted/FLIP-WARS
+  runs_on:
+  - knulli
+  devices:
+  - brick-pro
+  note: "Turn-based role-playing game about sampling and hip-hop production."
+  added: '2026-12-22'
+- id: yesterday-mission
+  name: "Yesterday Mission"
+  author: Tetsuya81
+  category: port
+  repo: https://github.com/Tetsuya81/yesterday-mission
+  runs_on:
+  - knulli
+  devices:
+  - brick-pro
+  note: "Japanese adventure game for learning English."
+  added: '2026-12-22'
+- id: one-bite-sea
+  name: "One-Bite Sea"
+  author: Aquanaut-A
+  category: port
+  url: https://aquanaut-a.itch.io/one-bite-sea
+  runs_on:
+  - stock
+  - knulli
+  - portmaster
+  devices:
+  - brick-pro
+  - brick
+  - smart-pro
+  note: "Tested by the developer on the Brick Pro stock OS; the KNULLI builds for the Brick and Smart Pro are untested. Paid, free demo."
+  added: '2026-12-22'
+- id: send-it
+  name: "Send It – Alpine Downhill"
+  author: carma690
+  category: port
+  url: https://carma690.itch.io/send-it
+  runs_on:
+  - portmaster
+  devices:
+  - brick
+  note: "Paid."
+  added: '2026-12-22'
+- id: krampus-one-too-many
+  name: "Krampus: One Too Many"
+  author: carma690
+  category: port
+  url: https://carma690.itch.io/krampus
+  runs_on:
+  - portmaster
+  devices:
+  - brick
+  added: '2026-12-22'
+- id: retsend
+  name: retsend
+  author: mxmgorin
+  category: app
+  repo: https://github.com/mxmgorin/retsend
+  runs_on:
+  - nextui
+  - nx-redux
+  - knulli
+  - muos
+  - crossmix
+  - spruce
+  - portmaster
+  devices:
+  - brick
+  - smart-pro
+  note: LocalSend client that sends and receives files over Wi-Fi between the handheld and a phone or PC. Packages for most
+    TrimUI firmwares.
+  added: '2026-12-22'

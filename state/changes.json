@@ -4581,5 +4581,137 @@
   "id": "d-trk",
   "what": "release",
   "detail": "v2.4.0"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "bricktodap",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "wakapod-nextui",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261222135431"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20261222181405"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "pak-store",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "brickio",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "choochootracker",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "trimui-columbiastreet",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "trimui-conduit",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "trimui-hi5",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "trimui-jaffedrone",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "trimui-radioscan",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "trimui-trimfx",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "internal",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "nx-handheld",
+  "what": "commits",
+  "detail": "last commit 2026-12-23"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "v1.0.0-beta.1"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "retsurf",
+  "what": "release",
+  "detail": "v0.14.0"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.2-smartpros-memcheck.1"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "zyperos",
+  "what": "release",
+  "detail": "test/v1.1.2-r36s-clones.2"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "tubehero",
+  "what": "release",
+  "detail": "v0.9.0"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "jawaka",
+  "what": "commits",
+  "detail": "last commit 2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "amalthea",
+  "what": "release",
+  "detail": "build-257"
  }
 ]

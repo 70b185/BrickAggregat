@@ -2,7 +2,7 @@
 
 Guides, docs, installers and companion apps on a computer or phone.
 
-26 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+28 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ Guides, docs, installers and companion apps on a computer or phone.
 | [NextUI docs](https://github.com/LoveRetro/nextui-docs) | LoveRetro | NextUI's documentation, including how to make paks and build NextUI. | - | - | 2026-10-24 | no licence |
 | [nextui web dashboard](https://github.com/aaronhoogstraten/nextui-web-dashboard) | aaronhoogstraten | NextUI Web Dashboard | - | v1.8.0 | 2026-11-09 | MIT |
 | [NX Redux docs](https://github.com/nx-redux/nx-redux-docs) | nx-redux | User documentation for NX Redux — custom firmware for TrimUI retro handhelds | - | - | 2026-12-17 | no licence |
+| [NXT Installer](https://github.com/SpringThong/NXT-Installer) | SpringThong | Installs the NXT Retro launcher and apps and copies files over Wi-Fi (SSH) on the Brick Pro and Smart Pro S stock OS. | - | v0.2.0 | 2026-12-20 | no licence (no source) |
 | [PortPicker](https://github.com/LoadState/portpicker) | LoadState | Pick your handheld + CFW, get PortMaster ports that run well on it, install them to your SD card. Windows app. | - | v1.1.0-beta.1 | 2026-11-18 | MIT |
 | [ReminisLink](https://github.com/tfournier/ReminisLink) | tfournier | iPhone companion for retro handhelds: manage games, saves, save states, cheats, patches and apps on a TrimUI Brick running NextUI, over local Wi-Fi. Go pak + SwiftUI app, QR pairing, end-to-end on your network. | - | v1.1.0 | 2026-11-23 | MIT |
 | [Spruce Collections](https://github.com/juanchuj/Spruce-Collections) | juanchuj |  | - | - | 2026-11-17 | no licence |
@@ -26,6 +27,7 @@ Guides, docs, installers and companion apps on a computer or phone.
 | [trimui brick skill](https://github.com/Sanssssssssssssssss/trimui-brick-skill) | Sanssssssssssssssss | Codex skill for TRIMUI Brick and Brick Pro: save protection, cheat matching, themes, shaders, and DS layouts. | - | - | 2026-12-21 | MIT |
 | [Trimui Smart Hub](https://github.com/ryuuzera/Trimui-Smart-Hub) | ryuuzera | Unofficial Trimui Software | - | alpha-0.0.2 | 2026-10-17 | no licence |
 | [TrimUIBrickPro StockOS Guide](https://github.com/toky0s/TrimUIBrickPro_StockOS_Guide) | toky0s |  | - | - | 2026-09-26 | no licence (no source) |
+| [ZyperOS Installer for Android](https://github.com/Jason3x/ZyperOS-Installer-Android) | Jason3x | Writes a ZyperOS card from an Android phone with a USB card reader and checks the image. | - | v1.1.0 | 2026-12-12 | GPL-3.0 |
 | [cartwright](https://github.com/chiotas/cartwright) | chiotas | Build the SD card of a modern retro handheld with Claude Code. TrimUI Brick Pro / NextUI verified, portable to any libretro handheld. | - | - | 2026-09-10 | MIT |
 | [KNULLI wiki](https://github.com/knulli-cfw/knulli.org) | knulli-cfw | Knulli Documentation website | - | - | 2026-08-16 | GPL-2.0 (scripts) |
 | [minui easy installer](https://github.com/jellydn/minui-easy-installer) | jellydn | The easiest way to install and manage MinUI on retro handheld devices. | - | v0.3.0 | 2026-08-13 | MIT |

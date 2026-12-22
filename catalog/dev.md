@@ -2,15 +2,16 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-61 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+63 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [A133 mainline port](https://github.com/leow149/trimui-a133-mainline-port) | leow149 | Mainline Linux and U-Boot for the A133 (written for the Smart Pro, same SoC as the Brick). | - | - | 2026-11-23 | GPL-2.0 |
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
+| [brick-sdk](https://github.com/vuksavic/brick-sdk) | vuksavic | Starter kit for native NextUI apps on the Brick: GLES2 drawing, gamepad, PCM audio, an on-screen keyboard, and screen mirroring to a computer over USB. Tested on the Brick only. | - | - | 2026-12-20 | MIT |
 | [brick-ui](https://github.com/Clinteastman/brick-ui) | Clinteastman | Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks. | KNULLI | v0.7.2 | 2026-12-07 | MIT |
-| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync used by the sydilaxe apps: direct ALSA open, real-time threads, full duplex, hot-plug. | - | v0.7.4 | 2026-12-16 | GPL-3.0 |
+| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync in the sydilaxe apps on muOS: direct ALSA access, real-time threads, full duplex, hot-plug. NextUI support is new and not yet run on a Brick. | - | v0.7.4 | 2026-12-22 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
 | [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-20 | MIT |
 | [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-12-09 | GPL-2.0 |
@@ -48,6 +49,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [Tekken 3 recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.3.1 | 2026-11-07 | other |
 | [trimui brick cartridge assets](https://github.com/jkingston/trimui-brick-cartridge-assets) | jkingston | Production cartridge and optical-disc assets for TrimUI Brick firmware | - | v0.2.2 | 2026-11-05 | MIT |
 | [TrimUI Brick emulator](https://github.com/imrmnabil/trimui-brick-emu) | imrmnabil | Runs the Brick's stock system on a Linux PC, for testing without the device. | - | v0.1.1 | 2026-11-11 | GPL-2.0 |
+| [TrimUI Brick Pro agent skill](https://github.com/mongtong/trimui-brick-pro-skill) | mongtong | Instructions for coding agents on Brick Pro development: measured performance and audio buffers, key map, cross-compiling with Zig, adb, recovery image layout, starting a system from the card. | - | - | 2026-12-10 | MIT (no source) |
 | [TrimUI Brick resources (audio apps)](https://github.com/sydilaxe/Trimui-Brick-Resources) | sydilaxe | Hardware notes for audio apps on Brick, Hammer and Brick Pro: audio path, buffers, USB audio/MIDI, LEDs, input, sysfs paths, with confidence tags and drop-in C code. | - | - | 2026-12-17 | no licence |
 | [trimui brickpro tos](https://github.com/islove659-max/trimui-brickpro-tos) | islove659-max | TrimUI Brick Pro: glremote - GPU + audio for 32-bit ARMHF games (PowerVR GLES remoting), TOS firmware tooling | - | v4.0 | 2026-10-09 | MIT |
 | [trimui smart pro toolchain](https://github.com/geniot/trimui-smart-pro-toolchain) | geniot | TrimUI Smart Pro Toolchain (GoLang + Rust) | - | - | 2026-10-10 | no licence (no source) |

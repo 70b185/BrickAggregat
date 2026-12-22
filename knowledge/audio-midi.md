@@ -53,6 +53,9 @@ rear port and USB audio support in the kernel; stable builds may not have it yet
   about 4 ms round trip `[hw]` {brickio}.
 - Buffers that worked: 512 frames at 48 kHz (~10.7 ms) for synths, 1024 for stream decoding; brickio starts at
   256 and grows only after dropouts `[hw]` {tbr-audio}.
+- **ALSA period limits on the Brick Pro's internal codec** (stock 1.1.x): playback ran clean at every period from 64
+  to 1024 frames with 2 or 3 periods, 64 x 2 (2.67 ms at 48 kHz) even at 50 % DSP load; 32 is rejected, and capture
+  needs at least 128 frames `[hw]` {brickpro-skill}.
 - Engines pick one rate and resample on load: brickrack and TimeATronics' player run at **48 kHz** {brickrack}
   {tm-player}; Ambience converts everything to 44.1 kHz stereo {ambience}.
 
@@ -79,6 +82,8 @@ All `[hw]` in {tbr-audio}:
   function; a FunctionFS probe bound one isochronous endpoint in one direction but not one each way `[hw]` {tbr-hw}.
   OZMA's README nevertheless describes the bottom port as "sound card + MIDI port" for an iPad `[doc]` {ozma}.
   How is listed in [open-questions.md](open-questions.md).
+- On the Brick Pro stock kernel too: USB audio and MIDI host drivers and the ALSA sequencer are there, a USB MIDI or
+  UAC2 gadget and `snd-aloop` are not `[doc]` {brickpro-skill}.
 - On KNULLI (kernel 4.9.191) m8-headless-trimui loads UAC2 gadget modules it builds itself and turns the bottom
   port into a USB sound card, but **one direction at a time**: a capture module (computer or phone into the Brick) or a
   playback module (Brick out to the computer), never both. KNULLI's own USB Mode setting has to be off first, and a

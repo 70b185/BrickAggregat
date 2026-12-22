@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-37 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+39 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,9 @@ Music, radio, podcast and audiobook players.
 | [Auralis Pro](https://github.com/tranglinh1131/Auralis-Pro-TrimUI-Music-Player) | tranglinh1131 | A free, feature-rich music player for TrimUI handhelds running NX Redux. Built for a better listening experience, with an enhanced music library, playlists, 31-band PEQ, bit-perfect playback, and more. | NextUI, NX Redux, Stock OS | v7.4.6 | 2026-11-13 | MIT (no source) |
 | [Boombrick](https://github.com/ujjwal313/boombrick) | ujjwal313 | Music player for NextUI, CrossMix and KNULLI: local files, internet radio, Spotify streaming, YouTube Music downloads, synced lyrics. | NextUI, KNULLI, CrossMix | v0.7.1 | 2026-12-10 | GPL-3.0 |
 | [Boombrick B-Side](https://github.com/Scorch-94/Boombrick-B-Side) | Scorch-94 | Fork of Boombrick for NextUI without internet radio, adding library search, .m3u playlists and shuffle of all songs; installs beside the original. | NextUI | v0.7.20 | 2026-12-13 | GPL-3.0 |
-| [BrickToDAP](https://github.com/Shizzle904/BrickToDAP) | Shizzle904 | Turns the Brick on the stock OS into a music player: own desktop with the Sonata, Kikoeru and Jellyfin apps, USB DAC and Bluetooth audio, equaliser and power tuning. Successor of the author's separate apps. | Stock OS | v0.1.4 | 2026-12-21 | other |
+| [BrickPlayer](https://github.com/briwil/brickplayer) | briwil | FLAC player for the Brick Hammer on KNULLI with record and cassette screens, playlists and controls that work with the screen off. | KNULLI | test-49 | 2026-12-17 | no licence |
+| [BrickToDAP](https://github.com/Shizzle904/BrickToDAP) | Shizzle904 | Turns the Brick on the stock OS into a music player: own desktop with the Sonata, Kikoeru and Jellyfin apps, USB DAC and Bluetooth audio, equaliser and power tuning. Successor of the author's separate apps. | Stock OS | v0.1.4 | 2026-12-22 | other |
+| [Cassette Brick](https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI) | Bigfjsh | Cassette-style music player for the Brick Pro stock OS that also works as a Bluetooth receiver. Releases only, no source in the repo. | Stock OS | v0.12.4 | 2026-12-15 | no licence (no source) |
 | [Kasseta](https://github.com/Vikmat01/Kasseta) | Vikmat01 | Cassette/CD-style music player for NextUI: scans the whole card, tag library, covers. | NextUI | 1.0 | 2026-11-01 | MIT |
 | [Music Player](https://github.com/nborodikhin/nextui-music-player) | nborodikhin | Local music, internet radio and podcasts for NextUI (the Pak Store version). | NextUI | v1.20.0 | 2026-12-13 | MIT |
 | [Music Player (nlkcodenew)](https://github.com/nlkcodenew/Music-Player) | nlkcodenew | Self-contained music player for the Brick Pro stock OS: WAV/MP3/OGG/FLAC/OPUS, Google Drive streaming. | Stock OS, spruce | v1.21.9 | 2026-10-26 | MIT |
@@ -18,7 +20,6 @@ Music, radio, podcast and audiobook players.
 | [Navidrome](https://github.com/AntonyKor/navidrome-client-pak) | AntonyKor | Navidrome/Subsonic client for NextUI. | NextUI | v0.1.0 | 2026-10-24 | no licence |
 | [NXT Retro Music](https://github.com/SpringThong/NXT-Retro-Music) | SpringThong | Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only. | Stock OS, NextUI, NX Redux | v2.5.3 | 2026-12-03 | GPL-3.0 |
 | [Rockbox Classic Revival](https://github.com/sharuru3501/rockbox-classic-revival-brick) | sharuru3501 | Rockbox + Classic Revival theme optimised for the TrimUI Brick (Knulli): 640x480, CJK fonts, perspective cover art | KNULLI, PortMaster | - | 2026-10-25 | other |
-| [SaranPod for NextUI](https://github.com/SirSharanChakradhar/saranpod-nextui) | SirSharanChakradhar | Two NextUI paks in Rust, an iOS-style home screen and a Navidrome/Subsonic player that keeps playing in the background. A separate project from the GammaOS SaranPod launcher. | NextUI | store | 2026-12-19 | MIT |
 | [StoryBoy](https://github.com/abhi5794/StoryBoy) | abhi5794 | Audiobook player for SBC game consoles like the Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TRIMUI Brick/Hammer, and TRIMUI Smart Pro/S | NextUI, spruce | - | 2026-11-08 | GPL-3.0 |
 | [Tape Deck](https://github.com/Clinteastman/brick-tapedeck) | Clinteastman | Cassette-deck style remote and player for a Music Assistant server, with the LEDs following the album art. KNULLI port, tested on a Brick Pro. | KNULLI | v1.3.0 | 2026-12-09 | MIT |
 | [Trimpod Classic](https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak) | tyrannotorus | iPod Classic style player with MilkDrop visualisations; USB-C and Bluetooth audio. | NextUI | v1.1.3 | 2026-12-18 | no licence |
@@ -26,8 +27,9 @@ Music, radio, podcast and audiobook players.
 | [Truepod](https://github.com/duyquang6/truepod) | duyquang6 | Bit-perfect hi-res player for the Brick Pro (tested to 88.2 kHz). | spruce, Stock OS | v2026.10.03 | 2026-10-03 | other (no source) |
 | [UIPod](https://github.com/famiclone/UIPod) | famiclone | iPod-style player for local files, Navidrome and Jellyfin: lossless, audiobooks, NES/GBA chiptunes, MIDI with SoundFonts, EQ and DJ crossfade; also plays video and reads e-books. NextUI. | NextUI | v0.13.4 | 2026-12-05 | no licence |
 | [Vibe](https://github.com/Ponjen/Vibe-A-Vibecoded-Music-Player-for-the-TrimUI-Brick) | Ponjen | Vibe is a music player made solely for the TrimUI Brick. Only available for Stock and Crossmix. It is entirely vibecoded by Claude. | CrossMix, Stock OS | Release | 2026-11-15 | GPL-3.0 |
-| [Wakapod for NextUI](https://github.com/jeremieb/wakapod-clients) | jeremieb | Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the other Wakapod apps. Releases only in this repo. | NextUI | v0.1.8 | 2026-12-19 | no licence (no source) |
+| [Wakapod for NextUI](https://github.com/jeremieb/wakapod-clients) | jeremieb | Podcast client for a Wakapod account that streams MP3 episodes over Wi-Fi and syncs the play position with the other Wakapod apps. Releases only in this repo. | NextUI | v0.1.8 | 2026-12-22 | no licence (no source) |
 | [xinced](https://github.com/kaitopenguin/xinced) | kaitopenguin | Lossless player split into a background ALSA daemon and an SDL2 interface; bit-perfect output to USB-C DACs, EQ, lyrics and visualisers. | - | v0.2 | 2026-12-08 | other |
+| [XYZPod](https://github.com/yangwu0411/XYZPod) | yangwu0411 | Unofficial player for public podcasts from the Chinese service Xiaoyuzhou, with 102 preset channels and OPML import. Stock OS on the Brick Pro and Smart Pro S; needs a connection. | Stock OS | v1.0.2 | 2026-12-17 | no licence |
 | [AirPlay Receiver](https://github.com/lamtranBKHN/TrimUI_Airplay_Receiver) | lamtranBKHN | AirPlay 1 receiver with output choice (speaker or USB audio) for the stock TrimUI system. | Stock OS, PortMaster | V1.0 | 2026-08-30 | no licence |
 | [Ambience](https://github.com/calmery/Ambience.pak) | calmery | Ambient-sound mixer: layered loops, presets, sleep timer. NextUI. | NextUI | v0.1.0 | 2026-06-19 | no licence |
 | [ClassicPod](https://github.com/thanhhaiwork1998/ClassicPod) | thanhhaiwork1998 | iPod-Classic-inspired music player for NextUI (TrimUI Brick Pro) | NextUI | v1.0.1 | 2026-08-27 | no licence (scripts) |

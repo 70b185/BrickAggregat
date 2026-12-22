@@ -49,7 +49,19 @@ SDL maps it without a custom mapping; F1, F2 and HOME need extra handling `[src]
 own input daemon with different button numbers ("muOS-Keys") `[src]` {handkit-platforms}. A user-space input daemon
 for the TrimUI family is in {trimui-inputd}. Per-firmware button numbers: {tbr-input}.
 
+Brick Pro, stock 1.1.x: all pad keys arrive on one uinput device, "TRIMUI Player1", created by `trimui_inputd`;
+without that daemon only the power button is visible. L2 and R2 are axes (0 or 255), HOME is key 172, the FN keys 59
+and 60, the side switch is a switch event `[hw]` {brickpro-skill}.
+
 ## Graphics
 
 The GPU is driven through the vendor fbdev driver with no window system; EGL takes native window `0` `[src]`.
 OpenGL ES and Vulkan (`VK_KHR_display`) both ran on a Brick Pro under NextUI `[hw]` {handkit-platforms}.
+On the Brick Pro stock OS `FBIO_WAITFORVSYNC` returns at once, so use the EGL swap interval for vsync `[hw]`
+{brickpro-skill}.
+
+## Recovery (Brick Pro)
+
+The boot ROM tries the SD card before the internal storage. TrimUI's official recovery card (boot with no keys held)
+rewrites the whole internal storage and deletes the user data on it. A changed init script once hung at the logo and
+only that card fixed it, so try changes to the boot path from an SD card first `[hw]` {brickpro-skill}.

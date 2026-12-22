@@ -2,7 +2,7 @@
 
 Emulator paks and cores.
 
-60 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+61 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,8 +20,10 @@ Emulator paks and cores.
 | [Fun Drastic](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src) | Utility-Muffin-Research-Kitchen | Mirror of tenlevels' Fun Drastic source, donated for Leaf. Fun Drastic is tenlevels' work; PolyForm Noncommercial 1.0.0. | NextUI | - | 2026-12-20 | other |
 | [Gamate](https://github.com/evolver79/nextui-gamate-pak) | evolver79 | Gamate (Bit Corporation, 1990) emulator pak for NextUI, with its own libretro core | NextUI | v1.0.0 | 2026-11-22 | MIT |
 | [Game & Watch (MAME)](https://github.com/usasha/nextui-gw-mame-pak) | usasha | Native standalone MAME 0.223 for Game & Watch on TrimUI Brick / Smart Pro (NextUI). G&W-only build with performance patches; bundled 56-game NextUI menu artwork (.media) and readable display names (map.txt). Requires your own MAME romset zips in Roms/Game & Watch MAME (GW_MAME)/ and matching MAME case-artwork zips in its .artwork/ subfolder. | NextUI | v0.2.0 | 2026-11-23 | no licence |
+| [Game & Watch (MAME) pak](https://github.com/nickticket2u/nextui-gw-mame-pak) | nickticket2u | Native MAME 0.223 reduced to the Game & Watch titles with faster LCD drawing, built from source as a NextUI pak. | NextUI | v0.2.0 | 2026-11-23 | no licence |
 | [Gamebuino Classic pak](https://github.com/wil-low/nextui-gbuc-pak) | wil-low | NextUI Gamebuino Classic Pak | NextUI | v1.1.0 | 2026-12-18 | MIT (scripts) |
 | [Gametank](https://github.com/Sundownersport/nextui-gametank-pak) | Sundownersport | GameTankEmulator standalone pak for NextUI (aarch64) | NextUI, spruce | v1.0.1 | 2026-10-10 | MIT (scripts) |
+| [j2me-native](https://github.com/aweigit/j2me-native) | aweigit | Java ME phone games without an Android layer: a port of the phoneME virtual machine for the Brick, Miyoo Flip and Miyoo Mini. | - | 1.0 | 2026-12-09 | no licence |
 | [Magnavox Odyssey 2/Philips Videopac](https://github.com/tsolfan/libretro-o2em-nextui) | tsolfan | Port of O2EM to the libretro API, an Odyssey 2 / VideoPac emulator. | NextUI | v1.0.0 | 2026-11-07 | other |
 | [Mega Duck](https://github.com/evolver79/nextui-megaduck-pak) | evolver79 | Mega Duck / Cougar Boy emulator pak for NextUI (SameDuck core) | NextUI | v1.0.1 | 2026-11-20 | MIT (scripts) |
 | [mkxp for NextUI](https://github.com/almighty-atlas/nextui-mkxp) | almighty-atlas | RPG Maker XP runtime for NextUI, so far only verified on Anbernic H700 handhelds; no public binary. | NextUI | - | 2026-10-29 | no licence |
@@ -63,6 +65,5 @@ Emulator paks and cores.
 | [ScummVM](https://github.com/laesetuc/minui-scummvm) | laesetuc | ScummVM emulator for MinUI | NextUI, MinUI | 0.3.0 | 2025-12-17 | MIT (scripts) |
 | [Sega Saturn (YabaSanshiro)](https://github.com/SouthwestDivineFist/SS-pak) | SouthwestDivineFist | Yaba Sanshiro standalone emulator for Sega Saturn | NextUI | 1.9.1 | 2026-04-05 | MIT (no source) |
 | [SMSU (Genesis Plus GX)](https://github.com/SkyZ0ro/Trimui-Brick-GMD) | SkyZ0ro | Genesis-Plus-GX for NextUI | NextUI | v1.1.1 | 2025-08-30 | BSD-3-Clause (scripts) |
-| [trimui game and watch](https://github.com/usasha/trimui_game_and_watch) | usasha |  | NextUI | - | 2026-08-30 | GPL-2.0 |
 | [WonderSwan Color (beetle)](https://github.com/alecrem/Trimui-Brick-WSC) | alecrem | WSC.pak — Bandai WonderSwan / WonderSwan Color for the Trimui Brick (NextUI) | NextUI | v1.0.0 | 2026-06-26 | GPL-2.0 (scripts) |
 | [Zelda Classic](https://github.com/cobaltgit/Zelda-Classic-MinUI) | cobaltgit | MinUI pak for Zelda Classic v2.10 | NextUI, MinUI | v1.0.0 | 2025-07-19 | GPL-3.0 (scripts) |
