@@ -1,1 +1,404 @@
-[]
+[
+ {
+  "url": "https://github.com/lvreng/aether-deck",
+  "title": "lvreng/aether-deck",
+  "desc": "Aether Deck (掌上 AI 指挥台) — Native 60fps C++17 multi-agent AI command center, push-to-talk Whisper voice dispatcher & 22-LED hardware playground for TRIMUI Brick",
+  "date": "2026-12-25",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)",
+   "topic:trimui-brick"
+  ]
+ },
+ {
+  "url": "https://github.com/ngerbino2020-afk/trimui-remote-play",
+  "title": "ngerbino2020-afk/trimui-remote-play",
+  "desc": "Experimental Go client for Steam Remote Play on the stock TrimUI Smart Pro TG5040. Offline testing only.",
+  "date": "2026-12-25",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui",
+   "tg5040"
+  ]
+ },
+ {
+  "url": "https://github.com/sydilaxe/Trimui-SP-1Quartet-dev",
+  "title": "sydilaxe/Trimui-SP-1Quartet-dev",
+  "desc": "",
+  "date": "2026-12-25",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/stunlock90-sudo/m8emu-brick",
+  "title": "stunlock90-sudo/m8emu-brick",
+  "desc": "",
+  "date": "2026-12-25",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/Rhevin/nextui-kino-pak",
+  "title": "Rhevin/nextui-kino-pak",
+  "desc": "Video player for NextUI on H700 devices, forked from Kino for TrimUI: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding, sleep when the lid closes, night dim, volume and brightness bars, and a place in the main list.",
+  "date": "2026-12-25",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "nextui (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/natloh/h700-ports",
+  "title": "natloh/h700-ports",
+  "desc": "Native Wii, Nintendo 3DS, GameCube and Xbox ports for Anbernic Allwinner H700 handhelds. Mario Galaxy, Mario Kart 7, Brawl, Star Wars Rogue Squadron II: Rogue Leader and Halo 2. RG CubeXX performance tests on Knulli. Bring your own games.",
+  "date": "2026-12-25",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/JoaoAugustoMantovani/horizon-trimui-smart-pro",
+  "title": "JoaoAugustoMantovani/horizon-trimui-smart-pro",
+  "desc": "Native ARM64 port of Horizon for TrimUI handhelds, optimized for low-memory devices and PowerVR GPUs.",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/AnushkaPawar25/mosaik_cfw",
+  "title": "AnushkaPawar25/mosaik_cfw",
+  "desc": "Run arcade, console, and Linux games from microSD on TrimUI Smart Pro and Brick Pro without touching internal storage.",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui",
+   "topic:trimui-brick-pro"
+  ]
+ },
+ {
+  "url": "https://github.com/AnushkaPawar25/anushkapawar25.github.io",
+  "title": "AnushkaPawar25/anushkapawar25.github.io",
+  "desc": "Run arcade, console, and Linux games from microSD on TrimUI Smart Pro and Brick Pro without touching internal storage.",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/Multisoft1978/Flick-0.1.4---Mattel-HyperScan-v2.0",
+  "title": "Multisoft1978/Flick-0.1.4---Mattel-HyperScan-v2.0",
+  "desc": "Сборка эмулятора Mattel HyperScan v2.0 порт эмулятора Flick 0.1.4 для Trimui Smart Pro S (TG5050). Порт выполнен на основе открытого исходного кода автора и адаптирован с помощью ИИ (AI-assisted).",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/Multisoft1978/Sega-Sarurn-rev.2---Ymir-v0.4.3",
+  "title": "Multisoft1978/Sega-Sarurn-rev.2---Ymir-v0.4.3",
+  "desc": "Сборка эмулятора Sega Saturn (rev.2) порт эмулятора Ymir v0.4.3 для Trimui Smart Pro S (TG5050). Порт выполнен на основе открытого исходного кода автора и адаптирован с помощью ИИ (AI-assisted).",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/whovian64/pocket-native",
+  "title": "whovian64/pocket-native",
+  "desc": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/khumam/gba-duo",
+  "title": "khumam/gba-duo",
+  "desc": "GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds.",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/phuc1111x/heroes-of-atlantis",
+  "title": "phuc1111x/heroes-of-atlantis",
+  "desc": "Heroes of Atlantis - A GBA RPG inspired by hofa.mobi / teeda.ru, built with C++20 and Butano",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/waxfangs/cut-up",
+  "title": "waxfangs/cut-up",
+  "desc": "",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/wazyoshi-ux/BrickMines",
+  "title": "wazyoshi-ux/BrickMines",
+  "desc": "",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/Dasqez/muos-ink",
+  "title": "Dasqez/muos-ink",
+  "desc": "Sage Ink and Monochrome Paper for muOS 2612. Illustrated menus, Paper sounds and layouts for 640x480, 720x720 and 1024x768. Optional Ink Tools for SD2 indexing and artwork downloads.",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/wazyoshi-ux/BrickShaft",
+  "title": "wazyoshi-ux/BrickShaft",
+  "desc": "",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/wazyoshi-ux/BrickSnake",
+  "title": "wazyoshi-ux/BrickSnake",
+  "desc": "",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "nextui pak (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/houserule/NextUI",
+  "title": "houserule/NextUI",
+  "desc": "NextUI - a custom firmware for retro gaming handhelds based on MinUI. Anbernic H700 port was managed here. Now provides experimental builds of NextUI.",
+  "date": "2026-12-24",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "nextui (forks)"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=YaLnSD4bekY",
+  "title": "grain [Korg EMX-1 + TrimUI Brick // Ambient Techno]",
+  "desc": "channel swedobeats",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick sequencer",
+   "YouTube: trimui brick synth",
+   "YouTube: trimui brick sampler",
+   "YouTube: trimui brick pro music"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-2048",
+  "title": "SpringThong/NXT-Retro-2048",
+  "desc": "Trò ghép số 2048 cho TrimUI Brick Pro và Smart Pro S · Stock ROM",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/TheDJLabToronto/prolink-lights",
+  "title": "TheDJLabToronto/prolink-lights",
+  "desc": "Rekordbox/PRO DJ LINK-driven Nanoleaf, Govee and Brick Pro lighting for macOS, Raspberry Pi and TrimUI Brick Pro",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "topic:trimui-brick"
+  ]
+ },
+ {
+  "url": "https://github.com/nullband/CELLSEQ-SmartPro",
+  "title": "nullband/CELLSEQ-SmartPro",
+  "desc": "CELLSEQ, a spreadsheet that plays, with a built-in synth for the TrimUI Smart Pro (Knulli). Shared as-is.",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/noerdk/startide",
+  "title": "noerdk/startide",
+  "desc": "A pocket ambient instrument for the Miyoo Mini Plus: granular clouds, a cathedral reverb and warm tape, painted as a slow evening in pixel art.",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)",
+   "brick pro knulli (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/myldy20/BRKCHRD",
+  "title": "myldy20/BRKCHRD",
+  "desc": "Performance chord instrument for handheld consoles. Inspired by HiChord.",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/Nxt-Retro-Movie",
+  "title": "SpringThong/Nxt-Retro-Movie",
+  "desc": "",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "brick pro knulli (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/BrandonKowalski/gabagool",
+  "title": "BrandonKowalski/gabagool",
+  "desc": "Revenge is like serving cold cuts.",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "nextui pak (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/blackfyre/tumblekin",
+  "title": "blackfyre/tumblekin",
+  "desc": "A 2D puzzle game in Rust: guide a crowd of wind-up Shibas home through destructible ground, catapults and flowing water.",
+  "date": "2026-12-23",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "nextui pak (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/Padwaywaydonc/polybrik-knulli",
+  "title": "Padwaywaydonc/polybrik-knulli",
+  "desc": "Polyend Tracker CE on the Anbernic RG35XX Pro (Knulli) — fork of PolyBrik with an RG35XX Pro key map and a Ports launcher. Free, not for sale.",
+  "date": "2026-12-23",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/shnuggleberry/TiinoLeBrick",
+  "title": "shnuggleberry/TiinoLeBrick",
+  "desc": "Downloads for TiinoLeBrick, a small Windows app for the TrimUI Brick Pro's SD card",
+  "date": "2026-12-22",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/RayceTV/Brick-FM",
+  "title": "RayceTV/Brick-FM",
+  "desc": "Back up and flash M-VAVE FM-1 firmware over USB from a TrimUI Brick or Brick Pro running KNULLI. Browse The Firmware Hub and Mutant Cloud together, follow releases, track installs across multiple synths and update Brick FM over Wi-Fi.",
+  "date": "2026-12-22",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=Szt_QiV_dG8",
+  "title": "One key → chords → arpeggio → drums: 3 MIDI apps on one handheld 🎹 #shorts",
+  "desc": "channel grosserd",
+  "date": "2026-12-13",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick midi"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=CC6kwQMse9A",
+  "title": "8 music apps, now on the TrimUI Smart Pro 🎛️ #shorts",
+  "desc": "channel grosserd",
+  "date": "2026-12-09",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick music app"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=WK7zCe4oRYo",
+  "title": "Wait for the drop at 1:30 · drum & bass live on a handheld",
+  "desc": "channel ORUMET",
+  "date": "2026-12-08",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick groovebox"
+  ]
+ }
+]

@@ -5014,7 +5014,7 @@
   "snap": {
    "repo": "https://github.com/mxmgorin/retsend",
    "readme": "45609fc445cc",
-   "description": null,
+   "description": "LocalSend client for retro handhelds, PS Vita, Android and Linux: transfer files over Wi-Fi",
    "pak_description": null,
    "archived": false,
    "unreachable": false,

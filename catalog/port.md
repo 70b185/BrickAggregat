@@ -2,18 +2,18 @@
 
 PortMaster, ports and original games.
 
-52 entries, generated 2026-12-22 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+52 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [0rbe](https://github.com/mandresve/0rbe) | mandresve | 0RBE — an original orbital chain shooter for Trimui Brick and PortMaster handhelds. Everything generated in code. | NextUI, MinUI, NX Redux, PortMaster, muOS | v3.5 | 2026-12-12 | other (scripts) |
-| [AM2ARM](https://github.com/PatchDev-AM2ARM/AM2ARM) | PatchDev-AM2ARM | AM2ARM — The unified AM2R launcher for Android and Linux | NextUI, KNULLI, muOS, Stock OS, spruce | v1.6.5 | 2026-12-20 | MIT |
+| [AM2ARM](https://github.com/PatchDev-AM2ARM/AM2ARM) | PatchDev-AM2ARM | AM2ARM — The unified AM2R launcher for Android and Linux | NextUI, KNULLI, muOS, Stock OS, spruce | v1.6.5 | 2026-12-23 | MIT |
 | [AXIOM // FOLD](https://github.com/Gvrzizo/axiomfold) | Gvrzizo |  | Stock OS | - | 2026-12-20 | no licence |
 | [Breakwater: Ghostline](https://github.com/jonasnkb/breakwater-ghostline) | jonasnkb | An offline first-person shooter for TrimUI Brick and Apple silicon Mac. Four maps, four modes, custom loadouts and up to seven bots. | Stock OS | v1.2.0 | 2026-12-12 | MIT |
 | [Crossmix Puzzle Arcade](https://github.com/Hatdagger/Crossmix-Puzzle-Arcade) | Hatdagger |  | CrossMix | v0.10.0 | 2026-11-23 | no licence |
 | [Cuphead for NextUI](https://github.com/nightmoon-kill/portmaster-cuphead-For-NextUI) | nightmoon-kill | Cuphead (and The Delicious Last Course) for PortMaster handhelds. Bring your own GOG macOS copy; the port converts it on the handheld. No game files included. | NextUI, PortMaster | nextui-2026.10.31 | 2026-10-31 | MIT |
 | [Deadwater Run](https://github.com/nathan-standafer/deadwater-run) | nathan-standafer | Fly a mail plane through a flooded valley in a five-stage 3D arcade shooter. Built with C++17 and SDL2 for Linux Mint and the TrimUI Brick. | PortMaster | - | 2026-12-19 | no licence |
-| [Diablo II: Resurrected (d2r-handheld)](https://github.com/yazzang-homelab/d2r-handheld) | yazzang-homelab | Compatibility runtime for the Switch version on muOS, verified on the Brick. You bring your own dumped game files. | muOS | - | 2026-12-22 | GPL-3.0 |
+| [Diablo II: Resurrected (d2r-handheld)](https://github.com/yazzang-homelab/d2r-handheld) | yazzang-homelab | Compatibility runtime for the Switch version on muOS, verified on the Brick. You bring your own dumped game files. | muOS | - | 2026-12-23 | GPL-3.0 |
 | [Endless Sky](https://github.com/mandresve/EndlessSky-ARM-Port) | mandresve | PortMaster package of the space trading game with gamepad play and UI zoom, developed on the Brick Pro. | PortMaster, KNULLI, muOS | beta2 | 2026-12-16 | GPL-3.0 |
 | [FLIP WARS](https://github.com/ZootedandRebooted/FLIP-WARS) | ZootedandRebooted | Turn-based role-playing game about sampling and hip-hop production. | KNULLI | v0.9.7-practice-motion | 2026-12-13 | GPL-3.0 |
 | [gemrb trimui brick](https://github.com/pogromishe-spec/gemrb-trimui-brick) | pogromishe-spec | GemRB (Planescape: Torment) port for TrimUI Brick handheld | muOS, PortMaster | - | 2026-10-24 | no licence |
@@ -28,19 +28,19 @@ PortMaster, ports and original games.
 | [NextUI Stones](https://github.com/kodabey/NextUI-Stones-Pak) | kodabey | A game of Go for Trimui Brick handhelds | NextUI | v1.0 | 2026-10-10 | MIT |
 | [Ocarina of Time 3D (Brick Pro)](https://github.com/Bigfjsh/OcarinaOfTime3D-BrickPro) | Bigfjsh | Unofficial Windows installer that builds the game folder from your own dump. No source in the repo. | Stock OS | R27.1 | 2026-12-18 | no licence (no source) |
 | [OpenRCT2 Pocket](https://github.com/keewhi/openrct2-pocket) | keewhi | RollerCoaster Tycoon 2 rebuilt to play like a handheld game. A controller-first OpenRCT2 build for Linux and Android devices. | NextUI, NX Redux | brick-explorer-proof1 | 2026-11-25 | GPL-3.0 |
-| [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble |  | - | - | 2026-11-30 | no licence |
+| [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble |  | - | - | 2026-12-24 | no licence |
 | [Portmaster](https://github.com/ben16w/minui-portmaster) | ben16w | A PortMaster Emu Pack for MinUI and NextUI that includes everything needed out of the box, no additional software required. | NextUI, MinUI, PortMaster | 2.15.0 | 2026-11-25 | MIT |
 | [PortMaster](https://github.com/PortsMaster/PortMaster-GUI) | PortsMaster | PortMaster: installs and launches game ports on most firmwares, the Brick's included. | PortMaster | 2026.12.16-1557 | 2026-12-16 | MIT |
-| [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-12-19_2234 | 2026-12-20 | MIT |
+| [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-12-19_2234 | 2026-12-24 | MIT |
 | [Ports and Free Games (spruceOS)](https://github.com/spruceUI/Ports-and-Free-Games) | spruceUI | Free Games and Apps for spruceOS | spruce | test7 | 2026-12-11 | no licence |
-| [Project Aether (God of War PSP ports)](https://github.com/AeolusUX/ProjectAether) | AeolusUX | Native ports of the two PSP God of War games. muOS support was tested on the Brick Pro, KNULLI support on another handheld. You bring your own copy. | muOS, KNULLI | v1.1 | 2026-12-22 | no licence |
+| [Project Aether (God of War PSP ports)](https://github.com/AeolusUX/ProjectAether) | AeolusUX | Native ports of the two PSP God of War games. muOS support was tested on the Brick Pro, KNULLI support on another handheld. You bring your own copy. | muOS, KNULLI | v1.1 | 2026-12-23 | no licence |
 | [redemption liar](https://github.com/gopherbone/redemption-liar) | gopherbone | Run your own retail copy of Redemption: Liar (GP2X Wiz) on a Mortar TrimUI Brick. No game data included. | - | - | 2026-11-02 | GPL-2.0 |
 | [RetroHero](https://github.com/CreatonDevelopment/RetroHero-App) | CreatonDevelopment |  | Stock OS, NextUI, NX Redux, CrossMix | v0.9.2 | 2026-11-23 | no licence |
 | [SAS3 Recompiled](https://github.com/EECREME97/SAS3-Recompiled) | EECREME97 | Native ARM64 recompilation of Swords and Sandals III for retro handhelds | NX Redux | SW3 | 2026-11-25 | no licence (no source) |
 | [SlotGame PortMaster](https://github.com/byMr712/SlotGame-PortMaster) | byMr712 | Слоты, «21» (блэкджек), покер и рулетка - изначально созданы для поддержки в рамках PortMaster на консоли Trimui Brick (Pro). | PortMaster | - | 2026-11-14 | Apache-2.0 |
 | [Snake for TrimUI Brick](https://github.com/harmbasi/Snake-for-TrimUI-Brick) | harmbasi | Snake Game for the TrimUI Brick | - | - | 2026-11-05 | no licence |
 | [tianshujie 4.0 trimui brick port](https://github.com/iceman0220045901/tianshujie-4.0-trimui-brick-port) | iceman0220045901 | 天书劫4.0 原味强化版在 TrimUI Brick 的移植记录：fbdev 直写、缩放与遮罩、输入链路、BGM/音效、立绘固定框、内置攻略修复 | PortMaster | v1.0.0 | 2026-11-11 | MIT |
-| [Trimhack](https://github.com/sydilaxe/Trimui-Trimhack-dev) | sydilaxe |  | muOS | v0.6.0 | 2026-12-17 | no licence |
+| [Trimhack](https://github.com/sydilaxe/Trimui-Trimhack-dev) | sydilaxe |  | muOS | v0.6.2 | 2026-12-24 | no licence |
 | [trimui apps](https://github.com/jmjoy/trimui-apps) | jmjoy |  | - | - | 2026-10-14 | other |
 | [TrimUI Brick Ports](https://github.com/Hkattelu/TrimUI-Brick-Ports) | Hkattelu | TrimUI Brick ports, source code and community testing builds. | - | ddd-v0.1.6-test | 2026-11-26 | MIT |
 | [trimui chroot ubuntu portmaster](https://github.com/movsb/trimui-chroot-ubuntu-portmaster) | movsb | A highly-automated Ubuntu chroot environment installer isolated from TrimUI for managing PortMaster and launching its Ports/Games. | PortMaster | - | 2026-09-28 | no licence |
