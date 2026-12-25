@@ -36,7 +36,7 @@
   }
  },
  "4trkmini": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "url": "https://jasonbmusic.itch.io/4trk-mini"
   }
@@ -89,8 +89,20 @@
    "source": true
   }
  },
+ "aether-deck": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/lvreng/aether-deck",
+   "readme": "3c773c7fc084",
+   "description": "Aether Deck (掌上 AI 指挥台) — Native 60fps C++17 multi-agent AI command center, push-to-talk Whisper voice dispatcher & 22-LED hardware playground for TRIMUI Brick",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "alice-field": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/normative666/ALICE-FIELD",
    "readme": "64f4b196a1c1",
@@ -114,10 +126,10 @@
   }
  },
  "am2arm": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/PatchDev-AM2ARM/AM2ARM",
-   "readme": "bfc377ef8c75",
+   "readme": "3086b7ab2f11",
    "description": "AM2ARM — The unified AM2R launcher for Android and Linux",
    "pak_description": null,
    "archived": false,
@@ -126,10 +138,10 @@
   }
  },
  "amalthea": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/nzimas/amalthea",
-   "readme": "15b8a9925b01",
+   "readme": "eb8c0b785c9f",
    "description": "Amalthea Studio replaces the TRIMUI Brick's operating system: platform for musical appliances, on Brick and Brick Pro.",
    "pak_description": null,
    "archived": false,
@@ -138,7 +150,7 @@
   }
  },
  "ambience": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/calmery/Ambience.pak",
    "readme": "713c0cdb9c4d",
@@ -270,7 +282,7 @@
   }
  },
  "audiobookshelf": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/ExpandedPlum/ABS-NextUi",
    "readme": "9c6b4ad6955c",
@@ -282,7 +294,7 @@
   }
  },
  "audreybrick": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/KhasMek/AudreyBrick",
    "readme": "811574da3fa4",
@@ -294,7 +306,7 @@
   }
  },
  "auralis-pro-trimui-music-player": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/tranglinh1131/Auralis-Pro-TrimUI-Music-Player",
    "readme": "7eba1ea77797",
@@ -342,7 +354,7 @@
   }
  },
  "axt-slicer": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "url": "https://grosserd5.gumroad.com/l/axt"
   }
@@ -444,7 +456,7 @@
   }
  },
  "boombrick": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/ujjwal313/boombrick",
    "readme": "229880643e4d",
@@ -456,7 +468,7 @@
   }
  },
  "boombrick-b-side": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Scorch-94/Boombrick-B-Side",
    "readme": "23b404f2c25d",
@@ -468,7 +480,7 @@
   }
  },
  "br34kspam": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/cybrcafe/br34kspam",
    "readme": "407548ab2c7c",
@@ -528,9 +540,15 @@
   }
  },
  "brick-fm": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
-   "url": "https://raycetv.itch.io/brick-fm"
+   "repo": "https://github.com/RayceTV/Brick-FM",
+   "readme": "8a11f7f603fb",
+   "description": "Back up and flash M-VAVE FM-1 firmware over USB from a TrimUI Brick or Brick Pro running KNULLI. Browse The Firmware Hub and Mutant Cloud together, follow releases, track installs across multiple synths and update Brick FM over Wi-Fi.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": false
   }
  },
  "brick-mic": {
@@ -539,6 +557,18 @@
    "repo": "https://github.com/Drafffffff/brick-mic",
    "readme": "3a30f0014d2f",
    "description": "TrimUI Brick + NextUI 蓝牙语音输入：Mac 接收端与 PocketJS 掌机端，百炼实时识别。",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
+ "brick-mines": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/wazyoshi-ux/BrickMines",
+   "readme": "b261dd414f91",
+   "description": null,
    "pak_description": null,
    "archived": false,
    "unreachable": false,
@@ -581,6 +611,18 @@
    "source": true
   }
  },
+ "brick-snake": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/wazyoshi-ux/BrickSnake",
+   "readme": "d9f7f60c60d2",
+   "description": null,
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "brick-studio": {
   "date": "2026-12-22",
   "snap": {
@@ -594,7 +636,7 @@
   }
  },
  "brick-tapedeck": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Clinteastman/brick-tapedeck",
    "readme": "edd662aad862",
@@ -630,7 +672,7 @@
   }
  },
  "brickbeat": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Bigfjsh/BrickBeat_Metronome_TRIMUI_Brick_Pro",
    "readme": "8d930316f425",
@@ -654,7 +696,7 @@
   }
  },
  "brickchord": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/michaeltietjen/brickchord",
    "readme": "d4a88ef88341",
@@ -678,7 +720,7 @@
   }
  },
  "brickdjp": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/ijnekenamay/BrickDJP",
    "readme": "b0ec83719613",
@@ -702,10 +744,10 @@
   }
  },
  "brickio": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Brickio-dev",
-   "readme": "b57eaa566821",
+   "readme": "543ec38e9a84",
    "description": null,
    "pak_description": null,
    "archived": false,
@@ -738,7 +780,7 @@
   }
  },
  "brickmemo": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/honkbadonk/BrickMemo",
    "readme": "a7511caa6bce",
@@ -786,7 +828,7 @@
   }
  },
  "brickpad": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/obhateion/brickpad",
    "readme": "0721e377d3cc",
@@ -810,7 +852,7 @@
   }
  },
  "brickplayer": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/briwil/brickplayer",
    "readme": "ae2245ab9052",
@@ -834,7 +876,7 @@
   }
  },
  "brickrack": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/andrewfrangella/brickrack",
    "readme": "a744e34c3bbf",
@@ -858,13 +900,13 @@
   }
  },
  "brickslicer": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "url": "https://strangeunits.gumroad.com/l/brickslicer-le"
   }
  },
  "bricktape-sampler": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Bhang01/bricktape-sampler",
    "readme": "9b0438679b66",
@@ -876,10 +918,10 @@
   }
  },
  "bricktodap": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Shizzle904/BrickToDAP",
-   "readme": "4ad3a63d3ca0",
+   "readme": "aa73f3307c41",
    "description": "TrimUI Brick 原版系统覆盖包：主题桌面、Sonata 播放器、Kikoeru / Jellyfin、蓝牙与 USB DAC | DAP overlay for the TrimUI Brick stock OS",
    "pak_description": null,
    "archived": false,
@@ -888,7 +930,7 @@
   }
  },
  "brickworld": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/brickworldhub/brickworldhub.github.io",
    "readme": "23f48a52a655",
@@ -900,7 +942,7 @@
   }
  },
  "brixeq": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/boorch/brixeq-pak",
    "readme": "528f8b595b1e",
@@ -921,6 +963,18 @@
    "archived": false,
    "unreachable": false,
    "source": false
+  }
+ },
+ "brkchrd": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/myldy20/BRKCHRD",
+   "readme": "a1c6dc4b1a82",
+   "description": "Performance chord instrument for handheld consoles. Inspired by HiChord.",
+   "pak_description": "Live chord-performance instrument with functional harmony, sixteen synth presets and performance FX.",
+   "archived": false,
+   "unreachable": false,
+   "source": true
   }
  },
  "camview-trimui": {
@@ -948,7 +1002,7 @@
   }
  },
  "cassette-brick": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI",
    "readme": "4d1d369e02a0",
@@ -971,6 +1025,18 @@
    "source": true
   }
  },
+ "cellseq-smartpro": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/nullband/CELLSEQ-SmartPro",
+   "readme": "51b3ff6363ad",
+   "description": "CELLSEQ, a spreadsheet that plays, with a built-in synth for the TrimUI Smart Pro (Knulli). Shared as-is.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "central-scrutinizer": {
   "date": "2026-12-22",
   "snap": {
@@ -984,10 +1050,10 @@
   }
  },
  "chaos": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/SkyWalker541/ChaOS",
-   "readme": "3e9a6e133334",
+   "readme": "47ed43b22e44",
    "description": "Custom firmware for the TrimUI Brick: classic consoles with shader and overlay support, PortMaster ports, RomM, music and audiobooks. Built on TortOS.",
    "pak_description": null,
    "archived": false,
@@ -1068,7 +1134,7 @@
   }
  },
  "chipnomad": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Megus/chipnomad-tracker",
    "readme": "6cf85efed096",
@@ -1080,7 +1146,7 @@
   }
  },
  "choochoo-dub-siren": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/paiheulevrai/ChooChooDubSiren",
    "readme": "612de4d481f7",
@@ -1259,6 +1325,18 @@
    "source": true
   }
  },
+ "crystal-descent": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/wazyoshi-ux/BrickShaft",
+   "readme": "fa299f39e9b3",
+   "description": null,
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "crystaline-os": {
   "date": "2026-12-22",
   "snap": {
@@ -1296,10 +1374,10 @@
   }
  },
  "d2r-handheld": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/yazzang-homelab/d2r-handheld",
-   "readme": "8b9cb7b081ca",
+   "readme": "e76a4b575937",
    "description": "Native ARM64 offline runtime & NVN-to-GLES3.2 translator for Diablo II: Resurrected on Linux handhelds (Trimui Brick & RG34XXSP, muOS)",
    "pak_description": null,
    "archived": false,
@@ -1356,10 +1434,10 @@
   }
  },
  "deadstation-rally-cross": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross",
-   "readme": "2c05fc6a287d",
+   "readme": "12c95090f848",
    "description": "Deadstation 1 - Tekken 3 Recomp",
    "pak_description": null,
    "archived": false,
@@ -1368,10 +1446,10 @@
   }
  },
  "deadstation-tekken3": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/tyrannotorus/emulator-deadstation-1-recomp-tekken-3",
-   "readme": "cede366fc771",
+   "readme": "c24423073a7a",
    "description": "Deadstation 1 - Tekken 3 Recomp",
    "pak_description": null,
    "archived": false,
@@ -1512,10 +1590,10 @@
   }
  },
  "dreamcast-deadcast": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/tyrannotorus/emulator-dreamcast-deadcast",
-   "readme": "20dd8e34b72d",
+   "readme": "bb4703584c03",
    "description": "A performance-focused Dreamcast emulator with recomp support.",
    "pak_description": "A performance-focused Dreamcast emulator with recomp modules.",
    "archived": false,
@@ -1776,10 +1854,10 @@
   }
  },
  "fez": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/jonphilpott/fez",
-   "readme": "9ba7dd0e082e",
+   "readme": "eb432e00ac78",
    "description": "FEZ: Personal Sound Computer: a forth programmable virtual analog synth engine",
    "pak_description": null,
    "archived": false,
@@ -1872,10 +1950,10 @@
   }
  },
  "fm1-emu-brick": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/noerdk/fm1-emu",
-   "readme": "26a0778df5c3",
+   "readme": "cebfcf44e4c2",
    "description": "Fork of fm1-emu: faster core, AArch64 translating engine and a TrimUI Brick (KNULLI) port with USB MIDI and audio",
    "pak_description": null,
    "archived": false,
@@ -1959,6 +2037,18 @@
   "date": "2026-12-22",
   "snap": {
    "url": "https://shop.grosserd.com/l/fundus"
+  }
+ },
+ "gabagool": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/BrandonKowalski/gabagool",
+   "readme": "9c9485048bf9",
+   "description": "Revenge is like serving cold cuts.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
   }
  },
  "gallery": {
@@ -2069,6 +2159,18 @@
    "source": false
   }
  },
+ "gba-duo": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/khumam/gba-duo",
+   "readme": "f5223c3bee1d",
+   "description": "GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "gbuc-pak": {
   "date": "2026-12-22",
   "snap": {
@@ -2118,10 +2220,10 @@
   }
  },
  "gizlet-os": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/gizlet/os",
-   "readme": "156d44132911",
+   "readme": "1bf36c7aed24",
    "description": "Linux base system and SD card images for Gizlet devices",
    "pak_description": null,
    "archived": false,
@@ -2285,6 +2387,18 @@
    "repo": "https://github.com/code-beans/handkit",
    "readme": "0f940c75aad4",
    "description": "Developer kit for native SDL3 apps on Linux handhelds (TrimUI, Anbernic): toolchain, GPU backends, helper library, packaging",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
+ "hatchery": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/waxfangs/hatchery",
+   "readme": "ab477345df0e",
+   "description": null,
    "pak_description": null,
    "archived": false,
    "unreachable": false,
@@ -2520,10 +2634,10 @@
   }
  },
  "jawaka": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Utility-Muffin-Research-Kitchen/Jawaka",
-   "readme": "b7b2230bfc1f",
+   "readme": "3887e7d00063",
    "description": null,
    "pak_description": null,
    "archived": false,
@@ -2568,10 +2682,10 @@
   }
  },
  "jukahubv2": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/jukaLang/JukaHubV2",
-   "readme": "818c8e00f170",
+   "readme": "c1063b10be0c",
    "description": "Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer",
    "pak_description": null,
    "archived": false,
@@ -3120,7 +3234,7 @@
   }
  },
  "minui-detail": {
-  "date": "2026-11-24",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/mikecosentino/minui-detail",
    "readme": null,
@@ -3216,7 +3330,7 @@
   }
  },
  "minui-progress": {
-  "date": "2026-11-24",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/mikecosentino/minui-progress",
    "readme": null,
@@ -3383,6 +3497,18 @@
    "repo": "https://github.com/laomou/MRG-Player",
    "readme": "c02633f3f2e7",
    "description": "MRG Player: a lightweight SDL2 + libretro game launcher for TrimUI Brick and desktop, supporting NES, SNES, GBA, GB/GBC and Mega Drive.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
+ "muos-ink": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/Dasqez/muos-ink",
+   "readme": "8fdb536b2735",
+   "description": "Sage Ink and Monochrome Paper for muOS 2612. Illustrated menus, Paper sounds and layouts for 640x480, 720x720 and 1024x768. Optional Ink Tools for SD2 indexing and artwork downloads.",
    "pak_description": null,
    "archived": false,
    "unreachable": false,
@@ -3773,6 +3899,18 @@
    "source": true
   }
  },
+ "nextui-pvaibhav": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/pvaibhav/NextUI",
+   "readme": "344823d4af37",
+   "description": "NextUI - a custom firmware for retro gaming handhelds based on MinUI. Anbernic H700 port was managed here. Now provides experimental builds of NextUI.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "nextui-stones": {
   "date": "2026-12-22",
   "snap": {
@@ -3965,6 +4103,18 @@
    "source": false
   }
  },
+ "nxt-retro-2048": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/SpringThong/NXT-Retro-2048",
+   "readme": "9daeae53643c",
+   "description": "Trò ghép số 2048 cho TrimUI Brick Pro và Smart Pro S · Stock ROM",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "nxt-retro-booknest": {
   "date": "2026-12-22",
   "snap": {
@@ -4026,10 +4176,10 @@
   }
  },
  "nxt-retro-music": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/SpringThong/NXT-Retro-Music",
-   "readme": "f33f58227384",
+   "readme": "5822ab1345c5",
    "description": null,
    "pak_description": null,
    "archived": false,
@@ -4290,10 +4440,10 @@
   }
  },
  "pietato": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/frogCaller/Pietato",
-   "readme": "34386e2ad397",
+   "readme": "08a1f28ff94e",
    "description": "Turn your Raspberry Pi into an entertainment system. Use it on a GPi Case 2W or GPi Case 2, connect it to a TV or monitor with a game controller, or build your own setup. Enjoy live TV, videos, music, radio, photos, games, cameras, an AI bot, and smart home controls all in one place.",
    "pak_description": null,
    "archived": false,
@@ -4302,10 +4452,10 @@
   }
  },
  "pingo-os": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/luciano2000/pingo-os",
-   "readme": "dea1d8830f17",
+   "readme": "4303c4fb2193",
    "description": "Pingo OS by Retrogamer Brasil: distro Linux mínima para handhelds retrô (Anbernic RG35XX-H, RG40XX, TrimUI Brick)",
    "pak_description": null,
    "archived": false,
@@ -4338,10 +4488,10 @@
   }
  },
  "playstation-deadstation-1": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/tyrannotorus/emulator-deadstation-1",
-   "readme": "a03640fdeda9",
+   "readme": "559c867c578b",
    "description": "Deadstation - A PS1 emulator for Trimui Brick / Hammer",
    "pak_description": "A performance-focused PlayStation emulator with local multiplayer and recomp modules.",
    "archived": false,
@@ -4421,6 +4571,18 @@
    "source": true
   }
  },
+ "pocket-native": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/whovian64/pocket-native",
+   "readme": "85b60bde5de8",
+   "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
  "pocket-rocket": {
   "date": "2026-12-22",
   "snap": {
@@ -4458,10 +4620,10 @@
   }
  },
  "pocket-ui": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/robbyczgw-cla/pocket-ui",
-   "readme": "c774d0012694",
+   "readme": "b0ed27f3df2a",
    "description": "pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped.",
    "pak_description": null,
    "archived": false,
@@ -4482,10 +4644,10 @@
   }
  },
  "pocketpads": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/prone/pocketpads",
-   "readme": "c29a2a013052",
+   "readme": "1e52e9081c41",
    "description": "16-pad sample sequencer and sampler for the TrimUI Smart Pro handheld",
    "pak_description": null,
    "archived": false,
@@ -4734,11 +4896,23 @@
   }
  },
  "project-aether": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/AeolusUX/ProjectAether",
-   "readme": "950714560b87",
+   "readme": "b07fca6870f8",
    "description": "Native ARM64/Linux static recompilation runtime for God of War: Chains of Olympus and Ghost of Sparta on retro handhelds.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
+  }
+ },
+ "prolink-lights": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/TheDJLabToronto/prolink-lights",
+   "readme": "1c3dcc9156b3",
+   "description": "Rekordbox/PRO DJ LINK-driven Nanoleaf, Govee and Brick Pro lighting for macOS, Raspberry Pi and TrimUI Brick Pro",
    "pak_description": null,
    "archived": false,
    "unreachable": false,
@@ -4752,10 +4926,10 @@
   }
  },
  "psp-deadstation-portable": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/tyrannotorus/emulator-deadstation-portable",
-   "readme": "b3ff1b89587e",
+   "readme": "035afe6dec40",
    "description": "A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules",
    "pak_description": "A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules.",
    "archived": false,
@@ -5022,11 +5196,11 @@
   }
  },
  "retsurf": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/mxmgorin/retsurf",
-   "readme": "9b282f6c1258",
-   "description": "Web browser for handhelds and beyond, built on Servo. Runs on Miyoo, Anbernic and TrimUI handhelds, Kindle, Android and desktop",
+   "readme": "580b1151c34b",
+   "description": "Gamepad-first web browser for retro handhelds and beyond, built on Servo in Rust. Ad blocking, link hints, Game Mode. Runs on 128 MB RAM, Kindle, Android, Linux, Windows and macOS.",
    "pak_description": null,
    "archived": false,
    "unreachable": false,
@@ -5238,10 +5412,10 @@
   }
  },
  "save-sync-1dex6": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/1DeX6/save-sync",
-   "readme": "8d4ec2bed61a",
+   "readme": "4245db304d8d",
    "description": "Save Sync — automatic cloud synchronization of game saves, save states and favorites, ROM management, downloads and game collection updates for retro gaming on Batocera, KNULLI and Recalbox. Play on one device, continue on another from the same spot",
    "pak_description": null,
    "archived": false,
@@ -5328,10 +5502,10 @@
   }
  },
  "sdlreader": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/Helaas/SDLReader-brick",
-   "readme": "fe49dd4da7be",
+   "readme": "58c57388149f",
    "description": "A cross-platform document reader for PDF, CBZ, CBR, MOBI and EPUB files, built with SDL2 and MuPDF, supporting embedded devices like Trimui Brick and desktop platforms.",
    "pak_description": "Read PDF, CBZ/ZIP & CBR/RAR comic archives, EPUB, MOBI, plain text, and standalone image files with smooth navigation, zoom, rotation, and mirroring. SDLReader is a lightweight viewer for TG5040, TG5050, MY355, and H700 devices running NextUI, built on SDL2 and MuPDF.",
    "archived": false,
@@ -5478,10 +5652,10 @@
   }
  },
  "slot-brick-luka-sj": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/luka-sj/slot-brick",
-   "readme": "a2d179615e75",
+   "readme": "baa4dd893dfd",
    "description": "A bespoke, Game Boy-centric CFW for TrimUI Brick (non-pro variants).",
    "pak_description": null,
    "archived": false,
@@ -5559,6 +5733,18 @@
    "archived": false,
    "unreachable": false,
    "source": false
+  }
+ },
+ "sp1-quartet": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/sydilaxe/Trimui-SP-1Quartet-dev",
+   "readme": "95ef0e2b1000",
+   "description": null,
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": true
   }
  },
  "specular": {
@@ -5687,13 +5873,25 @@
    "source": false
   }
  },
+ "startide": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/noerdk/startide",
+   "readme": "4df9ab65f085",
+   "description": "A pocket ambient instrument for the Miyoo Mini Plus: granular clouds, a cathedral reverb and warm tape, painted as a slow evening in pixel art.",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": false
+  }
+ },
  "startup-speeder-upper": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/pvaibhav/nextui-startup-speeder-upper-pak",
-   "readme": "fedf55f67047",
+   "readme": "912ef2b247f4",
    "description": "Makes the TrimUI Brick, Brick Hammer and Brick Pro start in under 6 seconds instead of 15. A NextUI pak.",
-   "pak_description": "Makes the TrimUI Brick, Brick Hammer and Brick Pro start in under 6 seconds instead of 15. One button to speed up, one button to undo.",
+   "pak_description": "Makes the TrimUI Brick, Brick Hammer and Brick Pro start in about 2.5 seconds instead of 15. One button to speed up, one button to undo.",
    "archived": false,
    "unreachable": false,
    "source": true
@@ -5915,6 +6113,18 @@
    "source": false
   }
  },
+ "tiinolebrick": {
+  "date": "2026-12-25",
+  "snap": {
+   "repo": "https://github.com/shnuggleberry/TiinoLeBrick",
+   "readme": "0e83fecedb09",
+   "description": "Downloads for TiinoLeBrick, a small Windows app for the TrimUI Brick Pro's SD card",
+   "pak_description": null,
+   "archived": false,
+   "unreachable": false,
+   "source": false
+  }
+ },
  "tiktok-trimui-brick-pro-cac-loai-multi-fw-stock-os": {
   "date": "2026-12-22",
   "snap": {
@@ -6006,10 +6216,10 @@
   }
  },
  "trimhack": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Trimui-Trimhack-dev",
-   "readme": "e3c145eedb2f",
+   "readme": "41601441aad2",
    "description": null,
    "pak_description": null,
    "archived": false,
@@ -6354,10 +6564,10 @@
   }
  },
  "trimui-columbiastreet": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Trimui-Columbiastreet-dev",
-   "readme": "ed6ce55a8001",
+   "readme": "dae6aba04d42",
    "description": null,
    "pak_description": null,
    "archived": false,
@@ -6366,10 +6576,10 @@
   }
  },
  "trimui-conduit": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Trimui-Conduit-dev",
-   "readme": "ca398ee3cf13",
+   "readme": "7fd2e1811553",
    "description": "Sampler/looper for Trimui",
    "pak_description": null,
    "archived": false,
@@ -6450,10 +6660,10 @@
   }
  },
  "trimui-hi5": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Trimui-Hi5-dev",
-   "readme": "10917b0ecec1",
+   "readme": "d9467ca96f4b",
    "description": "Hi5 build for Trimui",
    "pak_description": null,
    "archived": false,
@@ -6486,10 +6696,10 @@
   }
  },
  "trimui-jaffedrone": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Trimui-Jaffedrone-dev",
-   "readme": "cdd0d666495d",
+   "readme": "7964df6da4e2",
    "description": null,
    "pak_description": null,
    "archived": false,
@@ -6534,10 +6744,10 @@
   }
  },
  "trimui-radioscan": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Trimui-RadioScan-dev",
-   "readme": "2640516b0d5d",
+   "readme": "1665e3b0ce56",
    "description": "Trimui build of RadioScan",
    "pak_description": null,
    "archived": false,
@@ -6654,10 +6864,10 @@
   }
  },
  "trimui-trimfx": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/sydilaxe/Trimui-Trimfx-dev",
-   "readme": "b698f5650d4c",
+   "readme": "888800065579",
    "description": "Trimui MultiFX engine",
    "pak_description": null,
    "archived": false,
@@ -6702,7 +6912,7 @@
   }
  },
  "trimulli": {
-  "date": "2026-11-24",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/am0k161/trimulli",
    "readme": null,
@@ -6912,10 +7122,10 @@
   }
  },
  "wakapod-nextui": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/jeremieb/wakapod-clients",
-   "readme": "a32f923f3450",
+   "readme": "9d1e105b5a47",
    "description": "Wakapod Alternate Clients",
    "pak_description": "Your Wakapod podcasts: feed, subscriptions, folders, queue and player, in sync with the other Wakapod apps. Sign in at wakapod.app/link.",
    "archived": false,
@@ -7182,10 +7392,10 @@
   }
  },
  "zyperos": {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "snap": {
    "repo": "https://github.com/tarikbc/ZyperOS",
-   "readme": "046ff1e38412",
+   "readme": "88d6bbc74c18",
    "description": "A fast, light OS for retro handhelds: the GKD Pixel 2, the TrimUI Brick, Brick Pro, Smart Pro and Smart Pro S, the R36S and its family, the BatleXP G350, the Powkiddy RGB20S and the Anbernic RG35XX SP. Forty-five systems, PortMaster ports, and your music, audiobooks and videos. 🇧🇷",
    "pak_description": null,
    "archived": false,

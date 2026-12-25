@@ -175,6 +175,12 @@
  },
  {
   "date": "2026-12-25",
+  "id": "tiinolebrick",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
   "id": "thortracker",
   "what": "release",
   "detail": "v1.4.0"
@@ -190,6 +196,18 @@
   "id": "startup-speeder-upper",
   "what": "release",
   "detail": "2.0.1"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "startide",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
+  "id": "sp1-quartet",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-25",
@@ -217,6 +235,12 @@
  },
  {
   "date": "2026-12-25",
+  "id": "prolink-lights",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
   "id": "pocket-ui",
   "what": "release",
   "detail": "brick-parts-1.0.1"
@@ -232,6 +256,12 @@
   "id": "pocket-ui",
   "what": "release",
   "detail": "usage-2"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "pocket-native",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-25",
@@ -313,9 +343,27 @@
  },
  {
   "date": "2026-12-25",
+  "id": "nxt-retro-2048",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
   "id": "norns-handheld",
   "what": "release",
   "detail": "v0.1.11"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "nextui-pvaibhav",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
+  "id": "muos-ink",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-25",
@@ -337,6 +385,12 @@
  },
  {
   "date": "2026-12-25",
+  "id": "hatchery",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
   "id": "gizlet-os",
   "what": "release",
   "detail": "v0.32.0"
@@ -352,6 +406,18 @@
   "id": "gizlet-os",
   "what": "release",
   "detail": "v0.34.0"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "gba-duo",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
+  "id": "gabagool",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-25",
@@ -397,6 +463,24 @@
  },
  {
   "date": "2026-12-25",
+  "id": "crystal-descent",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
+  "id": "cellseq-smartpro",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
+  "id": "brkchrd",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
   "id": "bricktodap",
   "what": "release",
   "detail": "v0.1.5"
@@ -439,9 +523,27 @@
  },
  {
   "date": "2026-12-25",
+  "id": "brick-snake",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
+  "id": "brick-mines",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-25",
   "id": "amalthea",
   "what": "release",
   "detail": "build-264"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "aether-deck",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-22",
@@ -1096,107 +1198,5 @@
   "id": "br34kspam",
   "what": "added",
   "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "bitline",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-244"
- },
- {
-  "date": "2026-12-22",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-246"
- },
- {
-  "date": "2026-12-22",
-  "id": "amalthea",
-  "what": "release",
-  "detail": "build-257"
- },
- {
-  "date": "2026-12-22",
-  "id": "am2arm",
-  "what": "release",
-  "detail": "v1.6.5"
- },
- {
-  "date": "2026-12-22",
-  "id": "alice-field",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-19",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "v1.1.2"
- },
- {
-  "date": "2026-12-19",
-  "id": "zyperos",
-  "what": "release",
-  "detail": "v1.1.2-rc.3"
- },
- {
-  "date": "2026-12-19",
-  "id": "wakapod-nextui",
-  "what": "release",
-  "detail": "v0.1.7"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimui-radioscan",
-  "what": "release",
-  "detail": "v1.0"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimui-radioscan",
-  "what": "licence",
-  "detail": "None -> GPL-3.0"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimui-jaffedrone",
-  "what": "release",
-  "detail": "v1.1"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimui-conduit",
-  "what": "release",
-  "detail": "v1.1"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimui-conduit",
-  "what": "release",
-  "detail": "v1.2"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimui-columbiastreet",
-  "what": "release",
-  "detail": "v0.8.0"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimpod-classic",
-  "what": "release",
-  "detail": "v1.1.3"
- },
- {
-  "date": "2026-12-19",
-  "id": "trimhack",
-  "what": "release",
-  "detail": "v0.6.0"
  }
 ]

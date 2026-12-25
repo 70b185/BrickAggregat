@@ -89,6 +89,14 @@ All `[hw]` in {tbr-audio}:
   playback module (Brick out to the computer), never both. KNULLI's own USB Mode setting has to be off first, and a
   plain wall charger on that port carries no data `[doc]` {m8-headless-trimui}.
 
+- **An iPad or computer on the bottom port, on muOS**: brickio ports the USB Audio Class 2 and MIDI gadget functions
+  of Linux 5.15 to the 4.9.191 kernel as modules, so the handheld is a class-compliant device without a driver on the
+  other side. On a Brick Pro with an iPad (2026-12-22) recording, sampling and MIDI in both directions worked without
+  dropouts `[hw]` {brickio-ipad}; the plain Brick is still to be tried.
+- **Why audio goes one way at a time**: the port's controller driver gives a gadget one isochronous endpoint, which
+  cannot send and receive at once. MIDI uses bulk endpoints and runs both ways beside the audio. One millisecond of
+  audio has to fit into 1024 bytes: at 48 kHz up to 8 channels at 16 bit or 6 at 24 bit `[src]` {brickio-ipad}.
+
 ## USB MIDI
 
 - ALSA raw MIDI: scan `/dev/snd/midiC*D*`, open `O_RDWR | O_NONBLOCK`, rescan every second or two for hot-plug,

@@ -23,21 +23,15 @@ a device, write the answer into the right page with device, firmware version and
 <tbody>
 <tr>
 <td>Q1</td>
-<td><strong>Can the Brick's bottom USB-C port be a sound card and MIDI device for a computer or iPad?</strong> A FunctionFS probe found no USB audio/MIDI gadget in the kernel and could not bind isochronous endpoints both ways; OZMA's README says its Brick plays into an iPad over USB as sound card and MIDI port. Is OZMA using bulk endpoints with its own protocol, a one-way isochronous stream, or something else? On KNULLI, m8-headless-trimui gets one direction at a time from UAC2 modules it builds for kernel 4.9.191; both ways at once is still unreported.</td>
-<td>Recording a Brick straight into a DAW</td>
-<td><a class="src" href="SOURCES.html#tbr-hw">[tbr-hw]</a> <a class="src" href="SOURCES.html#ozma">[ozma]</a> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a></td>
+<td><strong>Can the Brick's bottom USB-C port carry audio in both directions at once?</strong> One direction plus MIDI both ways is settled: brickio's gadget modules did it on a Brick Pro with an iPad (muOS, 2026-12-22), m8-headless-trimui does one-way audio on KNULLI (see <a href="audio-midi.html#usb-ports">audio-midi.md</a>). The controller driver offers one isochronous endpoint, so both ways would need another kernel or a protocol over bulk endpoints. Still open: does brickio's version work on the plain Brick, and how does OZMA do it?</td>
+<td>Recording a Brick straight into a DAW while playing back from it</td>
+<td><a class="src" href="SOURCES.html#brickio-ipad">[brickio-ipad]</a> <a class="src" href="SOURCES.html#ozma">[ozma]</a> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a></td>
 </tr>
 <tr>
 <td>Q3</td>
 <td><strong>Does the Brick Hammer have the Brick's 14-LED layout?</strong></td>
 <td>LED meters and feedback</td>
 <td><a class="src" href="SOURCES.html#tbr-hw">[tbr-hw]</a> <a class="src" href="SOURCES.html#ledoh">[ledoh]</a></td>
-</tr>
-<tr>
-<td>Q4</td>
-<td><strong>Brick Pro L2/R2: analog or digital?</strong> Spec sheets disagree</td>
-<td>expressive control in instruments</td>
-<td><a class="src" href="SOURCES.html#tbr-hw">[tbr-hw]</a></td>
 </tr>
 <tr>
 <td>Q5</td>

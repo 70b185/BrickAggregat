@@ -66,133 +66,133 @@
     <link href="https://github.com/sydilaxe/Trimui-Trimfx-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-trimfx-release-v0.7.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Multi-effects engine with USB audio in/out, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro.</summary>
+    <summary>Multi-effects engine with USB audio in/out, looper, preset morphing, modulators that can follow the input, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
   <entry>
     <title>TrimFX: release v0.8.0</title>
     <link href="https://github.com/sydilaxe/Trimui-Trimfx-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-trimfx-release-v0.8.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Multi-effects engine with USB audio in/out, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro.</summary>
+    <summary>Multi-effects engine with USB audio in/out, looper, preset morphing, modulators that can follow the input, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
   <entry>
     <title>TrimFX: release v0.8.1</title>
     <link href="https://github.com/sydilaxe/Trimui-Trimfx-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-trimfx-release-v0.8.1</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Multi-effects engine with USB audio in/out, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro.</summary>
+    <summary>Multi-effects engine with USB audio in/out, looper, preset morphing, modulators that can follow the input, tap tempo and MIDI learn. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
   <entry>
     <title>RadioScan: release v1.1.1</title>
     <link href="https://github.com/sydilaxe/Trimui-RadioScan-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-radioscan-release-v1.1.1</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Rhythm instrument played with internet radio: two stations become voices with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
+    <summary>Rhythm instrument played with internet radio: two stations become voices (live, loop, wavetable, grains or pads) with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
   </entry>
   <entry>
     <title>RadioScan: release v1.2.0</title>
     <link href="https://github.com/sydilaxe/Trimui-RadioScan-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-radioscan-release-v1.2.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Rhythm instrument played with internet radio: two stations become voices with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
+    <summary>Rhythm instrument played with internet radio: two stations become voices (live, loop, wavetable, grains or pads) with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
   </entry>
   <entry>
     <title>RadioScan: release v1.3.0</title>
     <link href="https://github.com/sydilaxe/Trimui-RadioScan-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-radioscan-release-v1.3.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Rhythm instrument played with internet radio: two stations become voices with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
+    <summary>Rhythm instrument played with internet radio: two stations become voices (live, loop, wavetable, grains or pads) with euclidean rhythms, cross-modulation, filter and echo. Live input from a USB audio interface, MIDI learn. muOS.</summary>
   </entry>
   <entry>
     <title>Jaffedrone: release v1.3</title>
     <link href="https://github.com/sydilaxe/Trimui-Jaffedrone-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-jaffedrone-release-v1.3</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-string drone instrument. muOS on Brick, Hammer and Brick Pro.</summary>
+    <summary>Five-string drone instrument with bowed, struck and sung voices, Scala tunings and an evolving chord progression. An iPad on the bottom port can record it. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
   <entry>
     <title>Jaffedrone: release v1.4</title>
     <link href="https://github.com/sydilaxe/Trimui-Jaffedrone-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-jaffedrone-release-v1.4</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-string drone instrument. muOS on Brick, Hammer and Brick Pro.</summary>
+    <summary>Five-string drone instrument with bowed, struck and sung voices, Scala tunings and an evolving chord progression. An iPad on the bottom port can record it. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
   <entry>
     <title>Jaffedrone: release v1.5</title>
     <link href="https://github.com/sydilaxe/Trimui-Jaffedrone-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-jaffedrone-release-v1.5</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-string drone instrument. muOS on Brick, Hammer and Brick Pro.</summary>
+    <summary>Five-string drone instrument with bowed, struck and sung voices, Scala tunings and an evolving chord progression. An iPad on the bottom port can record it. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
   <entry>
     <title>Jaffedrone: licence None -&gt; MIT</title>
     <link href="https://github.com/sydilaxe/Trimui-Jaffedrone-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-jaffedrone-licence-None -&gt; MIT</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-string drone instrument. muOS on Brick, Hammer and Brick Pro.</summary>
+    <summary>Five-string drone instrument with bowed, struck and sung voices, Scala tunings and an evolving chord progression. An iPad on the bottom port can record it. muOS on Brick, Hammer and Brick Pro.</summary>
   </entry>
   <entry>
     <title>HI5: release v0.9.0</title>
     <link href="https://github.com/sydilaxe/Trimui-Hi5-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-hi5-release-v0.9.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-voice FM glitch beat generator with euclidean sequencing, clock output, Wi-Fi tempo sync between units and USB MIDI clock in and out. muOS.</summary>
+    <summary>Five-voice FM glitch beat generator with euclidean or step sequencing, fills, recording, clock output, Wi-Fi tempo sync between units and USB MIDI clock in and out. muOS.</summary>
   </entry>
   <entry>
     <title>HI5: release v0.10.0</title>
     <link href="https://github.com/sydilaxe/Trimui-Hi5-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-hi5-release-v0.10.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-voice FM glitch beat generator with euclidean sequencing, clock output, Wi-Fi tempo sync between units and USB MIDI clock in and out. muOS.</summary>
+    <summary>Five-voice FM glitch beat generator with euclidean or step sequencing, fills, recording, clock output, Wi-Fi tempo sync between units and USB MIDI clock in and out. muOS.</summary>
   </entry>
   <entry>
     <title>HI5: release v0.11.0</title>
     <link href="https://github.com/sydilaxe/Trimui-Hi5-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-hi5-release-v0.11.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-voice FM glitch beat generator with euclidean sequencing, clock output, Wi-Fi tempo sync between units and USB MIDI clock in and out. muOS.</summary>
+    <summary>Five-voice FM glitch beat generator with euclidean or step sequencing, fills, recording, clock output, Wi-Fi tempo sync between units and USB MIDI clock in and out. muOS.</summary>
   </entry>
   <entry>
     <title>Conduit: release v1.5.1</title>
     <link href="https://github.com/sydilaxe/Trimui-Conduit-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-conduit-release-v1.5.1</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Four-track looper/sampler: records from a USB interface or the mic, syncs to MIDI clock. muOS.</summary>
+    <summary>Four-track looper/sampler: records from a USB interface or the mic, time-stretch, scenes, saved sessions, capture of what was just played, sync to MIDI clock. muOS.</summary>
   </entry>
   <entry>
     <title>Conduit: release v1.6</title>
     <link href="https://github.com/sydilaxe/Trimui-Conduit-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-conduit-release-v1.6</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Four-track looper/sampler: records from a USB interface or the mic, syncs to MIDI clock. muOS.</summary>
+    <summary>Four-track looper/sampler: records from a USB interface or the mic, time-stretch, scenes, saved sessions, capture of what was just played, sync to MIDI clock. muOS.</summary>
   </entry>
   <entry>
     <title>Conduit: release v1.7</title>
     <link href="https://github.com/sydilaxe/Trimui-Conduit-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-conduit-release-v1.7</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Four-track looper/sampler: records from a USB interface or the mic, syncs to MIDI clock. muOS.</summary>
+    <summary>Four-track looper/sampler: records from a USB interface or the mic, time-stretch, scenes, saved sessions, capture of what was just played, sync to MIDI clock. muOS.</summary>
   </entry>
   <entry>
     <title>Columbia Street: release v0.10.0</title>
     <link href="https://github.com/sydilaxe/Trimui-Columbiastreet-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-columbiastreet-release-v0.10.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-channel jungle sequencer with MIDI clock in/out and a mono + clock output on the headphone jack. muOS.</summary>
+    <summary>Five-channel jungle sequencer (four sliced breaks and a bass) with euclidean or step lanes, a live performance page, MIDI clock in/out and a mono + clock output on the headphone jack. An iPad on the bottom port can record it. muOS.</summary>
   </entry>
   <entry>
     <title>Columbia Street: release v0.11.0</title>
     <link href="https://github.com/sydilaxe/Trimui-Columbiastreet-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-columbiastreet-release-v0.11.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-channel jungle sequencer with MIDI clock in/out and a mono + clock output on the headphone jack. muOS.</summary>
+    <summary>Five-channel jungle sequencer (four sliced breaks and a bass) with euclidean or step lanes, a live performance page, MIDI clock in/out and a mono + clock output on the headphone jack. An iPad on the bottom port can record it. muOS.</summary>
   </entry>
   <entry>
     <title>Columbia Street: release v0.12.0</title>
     <link href="https://github.com/sydilaxe/Trimui-Columbiastreet-dev"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-trimui-columbiastreet-release-v0.12.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Five-channel jungle sequencer with MIDI clock in/out and a mono + clock output on the headphone jack. muOS.</summary>
+    <summary>Five-channel jungle sequencer (four sliced breaks and a bass) with euclidean or step lanes, a live performance page, MIDI clock in/out and a mono + clock output on the headphone jack. An iPad on the bottom port can record it. muOS.</summary>
   </entry>
   <entry>
     <title>Trimhack: release v0.6.1</title>
@@ -209,6 +209,13 @@
     <summary></summary>
   </entry>
   <entry>
+    <title>TiinoLeBrick: new in the index</title>
+    <link href="https://github.com/shnuggleberry/TiinoLeBrick"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-tiinolebrick-added-</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Windows program that manages the games and saves on a Brick Pro&#x27;s SD card. Downloads only, no source in the repo.</summary>
+  </entry>
+  <entry>
     <title>ThorTracker: release v1.4.0</title>
     <link href="https://github.com/esko997/thortracker"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-thortracker-release-v1.4.0</id>
@@ -220,14 +227,28 @@
     <link href="https://github.com/pvaibhav/nextui-startup-speeder-upper-pak"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-startup-speeder-upper-release-2.0.0</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Makes the TrimUI Brick, Brick Hammer and Brick Pro start in under 6 seconds instead of 15. A NextUI pak.</summary>
+    <summary>Shortens the start from about 15 to 2.5 seconds on the Brick, Hammer and Brick Pro with TrimUI firmware 1.1.1, and can be undone. NextUI pak; a web installer covers stock, spruce, CrossMix and MinUI.</summary>
   </entry>
   <entry>
     <title>Startup Speeder Upper: release 2.0.1</title>
     <link href="https://github.com/pvaibhav/nextui-startup-speeder-upper-pak"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-startup-speeder-upper-release-2.0.1</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Makes the TrimUI Brick, Brick Hammer and Brick Pro start in under 6 seconds instead of 15. A NextUI pak.</summary>
+    <summary>Shortens the start from about 15 to 2.5 seconds on the Brick, Hammer and Brick Pro with TrimUI firmware 1.1.1, and can be undone. NextUI pak; a web installer covers stock, spruce, CrossMix and MinUI.</summary>
+  </entry>
+  <entry>
+    <title>Startide: new in the index</title>
+    <link href="https://github.com/noerdk/startide"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-startide-added-</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Ambient instrument that plays itself and lets you play along: granular clouds, long reverb and tape, network MIDI over Wi-Fi, LEDs and sticks used on the Brick and Brick Pro. KNULLI (tested on a Brick Pro), also for the Miyoo Mini. Releases only, no source in the repo.</summary>
+  </entry>
+  <entry>
+    <title>Quartet: new in the index</title>
+    <link href="https://github.com/sydilaxe/Trimui-SP-1Quartet-dev"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-sp1-quartet-added-</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Plays, edits and stores sounds on one to four Teenage Engineering SP-1s running the Quartet firmware, over a USB hub on the top port; shares a MIDI keyboard among them. The SP-1s make the sound. muOS, run on a Brick Pro.</summary>
   </entry>
   <entry>
     <title>Slotlike: release v2.0.7</title>
@@ -258,6 +279,13 @@
     <summary>A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules</summary>
   </entry>
   <entry>
+    <title>Prolink Lights: new in the index</title>
+    <link href="https://github.com/TheDJLabToronto/prolink-lights"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-prolink-lights-added-</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Light show for Nanoleaf and Govee lamps that follows the rekordbox analysis of the track on CDJs over Pro DJ Link. Runs on its own on a Brick Pro with spruceOS; also for macOS and the Raspberry Pi.</summary>
+  </entry>
+  <entry>
     <title>pocket-ui: release brick-parts-1.0.1</title>
     <link href="https://github.com/robbyczgw-cla/pocket-ui"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-pocket-ui-release-brick-parts-1.0.1</id>
@@ -277,6 +305,13 @@
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-pocket-ui-release-usage-2</id>
     <updated>2026-12-25T00:00:00Z</updated>
     <summary>pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped.</summary>
+  </entry>
+  <entry>
+    <title>Pocket Native: new in the index</title>
+    <link href="https://github.com/whovian64/pocket-native"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-pocket-native-added-</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Rebuilds Nintendo 3DS games from your own copies as native programs for Linux handhelds. Played by testers on the Brick, Brick Pro and Smart Pro; some games may crash there.</summary>
   </entry>
   <entry>
     <title>Playstation (Deadstation 1): release 1.1.0</title>
@@ -304,7 +339,7 @@
     <link href="https://github.com/frogCaller/Pietato"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-pietato-release-v1.3.1</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Media centre for the Raspberry Pi (TV, music, radio, photos) with its own setup for the Brick Pro, which needs the Debian image from the repo first.</summary>
+    <summary>Media centre for the Raspberry Pi (TV, music, radio, photos, AirPlay) with a ready card image for the Brick Pro.</summary>
   </entry>
   <entry>
     <title>NXT Retro Tube: release v2.9</title>
@@ -318,21 +353,21 @@
     <link href="https://github.com/SpringThong/NXT-Retro-Music"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-nxt-retro-music-release-v2.6.1</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only.</summary>
+    <summary>Player for local files and YouTube Music with bilingual lyrics, themes and USB DAC output. New versions are for the stock OS on the Brick Pro and Smart Pro S; the NextUI and NX Redux builds stay at 2.5.3.</summary>
   </entry>
   <entry>
     <title>NXT Retro Music: release v2.7</title>
     <link href="https://github.com/SpringThong/NXT-Retro-Music"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-nxt-retro-music-release-v2.7</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only.</summary>
+    <summary>Player for local files and YouTube Music with bilingual lyrics, themes and USB DAC output. New versions are for the stock OS on the Brick Pro and Smart Pro S; the NextUI and NX Redux builds stay at 2.5.3.</summary>
   </entry>
   <entry>
     <title>NXT Retro Music: release v2.9</title>
     <link href="https://github.com/SpringThong/NXT-Retro-Music"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-nxt-retro-music-release-v2.9</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Player for local files and online sources with bilingual lyrics, themes and USB DAC output (bit-perfect and DSD options). Tested by its author on the Brick Pro only.</summary>
+    <summary>Player for local files and YouTube Music with bilingual lyrics, themes and USB DAC output. New versions are for the stock OS on the Brick Pro and Smart Pro S; the NextUI and NX Redux builds stay at 2.5.3.</summary>
   </entry>
   <entry>
     <title>NXT Retro Launcher: release v2.8.10</title>
@@ -370,6 +405,13 @@
     <summary></summary>
   </entry>
   <entry>
+    <title>NXT Retro 2048: new in the index</title>
+    <link href="https://github.com/SpringThong/NXT-Retro-2048"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-nxt-retro-2048-added-</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>2048 for the Brick Pro and Smart Pro S stock OS, in Vietnamese; installs from the NXT Retro Launcher&#x27;s store.</summary>
+  </entry>
+  <entry>
     <title>norns handheld: release v0.1.11</title>
     <link href="https://github.com/seajaysec/norns-handheld"/>
     <id>https://70b185.github.io/BrickAggregat/#2026-12-25-norns-handheld-release-v0.1.11</id>
@@ -377,52 +419,10 @@
     <summary>Runs the monome norns environment and its script library on handhelds. NextUI pak for the Brick and Brick Pro (tested on the Brick Pro only), PortMaster build for Anbernic. Pre-release.</summary>
   </entry>
   <entry>
-    <title>JukaHubV2: release JukaHub-20261225051403</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-jukahubv2-release-JukaHub-20261225051403</id>
+    <title>NextUI (pvaibhav fork): new in the index</title>
+    <link href="https://github.com/pvaibhav/NextUI"/>
+    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-nextui-pvaibhav-added-</id>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261225065652</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-jukahubv2-release-JukaHub-20261225065652</id>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>JukaHubV2: release JukaHub-20261225070607</title>
-    <link href="https://github.com/jukaLang/JukaHubV2"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-jukahubv2-release-JukaHub-20261225070607</id>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer</summary>
-  </entry>
-  <entry>
-    <title>Gizlet OS: release v0.32.0</title>
-    <link href="https://github.com/gizlet/os"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-gizlet-os-release-v0.32.0</id>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Debian-based system with a current mainline kernel for several ARM handheld families including the Brick Pro: game launcher, app store, Flutter apps, PipeWire audio.</summary>
-  </entry>
-  <entry>
-    <title>Gizlet OS: release v0.33.0</title>
-    <link href="https://github.com/gizlet/os"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-gizlet-os-release-v0.33.0</id>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Debian-based system with a current mainline kernel for several ARM handheld families including the Brick Pro: game launcher, app store, Flutter apps, PipeWire audio.</summary>
-  </entry>
-  <entry>
-    <title>Gizlet OS: release v0.34.0</title>
-    <link href="https://github.com/gizlet/os"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-gizlet-os-release-v0.34.0</id>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Debian-based system with a current mainline kernel for several ARM handheld families including the Brick Pro: game launcher, app store, Flutter apps, PipeWire audio.</summary>
-  </entry>
-  <entry>
-    <title>FEZ: release v1.0.1</title>
-    <link href="https://github.com/jonphilpott/fez"/>
-    <id>https://70b185.github.io/BrickAggregat/#2026-12-25-fez-release-v1.0.1</id>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Virtual-analog synth voice programmed in a small Forth-like language, with tape delay, sampling buffer and modulation. Also on desktop.</summary>
+    <summary>Experimental NextUI fork with its own releases and updater: lower power use in games, display colour calibration (profile for the Brick Pro), power-off timeout, DOSBox Pure. For stable use its author points to the official NextUI.</summary>
   </entry>
 </feed>

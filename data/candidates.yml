@@ -92,3 +92,11 @@ projects:
   name: "MY-DAW 1.7 (David Amo)"
   note: "music studio for Miyoo, Anbernic and TrimUI handhelds; download page not found, video page not readable from the review session"
   seen: '2026-12-22'
+- repo: https://github.com/waxfangs/cut-up
+  name: "CUT-UP"
+  note: "photo collage toy for the Brick Pro with a USB camera; only the picture engine exists so far, the app comes later"
+  seen: '2026-12-25'
+- repo: https://github.com/stunlock90-sudo/m8emu-brick
+  name: "M8EMU for the Brick"
+  note: "port in progress, its README says there is no working release yet"
+  seen: '2026-12-25'

@@ -2,7 +2,7 @@
 
 Custom firmwares, launchers and frontends.
 
-60 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+59 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,6 @@ Custom firmwares, launchers and frontends.
 | [GammaOS Next](https://github.com/TheGammaSqueeze/GammaOSNext) | TheGammaSqueeze | Android distribution for handhelds with a GammaOS Nano release for the TrimUI Brick. | - | v1.4.4-ANBERNICRGDSPLUS | 2026-12-16 | Apache-2.0 (no source) |
 | [Gizlet OS](https://github.com/gizlet/os) | gizlet | Debian-based system with a current mainline kernel for several ARM handheld families including the Brick Pro: game launcher, app store, Flutter apps, PipeWire audio. | - | v0.34.0 | 2026-12-25 | Apache-2.0 |
 | [glui](https://github.com/gabilungu/glui) | gabilungu | A simple system for the TrimUI Brick | - | v0.3.2 | 2026-10-15 | other |
-| [Jawaka](https://github.com/Utility-Muffin-Research-Kitchen/Jawaka) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-25 | MIT |
 | [JukaCrossMix OS](https://github.com/jukaLang/JukaCrossMix-OS) | jukaLang | Juka's Fork of CrossMix OS. Enhanced OS for the TrimUI Smart Pro | - | v1.3.0 | 2026-10-15 | GPL-3.0 |
 | [kiln](https://github.com/mSulleza/kiln) | mSulleza | A minimal launcher for the TrimUI Brick: one static C binary on the framebuffer, autostarted from the SD card. | - | - | 2026-11-08 | no licence |
 | [KNULLI](https://github.com/knulli-cfw/knulli-linux) | knulli-cfw | KNULLI: Batocera-based firmware with EmulationStation, PortMaster and many standalone emulators. Several music apps (GrainBrick, BrickPad, brickchord) target it. | - | 20260511 | 2026-10-01 | GPL-2.0 |
@@ -35,6 +34,7 @@ Custom firmwares, launchers and frontends.
 | [Mosaik](https://github.com/diapolon/mosaik_cfw) | diapolon | Gaming system on microSD for TrimUI Smart Pro and Brick Pro: arcade, emulators, Apps and Linux games with its own launcher. | - | v0.9.116 | 2026-12-11 | GPL-3.0 |
 | [muOS (MustardOS)](https://github.com/MustardOS/internal) | MustardOS | muOS (MustardOS) system internals. Has device configs for the Brick (tui-brick) and Brick Pro (tui-brick-pro); PipeWire audio. The sydilaxe music apps target it. | - | 2606.0_Andromeda | 2026-12-25 | GPL-3.0 |
 | [NextUI](https://github.com/LoveRetro/NextUI) | LoveRetro | MinUI fork that became its own firmware: rebuilt emulation engine, shaders, overlays, Wi-Fi, LED control, Pak Store. The most used launcher on the Brick; platform folder tg5040. PolyForm Noncommercial licence since August 2026. | - | v6.15.0 | 2026-11-12 | other |
+| [NextUI (pvaibhav fork)](https://github.com/pvaibhav/NextUI) | pvaibhav | Experimental NextUI fork with its own releases and updater: lower power use in games, display colour calibration (profile for the Brick Pro), power-off timeout, DOSBox Pure. For stable use its author points to the official NextUI. | - | h700-rc11 | 2026-12-24 | other |
 | [NX Redux](https://github.com/nx-redux/nx-handheld) | nx-redux | NX Redux: NextUI fork with its own app set and UI changes for the Brick, Brick Hammer, Brick Pro and the Smart Pro family. | - | v2.5.1 | 2026-12-25 | GPL-3.0 |
 | [NX Redux (Simplified Chinese)](https://github.com/chaochao0808/nx-handheld-CN) | chaochao0808 | Fork of NX Redux that adds a Simplified Chinese interface through a lookup table at draw time. | - | - | 2026-12-08 | GPL-3.0 |
 | [NXT Retro Launcher](https://github.com/SpringThong/NXT-Retro-Launcher) | SpringThong | Replacement launcher for the stock OS of the Brick Pro and Smart Pro S. Releases only, no source in the repo; Vietnamese. | Stock OS | v2.9.0 | 2026-12-24 | no licence (no source) |
@@ -52,7 +52,6 @@ Custom firmwares, launchers and frontends.
 | [Specular](https://github.com/bravenewaiworld/specular) | bravenewaiworld |  | - | - | 2026-11-18 | GPL-3.0 |
 | [spruceOS](https://github.com/spruceUI/spruceOS) | spruceUI | SD-card layer over the stock system for Miyoo, TrimUI and Anbernic devices, with its own PyUI frontend. | - | v4.7.0 | 2026-12-24 | MIT |
 | [TortOS](https://github.com/ericreinsmidt/TortOS) | ericreinsmidt | Custom firmware for games, music and audiobooks on the Brick and Brick Hammer, configured on the device itself. Built on plastron. | - | v2.4.0 | 2026-12-21 | GPL-3.0 |
-| [trimulli](https://github.com/am0k161/trimulli) | am0k161 | Slimmed KNULLI fork with audio optimisations for the Brick and Smart Pro. | - | - | 2026-11-15 | GPL-2.0 |
 | [yasumuOS](https://github.com/t0mg/yasumuOS) | t0mg | Minimal launcher with parental controls (play time limits, web portal) for muOS. Names the Brick and Smart Pro as supported; tested on an Anbernic RG35XXSP. | muOS | v0.3.3 | 2026-12-23 | MIT |
 | [ZyperOS](https://github.com/tarikbc/ZyperOS) | tarikbc | Fast system for 13 handhelds from one project, including the Brick, Brick Pro and Smart Pro: box art, saves synced between devices, PortMaster ports, music, audiobooks and video. | - | cores-2026-11-16 | 2026-12-25 | GPL-3.0 |
 | [contrarian](https://github.com/ericreinsmidt/contrarian) | ericreinsmidt | A custom firmware for the TrimUI Brick that plays Contra, because what else is there? | - | v1.2 | 2026-08-21 | 0BSD |

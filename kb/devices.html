@@ -167,8 +167,8 @@ SDL maps it without a custom mapping; F1, F2 and HOME need extra handling <code>
 own input daemon with different button numbers ("muOS-Keys") <code>[src]</code> <a class="src" href="SOURCES.html#handkit-platforms">[handkit-platforms]</a>. A user-space input daemon
 for the TrimUI family is in <a class="src" href="SOURCES.html#trimui-inputd">[trimui-inputd]</a>. Per-firmware button numbers: <a class="src" href="SOURCES.html#tbr-input">[tbr-input]</a>.</p>
 <p>Brick Pro, stock 1.1.x: all pad keys arrive on one uinput device, "TRIMUI Player1", created by <code>trimui_inputd</code>;
-without that daemon only the power button is visible. L2 and R2 are axes (0 or 255), HOME is key 172, the FN keys 59
-and 60, the side switch is a switch event <code>[hw]</code> <a class="src" href="SOURCES.html#brickpro-skill">[brickpro-skill]</a>.</p>
+without that daemon only the power button is visible. L2 and R2 are digital: they report as axes, but only as 0 or
+255. HOME is key 172, the FN keys 59 and 60, the side switch is a switch event <code>[hw]</code> <a class="src" href="SOURCES.html#brickpro-skill">[brickpro-skill]</a>.</p>
 <h2>Graphics</h2>
 <p>The GPU is driven through the vendor fbdev driver with no window system; EGL takes native window <code>0</code> <code>[src]</code>.
 OpenGL ES and Vulkan (<code>VK_KHR_display</code>) both ran on a Brick Pro under NextUI <code>[hw]</code> <a class="src" href="SOURCES.html#handkit-platforms">[handkit-platforms]</a>.

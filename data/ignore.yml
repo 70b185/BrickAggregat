@@ -266,8 +266,6 @@ ignore:
   reason: other device only (Miyoo, Anbernic, R36S, Powkiddy, Android, 3DS, PS5)
 - repo: https://github.com/pocketforge-os/recovery
   reason: Smart Pro / Smart Pro S only, no Brick build
-- repo: https://github.com/pvaibhav/NextUI
-  reason: other device (Anbernic H700, R36S, Action Pi)
 - repo: https://github.com/rcdev1987/nextui
   reason: not about TrimUI (name match only)
 - repo: https://github.com/retrotiv/AnberNext
@@ -642,3 +640,37 @@ ignore:
   reason: "video of a stand and grip prototype, not software"
 - url: https://www.youtube.com/watch?v=YJFx6CfNPyc
   reason: "video of Brickglide, part of the listed brickchord"
+- repo: https://github.com/AnushkaPawar25/mosaik_cfw
+  reason: "re-upload of the listed Mosaik (diapolon/mosaik_cfw) with a changed README that sends readers to its own downloads; do not link"
+- repo: https://github.com/AnushkaPawar25/anushkapawar25.github.io
+  reason: "personal site, same account as the Mosaik re-upload; not about the Brick"
+- repo: https://github.com/JoaoAugustoMantovani/horizon-trimui-smart-pro
+  reason: "game port for the Smart Pro only"
+- repo: https://github.com/Multisoft1978/Flick-0.1.4---Mattel-HyperScan-v2.0
+  reason: "Smart Pro S only"
+- repo: https://github.com/Multisoft1978/Sega-Sarurn-rev.2---Ymir-v0.4.3
+  reason: "Smart Pro S only"
+- repo: https://github.com/Padwaywaydonc/polybrik-knulli
+  reason: "PolyBrik fork for the Anbernic RG35XX Pro"
+- repo: https://github.com/Rhevin/nextui-kino-pak
+  reason: "fork of the listed Kino for Anbernic H700 only"
+- repo: https://github.com/SpringThong/Nxt-Retro-Movie
+  reason: "film streaming app that does not say where the films come from"
+- repo: https://github.com/blackfyre/tumblekin
+  reason: "game in development, tried on the Smart Pro at most"
+- repo: https://github.com/houserule/NextUI
+  reason: "copy of the listed pvaibhav/NextUI fork"
+- repo: https://github.com/natloh/h700-ports
+  reason: "Anbernic H700 only"
+- repo: https://github.com/ngerbino2020-afk/trimui-remote-play
+  reason: "Smart Pro only, experimental"
+- repo: https://github.com/phuc1111x/heroes-of-atlantis
+  reason: "Game Boy Advance game, plays in any emulator"
+- url: https://www.youtube.com/watch?v=YaLnSD4bekY
+  reason: "music performance video, no app named"
+- url: https://www.youtube.com/watch?v=Szt_QiV_dG8
+  reason: "short video of listed grosserd5 apps"
+- url: https://www.youtube.com/watch?v=CC6kwQMse9A
+  reason: "short video of listed grosserd5 apps on the Smart Pro"
+- url: https://www.youtube.com/watch?v=WK7zCe4oRYo
+  reason: "performance video from the author of the listed OZMA"

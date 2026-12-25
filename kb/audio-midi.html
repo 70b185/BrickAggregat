@@ -110,10 +110,21 @@ rear port and USB audio support in the kernel; stable builds may not have it yet
   How is listed in <a href="open-questions.html">open-questions.md</a>.</li>
 <li>On the Brick Pro stock kernel too: USB audio and MIDI host drivers and the ALSA sequencer are there, a USB MIDI or
   UAC2 gadget and <code>snd-aloop</code> are not <code>[doc]</code> <a class="src" href="SOURCES.html#brickpro-skill">[brickpro-skill]</a>.</li>
-<li>On KNULLI (kernel 4.9.191) m8-headless-trimui loads UAC2 gadget modules it builds itself and turns the bottom
+<li>
+<p>On KNULLI (kernel 4.9.191) m8-headless-trimui loads UAC2 gadget modules it builds itself and turns the bottom
   port into a USB sound card, but <strong>one direction at a time</strong>: a capture module (computer or phone into the Brick) or a
   playback module (Brick out to the computer), never both. KNULLI's own USB Mode setting has to be off first, and a
-  plain wall charger on that port carries no data <code>[doc]</code> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a>.</li>
+  plain wall charger on that port carries no data <code>[doc]</code> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a>.</p>
+</li>
+<li>
+<p><strong>An iPad or computer on the bottom port, on muOS</strong>: brickio ports the USB Audio Class 2 and MIDI gadget functions
+  of Linux 5.15 to the 4.9.191 kernel as modules, so the handheld is a class-compliant device without a driver on the
+  other side. On a Brick Pro with an iPad (2026-12-22) recording, sampling and MIDI in both directions worked without
+  dropouts <code>[hw]</code> <a class="src" href="SOURCES.html#brickio-ipad">[brickio-ipad]</a>; the plain Brick is still to be tried.</p>
+</li>
+<li><strong>Why audio goes one way at a time</strong>: the port's controller driver gives a gadget one isochronous endpoint, which
+  cannot send and receive at once. MIDI uses bulk endpoints and runs both ways beside the audio. One millisecond of
+  audio has to fit into 1024 bytes: at 48 kHz up to 8 channels at 16 bit or 6 at 24 bit <code>[src]</code> <a class="src" href="SOURCES.html#brickio-ipad">[brickio-ipad]</a>.</li>
 </ul>
 <h2>USB MIDI</h2>
 <ul>

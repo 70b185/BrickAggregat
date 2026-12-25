@@ -2,7 +2,7 @@
 
 Emulator paks and cores.
 
-61 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+62 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@ Emulator paks and cores.
 | [Game & Watch (MAME) pak](https://github.com/nickticket2u/nextui-gw-mame-pak) | nickticket2u | Native MAME 0.223 reduced to the Game & Watch titles with faster LCD drawing, built from source as a NextUI pak. | NextUI | v0.2.0 | 2026-11-23 | no licence |
 | [Gamebuino Classic pak](https://github.com/wil-low/nextui-gbuc-pak) | wil-low | NextUI Gamebuino Classic Pak | NextUI | v1.1.0 | 2026-12-18 | MIT (scripts) |
 | [Gametank](https://github.com/Sundownersport/nextui-gametank-pak) | Sundownersport | GameTankEmulator standalone pak for NextUI (aarch64) | NextUI, spruce | v1.0.1 | 2026-10-10 | MIT (scripts) |
+| [GBADuo](https://github.com/khumam/gba-duo) | khumam | Game Boy, Game Boy Color and Game Boy Advance player with companion screens that read the running game. Packages target the Brick, but it has not been tested on one yet. | NextUI, NX Redux, CrossMix, PortMaster | v1.0.8 | 2026-12-24 | GPL-3.0 |
 | [j2me-native](https://github.com/aweigit/j2me-native) | aweigit | Java ME phone games without an Android layer: a port of the phoneME virtual machine for the Brick, Miyoo Flip and Miyoo Mini. | - | 1.0 | 2026-12-09 | no licence |
 | [Magnavox Odyssey 2/Philips Videopac](https://github.com/tsolfan/libretro-o2em-nextui) | tsolfan | Port of O2EM to the libretro API, an Odyssey 2 / VideoPac emulator. | NextUI | v1.0.0 | 2026-11-07 | other |
 | [Mega Duck](https://github.com/evolver79/nextui-megaduck-pak) | evolver79 | Mega Duck / Cougar Boy emulator pak for NextUI (SameDuck core) | NextUI | v1.0.1 | 2026-11-20 | MIT (scripts) |

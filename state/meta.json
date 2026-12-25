@@ -549,6 +549,94 @@
   "fork": false,
   "readme_blob": "a082e1e2d3d6"
  },
+ "https://github.com/BrandonKowalski/gabagool": {
+  "head": "2a8494706ac76a9a7b75875cfe3f62506c7961d1",
+  "last_commit": "2026-12-22",
+  "files": 171,
+  "code_files": 153,
+  "script_files": 3,
+  "binary_files": 0,
+  "readme_blob": "9c9485048bf9",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "58a7f89b37ba",
+  "tags": [
+   "v3.2.0",
+   "v3.3.0",
+   "v3.3.1",
+   "v3.4.0",
+   "v3.5.0"
+  ],
+  "tags_all": [
+   "v2.7.3",
+   "v2.7.4",
+   "v2.8.0",
+   "v2.8.1",
+   "v2.8.2",
+   "v2.8.3",
+   "v2.8.4",
+   "v2.8.5",
+   "v2.9.0",
+   "v2.9.1",
+   "v2.9.2",
+   "v2.9.3",
+   "v2.9.4",
+   "v2.9.5",
+   "v2.9.6",
+   "v2.10.0",
+   "v2.10.1",
+   "v2.11.0",
+   "v2.12.0",
+   "v2.13.0",
+   "v2.13.1",
+   "v2.13.2",
+   "v2.13.3",
+   "v2.13.4",
+   "v2.13.5",
+   "v2.13.6",
+   "v2.13.7",
+   "v2.14.0",
+   "v2.15.0",
+   "v2.16.0",
+   "v2.17.0",
+   "v2.18.0",
+   "v2.19.0",
+   "v2.20.0",
+   "v2.21.0",
+   "v2.22.0",
+   "v2.23.0",
+   "v2.24.0",
+   "v2.25.0",
+   "v2.26.0",
+   "v2.26.1",
+   "v2.26.2",
+   "v2.26.3",
+   "v2.26.4",
+   "v2.26.5",
+   "v2.26.6",
+   "v2.27.0",
+   "v2.27.1",
+   "v2.28.0",
+   "v2.29.0",
+   "v2.30.0",
+   "v3.0.0",
+   "v3.0.1",
+   "v3.1.0",
+   "v3.1.1",
+   "v3.2.0",
+   "v3.3.0",
+   "v3.3.1",
+   "v3.4.0",
+   "v3.5.0"
+  ],
+  "checked": "2026-12-25",
+  "description": "Revenge is like serving cold cuts.",
+  "stars": 16,
+  "created": "2025-04-30",
+  "pushed": "2026-12-23",
+  "fork": false
+ },
  "https://github.com/BrandonKowalski/nextui-game-manager": {
   "head": "0b5a1795a9e782cb3114c883af5ad98b879eb45d",
   "last_commit": "2026-07-16",
@@ -981,6 +1069,35 @@
   "fork": true,
   "readme_blob": "9546eb9a239e"
  },
+ "https://github.com/Dasqez/muos-ink": {
+  "head": "669da3c471c9c520c38aac761653cbd5eb2384c0",
+  "last_commit": "2026-12-24",
+  "files": 109,
+  "code_files": 47,
+  "script_files": 4,
+  "binary_files": 6,
+  "readme_blob": "8fdb536b2735",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "e52b3d9826c7",
+  "tags": [
+   "v4.2.0",
+   "v4.8.1",
+   "v4.9.0"
+  ],
+  "tags_all": [
+   "v4.2.0",
+   "v4.8.1",
+   "v4.9.0"
+  ],
+  "checked": "2026-12-25",
+  "description": "Sage Ink and Monochrome Paper for muOS 2612. Illustrated menus, Paper sounds and layouts for 640x480, 720x720 and 1024x768. Optional Ink Tools for SD2 indexing and artwork downloads.",
+  "stars": 1,
+  "created": "2026-12-23",
+  "pushed": "2026-12-24",
+  "fork": false
+ },
  "https://github.com/DecentSamples/decent-sampler-pak": {
   "head": "ebb7c5f168288191b362d88e73c470849b6f7479",
   "last_commit": "2026-12-13",
@@ -1114,7 +1231,7 @@
    "v2.0.0-beta.2"
   ],
   "description": "GrainBrick is a free granular ambient sound instrument for TrimUI Brick. Create evolving textures with granular synthesis, effects and generative sound.",
-  "stars": 428,
+  "stars": 429,
   "created": "2026-10-29",
   "tagset": "f31b3fd35330",
   "tags_all": [
@@ -2402,7 +2519,7 @@
    "v0.11.0"
   ],
   "checked": "2026-12-22",
-  "stars": 35,
+  "stars": 36,
   "created": "2026-11-15",
   "pushed": "2026-12-21",
   "fork": false,
@@ -4077,6 +4194,30 @@
   "fork": false,
   "readme_blob": "2ef5018f5799"
  },
+ "https://github.com/RayceTV/Brick-FM": {
+  "head": "6289cfc1b1c2752190e2010a6f6ef050c6823723",
+  "last_commit": "2026-12-22",
+  "files": 4,
+  "code_files": 0,
+  "script_files": 0,
+  "binary_files": 0,
+  "readme_blob": "8a11f7f603fb",
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "563f14cc7058",
+  "tags": [
+   "v1.6"
+  ],
+  "tags_all": [
+   "v1.6"
+  ],
+  "checked": "2026-12-25",
+  "description": "Back up and flash M-VAVE FM-1 firmware over USB from a TrimUI Brick or Brick Pro running KNULLI. Browse The Firmware Hub and Mutant Cloud together, follow releases, track installs across multiple synths and update Brick FM over Wi-Fi.",
+  "stars": 4,
+  "created": "2026-12-22",
+  "pushed": "2026-12-22",
+  "fork": false
+ },
  "https://github.com/Sanssssssssssssssss/trimui-brick-skill": {
   "head": "2bda4d7cc2409c3cc773735a93fd6ef05683c7f5",
   "last_commit": "2026-12-21",
@@ -4881,6 +5022,31 @@
   "pushed": "2026-12-20",
   "fork": false
  },
+ "https://github.com/SpringThong/NXT-Retro-2048": {
+  "head": "1074baddeb659e6b15375f01b83352e004c642f0",
+  "last_commit": "2026-12-24",
+  "files": 18,
+  "code_files": 2,
+  "script_files": 2,
+  "binary_files": 0,
+  "readme_blob": "9daeae53643c",
+  "license_file": "LICENSE.txt",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "a851fa355624",
+  "tags": [
+   "v1.0"
+  ],
+  "tags_all": [
+   "v1.0"
+  ],
+  "checked": "2026-12-25",
+  "description": "Trò ghép số 2048 cho TrimUI Brick Pro và Smart Pro S · Stock ROM",
+  "stars": 0,
+  "created": "2026-12-23",
+  "pushed": "2026-12-23",
+  "fork": false
+ },
  "https://github.com/SpringThong/NXT-Retro-BookNest": {
   "head": "3eeb9e5339fae001541a131d0729a99da4ab2126",
   "last_commit": "2026-11-01",
@@ -5290,6 +5456,30 @@
   "pushed": "2026-12-17",
   "fork": false
  },
+ "https://github.com/TheDJLabToronto/prolink-lights": {
+  "head": "f3cea479fa49a47740a42c3052dab1b547433bc9",
+  "last_commit": "2026-12-22",
+  "files": 66,
+  "code_files": 34,
+  "script_files": 4,
+  "binary_files": 0,
+  "readme_blob": "1c3dcc9156b3",
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "f053ddb33a01",
+  "tags": [
+   "v0.1.0"
+  ],
+  "tags_all": [
+   "v0.1.0"
+  ],
+  "checked": "2026-12-25",
+  "description": "Rekordbox/PRO DJ LINK-driven Nanoleaf, Govee and Brick Pro lighting for macOS, Raspberry Pi and TrimUI Brick Pro",
+  "stars": 0,
+  "created": "2026-12-23",
+  "pushed": "2026-12-23",
+  "fork": false
+ },
  "https://github.com/TheGammaSqueeze/GammaOSNext": {
   "head": "db03a6686bb0fa24697f632b47f55ee00a01ef2d",
   "last_commit": "2026-12-16",
@@ -5358,7 +5548,7 @@
   ],
   "checked": "2026-12-22",
   "description": "GammaOS Next. Android 14 GSI distribution tailored for handheld gaming consoles. ",
-  "stars": 769,
+  "stars": 770,
   "created": "2025-06-01",
   "pushed": "2026-12-16",
   "fork": false,
@@ -8581,7 +8771,7 @@
    "v1.3.0"
   ],
   "description": "Enhanced OS for the TrimUI Smart Pro",
-  "stars": 1023,
+  "stars": 1025,
   "created": "2024-05-28",
   "script_files": 607,
   "binary_files": 416,
@@ -10142,7 +10332,7 @@
   "description": "The project for academic assessment of Computer graphics",
   "stars": 0,
   "created": "2026-11-24",
-  "pushed": "2026-12-20",
+  "pushed": "2026-12-25",
   "fork": false,
   "readme_blob": "2b36c5f8f2b8"
  },
@@ -10229,7 +10419,7 @@
    "v1.3.1"
   ],
   "description": "Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding",
-  "stars": 1,
+  "stars": 2,
   "created": "2026-11-19",
   "script_files": 7,
   "binary_files": 0,
@@ -10246,7 +10436,7 @@
    "v1.3.1"
   ],
   "checked": "2026-12-22",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-25",
   "fork": false,
   "readme_blob": "c59cf2c41e78"
  },
@@ -11509,7 +11699,7 @@
   ],
   "checked": "2026-12-22",
   "description": "groovebox project for desktop systems and retro handhelds. It targets an eight-track Euclidean sequencer with a WAV sampler and replaceable lightweight synthesizer voices. ",
-  "stars": 9,
+  "stars": 10,
   "created": "2026-10-23",
   "pushed": "2026-11-01",
   "fork": false,
@@ -13112,7 +13302,7 @@
    "0.3.0"
   ],
   "description": "Runs DSperate in standalone mode for the specified rom",
-  "stars": 7,
+  "stars": 8,
   "created": "2026-09-14",
   "script_files": 7,
   "binary_files": 0,
@@ -14474,6 +14664,59 @@
   "fork": false,
   "readme_blob": "ee9f6016a930"
  },
+ "https://github.com/khumam/gba-duo": {
+  "head": "9636d9a2933c4c37be1640c831bf53b52b6639a4",
+  "last_commit": "2026-12-24",
+  "files": 943,
+  "code_files": 721,
+  "script_files": 13,
+  "binary_files": 0,
+  "readme_blob": "f5223c3bee1d",
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "has_pak_dir": false,
+  "tagset": "04a4561e70c0",
+  "tags": [
+   "v1.0.4",
+   "v1.0.5",
+   "v1.0.6",
+   "v1.0.7",
+   "v1.0.8"
+  ],
+  "tags_all": [
+   "v0.1.0",
+   "v0.1.1",
+   "v0.1.2",
+   "v0.1.3",
+   "v0.1.4",
+   "v0.1.5",
+   "v0.1.6",
+   "v0.1.7",
+   "v0.1.8",
+   "v0.1.9",
+   "v0.1.10",
+   "v0.1.11",
+   "v0.1.12",
+   "v0.1.13",
+   "v0.1.14",
+   "v0.1.15",
+   "v1.0.0",
+   "v1.0.1",
+   "v1.0.2",
+   "v1.0.3",
+   "v1.0.4",
+   "v1.0.5",
+   "v1.0.6",
+   "v1.0.7",
+   "v1.0.8"
+  ],
+  "checked": "2026-12-25",
+  "description": "GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds.",
+  "stars": 147,
+  "created": "2026-10-12",
+  "pushed": "2026-12-24",
+  "fork": false
+ },
  "https://github.com/kidbee85-beep/TrackWerk": {
   "head": "1d7daaea3750a0e39d9dbe4c9bc1fa7fbe193d10",
   "last_commit": "2026-11-23",
@@ -14526,7 +14769,7 @@
    "v1.7.0-rc1-gkd350hultra"
   ],
   "description": "Mutable Dreams for handhelds: a garden of sound for Trimui Brick, Miyoo, RGB20S, H700, Android and Linux. GPL-3.0.",
-  "stars": 10,
+  "stars": 11,
   "created": "2026-11-20",
   "script_files": 30,
   "binary_files": 0,
@@ -15106,7 +15349,7 @@
    "v0.3.7-beta"
   ],
   "checked": "2026-12-25",
-  "pushed": "2026-12-24",
+  "pushed": "2026-12-25",
   "fork": false,
   "readme_blob": "4303c4fb2193"
  },
@@ -15137,9 +15380,34 @@
   "description": "A bespoke, Game Boy-centric CFW for TrimUI Brick (non-pro variants).",
   "stars": 2,
   "created": "2026-12-06",
-  "pushed": "2026-12-24",
+  "pushed": "2026-12-25",
   "fork": true,
   "readme_blob": "baa4dd893dfd"
+ },
+ "https://github.com/lvreng/aether-deck": {
+  "head": "6c8eeb082c3831dc5f2ab14126861661f94d1aaf",
+  "last_commit": "2026-12-24",
+  "files": 42,
+  "code_files": 18,
+  "script_files": 5,
+  "binary_files": 0,
+  "readme_blob": "3c773c7fc084",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "7ac19ee15755",
+  "tags": [
+   "v1.0.0"
+  ],
+  "tags_all": [
+   "v1.0.0"
+  ],
+  "checked": "2026-12-25",
+  "description": "Aether Deck (掌上 AI 指挥台) — Native 60fps C++17 multi-agent AI command center, push-to-talk Whisper voice dispatcher & 22-LED hardware playground for TRIMUI Brick",
+  "stars": 0,
+  "created": "2026-12-25",
+  "pushed": "2026-12-25",
+  "fork": false
  },
  "https://github.com/mSulleza/kiln": {
   "head": "9c2f6c6dd14402b1cb3e34509b5b42bcc54fd38a",
@@ -15981,7 +16249,7 @@
    "v0.14.0"
   ],
   "checked": "2026-12-25",
-  "description": "Gamepad-first web browser for retro handhelds and beyond, built on Servo in Rust. Ad blocking, link hints, Game Mode with shaders. Runs on 128 MB RAM, Kindle, Android, Linux, Windows and macOS.",
+  "description": "Gamepad-first web browser for retro handhelds and beyond, built on Servo in Rust. Ad blocking, link hints, Game Mode. Runs on 128 MB RAM, Kindle, Android, Linux, Windows and macOS.",
   "stars": 107,
   "created": "2025-09-05",
   "pushed": "2026-12-25",
@@ -16019,6 +16287,45 @@
   "pushed": "2026-10-01",
   "fork": false,
   "readme_blob": ""
+ },
+ "https://github.com/myldy20/BRKCHRD": {
+  "head": "9f42c092ed2d44836876c9cdd87509f72b9dbfe7",
+  "last_commit": "2026-12-23",
+  "files": 67,
+  "code_files": 15,
+  "script_files": 6,
+  "binary_files": 0,
+  "readme_blob": "a1c6dc4b1a82",
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "pak": {
+   "name": "BRKCHRD",
+   "version": "v1.0.1",
+   "type": "TOOL",
+   "description": "Live chord-performance instrument with functional harmony, sixteen synth presets and performance FX.",
+   "author": "Myldy design",
+   "platforms": [
+    "tg5040"
+   ]
+  },
+  "has_pak_dir": true,
+  "tagset": "04d4664af24d",
+  "tags": [
+   "v0.6.0",
+   "v1.0.0",
+   "v1.0.1"
+  ],
+  "tags_all": [
+   "v0.6.0",
+   "v1.0.0",
+   "v1.0.1"
+  ],
+  "checked": "2026-12-25",
+  "description": "Performance chord instrument for handheld consoles. Inspired by HiChord.",
+  "stars": 6,
+  "created": "2026-07-18",
+  "pushed": "2026-12-23",
+  "fork": false
  },
  "https://github.com/myldy20/m8c-trimui-brick-knulli": {
   "head": "b19cd88f72f25db78cdc36df4cf48e6ac73625c2",
@@ -16753,9 +17060,36 @@
   "description": "Fork of fm1-emu: faster core, AArch64 translating engine and a TrimUI Brick (KNULLI) port with USB MIDI and audio",
   "stars": 0,
   "created": "2026-12-17",
-  "pushed": "2026-12-24",
+  "pushed": "2026-12-25",
   "fork": true,
   "readme_blob": "cebfcf44e4c2"
+ },
+ "https://github.com/noerdk/startide": {
+  "head": "a7f93760acf3cb8e21f51398d6c674b69a16d45a",
+  "last_commit": "2026-12-23",
+  "files": 31,
+  "code_files": 0,
+  "script_files": 0,
+  "binary_files": 0,
+  "readme_blob": "4df9ab65f085",
+  "license_file": "LICENSE.md",
+  "license": "other",
+  "has_pak_dir": false,
+  "tagset": "51e70cbc8204",
+  "tags": [
+   "v0.2.0",
+   "v0.3.0"
+  ],
+  "tags_all": [
+   "v0.2.0",
+   "v0.3.0"
+  ],
+  "checked": "2026-12-25",
+  "description": "A pocket ambient instrument for the Miyoo Mini Plus: granular clouds, a cathedral reverb and warm tape, painted as a slow evening in pixel art.",
+  "stars": 6,
+  "created": "2026-11-22",
+  "pushed": "2026-12-23",
+  "fork": false
  },
  "https://github.com/normative666/ALICE-FIELD": {
   "head": "fcc37319f0725bd23363f5479ad9a8fe3d5cb0eb",
@@ -16826,6 +17160,31 @@
   "fork": false,
   "readme_blob": "4253ae02cf1f"
  },
+ "https://github.com/nullband/CELLSEQ-SmartPro": {
+  "head": "0e1d9bf622b2d9cadb62bb7c507d1f390067b6c2",
+  "last_commit": "2026-12-23",
+  "files": 68,
+  "code_files": 48,
+  "script_files": 2,
+  "binary_files": 0,
+  "readme_blob": "51b3ff6363ad",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "has_pak_dir": false,
+  "tagset": "a851fa355624",
+  "tags": [
+   "v1.0"
+  ],
+  "tags_all": [
+   "v1.0"
+  ],
+  "checked": "2026-12-25",
+  "description": "CELLSEQ, a spreadsheet that plays, with a built-in synth for the TrimUI Smart Pro (Knulli). Shared as-is.",
+  "stars": 0,
+  "created": "2026-12-23",
+  "pushed": "2026-12-23",
+  "fork": false
+ },
  "https://github.com/nullband/Lamina-SmartPro": {
   "head": "3131af39881c23193e1c92722e0f2907a48a161f",
   "last_commit": "2026-12-22",
@@ -16892,7 +17251,7 @@
    "v2.5.1"
   ],
   "description": "A fork of NextUI CFW for Trimui based handheld devices.",
-  "stars": 145,
+  "stars": 146,
   "created": "2026-01-29",
   "script_files": 453,
   "binary_files": 11,
@@ -17545,6 +17904,94 @@
   "fork": false,
   "readme_blob": "99c1043e10aa"
  },
+ "https://github.com/pvaibhav/NextUI": {
+  "head": "140bc05b37d984da5fd6207d1d201fbe9328bcb6",
+  "last_commit": "2026-12-24",
+  "files": 1100,
+  "code_files": 173,
+  "script_files": 195,
+  "binary_files": 0,
+  "readme_blob": "344823d4af37",
+  "license_file": "LICENSE",
+  "license": "other",
+  "has_pak_dir": true,
+  "tagset": "367004d94903",
+  "tags": [
+   "h700-rc7",
+   "h700-rc8",
+   "h700-rc9",
+   "h700-rc10",
+   "h700-rc11"
+  ],
+  "tags_all": [
+   "v6.1.7",
+   "v6.2.0",
+   "v6.2.1",
+   "v6.2.2",
+   "v6.3.0",
+   "v6.3.1",
+   "v6.4.0",
+   "v6.5.0",
+   "v6.5.1",
+   "v6.5.2",
+   "v6.5.3",
+   "v6.5.4",
+   "v6.6.0",
+   "v6.7.0",
+   "v6.7.1",
+   "v6.7.2",
+   "v6.7.3",
+   "v6.7.4",
+   "v6.7.5",
+   "v6.7.6",
+   "v6.7.7",
+   "v6.8.0",
+   "v6.9.0",
+   "v6.9.1",
+   "v6.9.2",
+   "v6.9.3",
+   "v6.10.0",
+   "v6.11.0",
+   "v6.11.1",
+   "v6.11.2",
+   "v6.12.0",
+   "v6.13.0",
+   "v6.13.1",
+   "v6.13.2",
+   "v6.14.0",
+   "v6.15.0-pvaibhav.1",
+   "v6.15.0-pvaibhav.2",
+   "v6.15.0-pvaibhav.3",
+   "v6.15.0-pvaibhav.4",
+   "v6.15.0-pvaibhav.5",
+   "v6.15.0-pvaibhav.6",
+   "v6.15.0-pvaibhav.7",
+   "v6.15.0-pvaibhav.8",
+   "h700-gm",
+   "h700-alpha1",
+   "h700-beta1",
+   "h700-rc1",
+   "h700-alpha1.1",
+   "h700-alpha2",
+   "h700-rc2",
+   "h700-alpha3",
+   "h700-rc3",
+   "h700-rc4",
+   "h700-rc5",
+   "h700-rc6",
+   "h700-rc7",
+   "h700-rc8",
+   "h700-rc9",
+   "h700-rc10",
+   "h700-rc11"
+  ],
+  "checked": "2026-12-25",
+  "description": "NextUI - a custom firmware for retro gaming handhelds based on MinUI. Anbernic H700 port was managed here. Now provides experimental builds of NextUI.",
+  "stars": 153,
+  "created": "2026-01-30",
+  "pushed": "2026-12-24",
+  "fork": true
+ },
  "https://github.com/pvaibhav/authentic-shaders": {
   "head": "f23fb4fd48a04150414535602e2ae242d8d99c92",
   "last_commit": "2026-11-02",
@@ -18048,7 +18495,7 @@
   ],
   "checked": "2026-12-25",
   "description": "pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped.",
-  "stars": 60,
+  "stars": 61,
   "created": "2026-10-28",
   "pushed": "2026-12-25",
   "fork": false,
@@ -18190,7 +18637,7 @@
    "v5.4.1.0"
   ],
   "checked": "2026-12-22",
-  "pushed": "2026-12-22",
+  "pushed": "2026-12-25",
   "fork": false,
   "readme_blob": "6cd15da13a90"
  },
@@ -18491,6 +18938,32 @@
   "pushed": "2026-12-23",
   "fork": false,
   "readme_blob": "5d016917570e"
+ },
+ "https://github.com/shnuggleberry/TiinoLeBrick": {
+  "head": "473860efc9cc89a123330e5d757f7486c72f235a",
+  "last_commit": "2026-12-22",
+  "files": 4,
+  "code_files": 0,
+  "script_files": 0,
+  "binary_files": 0,
+  "readme_blob": "0e83fecedb09",
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "f93981ded4b2",
+  "tags": [
+   "v0.4.5",
+   "v0.4.7"
+  ],
+  "tags_all": [
+   "v0.4.5",
+   "v0.4.7"
+  ],
+  "checked": "2026-12-25",
+  "description": "Downloads for TiinoLeBrick, a small Windows app for the TrimUI Brick Pro's SD card",
+  "stars": 0,
+  "created": "2026-12-22",
+  "pushed": "2026-12-22",
+  "fork": false
  },
  "https://github.com/sinedied/retroshader-lab": {
   "head": "133bb071fbcd2fbe8bbe27826143d23263afebba",
@@ -18928,7 +19401,7 @@
    "v4.7.0"
   ],
   "checked": "2026-12-25",
-  "pushed": "2026-12-24",
+  "pushed": "2026-12-25",
   "fork": false,
   "readme_blob": "eea25ad85f2b"
  },
@@ -19075,7 +19548,7 @@
   "tagset": "da39a3ee5e6b",
   "tags_all": [],
   "checked": "2026-12-25",
-  "pushed": "2026-12-24",
+  "pushed": "2026-12-25",
   "fork": false,
   "readme_blob": "d01e0879033d"
  },
@@ -19272,6 +19745,39 @@
   "fork": false,
   "license_file": "LICENSE",
   "readme_blob": "1665e3b0ce56"
+ },
+ "https://github.com/sydilaxe/Trimui-SP-1Quartet-dev": {
+  "head": "1aa90ea932572f4b47e131f5c4c490ce86c83122",
+  "last_commit": "2026-12-25",
+  "files": 142,
+  "code_files": 119,
+  "script_files": 5,
+  "binary_files": 0,
+  "readme_blob": "95ef0e2b1000",
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "has_pak_dir": false,
+  "tagset": "7a06b93e2eaa",
+  "tags": [
+   "v0.1.0",
+   "v0.1.1",
+   "v0.2.0",
+   "v0.3.0",
+   "v0.3.1"
+  ],
+  "tags_all": [
+   "v0.1.0",
+   "v0.1.1",
+   "v0.2.0",
+   "v0.3.0",
+   "v0.3.1"
+  ],
+  "checked": "2026-12-25",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-24",
+  "pushed": "2026-12-25",
+  "fork": false
  },
  "https://github.com/sydilaxe/Trimui-Trimfx-dev": {
   "head": "f8c7da2b8c5eb1aae56e9f1338f817de78586bcf",
@@ -20389,7 +20895,7 @@
    "1.2.0"
   ],
   "description": "Deadstation - A PS1 emulator for Trimui Brick / Hammer",
-  "stars": 3,
+  "stars": 4,
   "created": "2026-11-03",
   "script_files": 12,
   "binary_files": 0,
@@ -20522,7 +21028,7 @@
    "1.4.3"
   ],
   "checked": "2026-12-25",
-  "stars": 4,
+  "stars": 5,
   "created": "2026-11-05",
   "pushed": "2026-12-23",
   "fork": false,
@@ -21014,6 +21520,27 @@
   "pushed": "2026-12-18",
   "fork": false
  },
+ "https://github.com/waxfangs/hatchery": {
+  "head": "867c74974431669b678f41a37e3fece65a4e63ff",
+  "last_commit": "2026-12-25",
+  "files": 69,
+  "code_files": 33,
+  "script_files": 5,
+  "binary_files": 1,
+  "readme_blob": "ab477345df0e",
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "9f4e9aeb54f5",
+  "tags": [
+   "v1.0",
+   "v1.1"
+  ],
+  "tags_all": [
+   "v1.0",
+   "v1.1"
+  ],
+  "checked": "2026-12-25"
+ },
  "https://github.com/waxfangs/raster": {
   "head": "b9106fd4679cbab7d31bba7200f46ee6dbbf9ed5",
   "last_commit": "2026-12-18",
@@ -21061,6 +21588,78 @@
   "pushed": "2026-12-22",
   "fork": false,
   "readme_blob": "215d3eb2b9f8"
+ },
+ "https://github.com/wazyoshi-ux/BrickMines": {
+  "head": "be11ba90e612bfa4587edea52526a9785f4ab812",
+  "last_commit": "2026-12-24",
+  "files": 15,
+  "code_files": 8,
+  "script_files": 1,
+  "binary_files": 0,
+  "readme_blob": "b261dd414f91",
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "e8dc057d3346",
+  "tags": [
+   "1.0"
+  ],
+  "tags_all": [
+   "1.0"
+  ],
+  "checked": "2026-12-25",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-23",
+  "pushed": "2026-12-24",
+  "fork": false
+ },
+ "https://github.com/wazyoshi-ux/BrickShaft": {
+  "head": "730cd264ef6d0228f585d4cd6f86eb3fa978fec5",
+  "last_commit": "2026-12-24",
+  "files": 32,
+  "code_files": 12,
+  "script_files": 1,
+  "binary_files": 0,
+  "readme_blob": "fa299f39e9b3",
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "e8dc057d3346",
+  "tags": [
+   "1.0"
+  ],
+  "tags_all": [
+   "1.0"
+  ],
+  "checked": "2026-12-25",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-23",
+  "pushed": "2026-12-24",
+  "fork": false
+ },
+ "https://github.com/wazyoshi-ux/BrickSnake": {
+  "head": "3295be25a129cd834ddf1e2d29431a8236049ea9",
+  "last_commit": "2026-12-24",
+  "files": 43,
+  "code_files": 13,
+  "script_files": 1,
+  "binary_files": 0,
+  "readme_blob": "d9f7f60c60d2",
+  "license": null,
+  "has_pak_dir": false,
+  "tagset": "7ac19ee15755",
+  "tags": [
+   "v1.0.0"
+  ],
+  "tags_all": [
+   "v1.0.0"
+  ],
+  "checked": "2026-12-25",
+  "description": null,
+  "stars": 0,
+  "created": "2026-12-23",
+  "pushed": "2026-12-24",
+  "fork": false
  },
  "https://github.com/websanya/muos-neoretro": {
   "head": "b47070007b303321ea626dc028f204bdee19ea7b",
@@ -21132,6 +21731,53 @@
   "pushed": "2026-08-28",
   "fork": false,
   "readme_blob": "9c5f7d56df43"
+ },
+ "https://github.com/whovian64/pocket-native": {
+  "head": "d16a3f8f55dfe152a1a78537603d355c67436b19",
+  "last_commit": "2026-12-24",
+  "files": 514,
+  "code_files": 268,
+  "script_files": 22,
+  "binary_files": 0,
+  "readme_blob": "85b60bde5de8",
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "has_pak_dir": false,
+  "tagset": "74ca21130ad3",
+  "tags": [
+   "v0.6.6",
+   "v0.7.0",
+   "v0.7.1",
+   "v0.7.2",
+   "v0.7.5"
+  ],
+  "tags_all": [
+   "v0.1.0",
+   "v0.1.1",
+   "v0.2.0",
+   "v0.2.5",
+   "v0.3.0",
+   "v0.4.0",
+   "v0.4.3",
+   "v0.4.6",
+   "v0.4.7",
+   "v0.5.0",
+   "v0.5.5",
+   "v0.6.0",
+   "v0.6.1",
+   "v0.6.5",
+   "v0.6.6",
+   "v0.7.0",
+   "v0.7.1",
+   "v0.7.2",
+   "v0.7.5"
+  ],
+  "checked": "2026-12-25",
+  "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
+  "stars": 493,
+  "created": "2026-10-16",
+  "pushed": "2026-12-24",
+  "fork": false
  },
  "https://github.com/wil-low/nextui-gbuc-pak": {
   "head": "168078053ef4919d924ab55acde1e1e4881e7745",

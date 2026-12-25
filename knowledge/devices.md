@@ -50,8 +50,8 @@ own input daemon with different button numbers ("muOS-Keys") `[src]` {handkit-pl
 for the TrimUI family is in {trimui-inputd}. Per-firmware button numbers: {tbr-input}.
 
 Brick Pro, stock 1.1.x: all pad keys arrive on one uinput device, "TRIMUI Player1", created by `trimui_inputd`;
-without that daemon only the power button is visible. L2 and R2 are axes (0 or 255), HOME is key 172, the FN keys 59
-and 60, the side switch is a switch event `[hw]` {brickpro-skill}.
+without that daemon only the power button is visible. L2 and R2 are digital: they report as axes, but only as 0 or
+255. HOME is key 172, the FN keys 59 and 60, the side switch is a switch event `[hw]` {brickpro-skill}.
 
 ## Graphics
 

@@ -55,3 +55,4 @@ Keys used in the knowledge pages. Dates are when we read them.
 | `{m8-headless-trimui}` | [oskar-szulc/m8-headless-trimui: README](https://github.com/oskar-szulc/m8-headless-trimui) | 2026-12-05 |
 | `{xinced}` | [kaitopenguin/xinced: README](https://github.com/kaitopenguin/xinced) | 2026-12-07 |
 | `{brickpro-skill}` | [mongtong/trimui-brick-pro-skill: SKILL.md](https://github.com/mongtong/trimui-brick-pro-skill/blob/main/skills/trimui-brick-pro-dev/SKILL.md) | 2026-12-22 |
+| `{brickio-ipad}` | [sydilaxe/Brickio-dev: docs/ipad.md](https://github.com/sydilaxe/Brickio-dev/blob/HEAD/docs/ipad.md) and [kmod/usb-gadget-bk/README.md](https://github.com/sydilaxe/Brickio-dev/blob/HEAD/kmod/usb-gadget-bk/README.md) | 2026-12-25 |

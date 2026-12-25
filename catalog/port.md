@@ -2,7 +2,7 @@
 
 PortMaster, ports and original games.
 
-52 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+57 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,10 @@ PortMaster, ports and original games.
 | [AM2ARM](https://github.com/PatchDev-AM2ARM/AM2ARM) | PatchDev-AM2ARM | AM2ARM — The unified AM2R launcher for Android and Linux | NextUI, KNULLI, muOS, Stock OS, spruce | v1.6.5 | 2026-12-23 | MIT |
 | [AXIOM // FOLD](https://github.com/Gvrzizo/axiomfold) | Gvrzizo |  | Stock OS | - | 2026-12-20 | no licence |
 | [Breakwater: Ghostline](https://github.com/jonasnkb/breakwater-ghostline) | jonasnkb | An offline first-person shooter for TrimUI Brick and Apple silicon Mac. Four maps, four modes, custom loadouts and up to seven bots. | Stock OS | v1.2.0 | 2026-12-12 | MIT |
+| [Brick Mines](https://github.com/wazyoshi-ux/BrickMines) | wazyoshi-ux | Minesweeper in seven board sizes. | NextUI | 1.0 | 2026-12-24 | no licence |
+| [Brick Snake](https://github.com/wazyoshi-ux/BrickSnake) | wazyoshi-ux | Snake with music and changing colours; built through GitHub Actions. | NextUI | v1.0.0 | 2026-12-24 | no licence |
 | [Crossmix Puzzle Arcade](https://github.com/Hatdagger/Crossmix-Puzzle-Arcade) | Hatdagger |  | CrossMix | v0.10.0 | 2026-11-23 | no licence |
+| [Crystal Descent](https://github.com/wazyoshi-ux/BrickShaft) | wazyoshi-ux | Falling-platform arcade game; built through GitHub Actions. | NextUI | 1.0 | 2026-12-24 | no licence |
 | [Cuphead for NextUI](https://github.com/nightmoon-kill/portmaster-cuphead-For-NextUI) | nightmoon-kill | Cuphead (and The Delicious Last Course) for PortMaster handhelds. Bring your own GOG macOS copy; the port converts it on the handheld. No game files included. | NextUI, PortMaster | nextui-2026.10.31 | 2026-10-31 | MIT |
 | [Deadwater Run](https://github.com/nathan-standafer/deadwater-run) | nathan-standafer | Fly a mail plane through a flooded valley in a five-stage 3D arcade shooter. Built with C++17 and SDL2 for Linux Mint and the TrimUI Brick. | PortMaster | - | 2026-12-19 | no licence |
 | [Diablo II: Resurrected (d2r-handheld)](https://github.com/yazzang-homelab/d2r-handheld) | yazzang-homelab | Compatibility runtime for the Switch version on muOS, verified on the Brick. You bring your own dumped game files. | muOS | - | 2026-12-23 | GPL-3.0 |
@@ -26,9 +29,11 @@ PortMaster, ports and original games.
 | [Need for Speed Hot Pursuit 2 (aarch64)](https://github.com/Ccalibur/NFSHP2-aarch64) | Ccalibur | Native 64-bit (aarch64) port of Need for Speed: Hot Pursuit 2 (PS2) for TrimUI Brick (Spruce OS) & PortMaster handhelds | spruce, PortMaster | v1.0.0-aarch64 | 2026-12-02 | GPL-3.0 |
 | [NewPalTrimuiBrick](https://github.com/Majirefy/NewPalTrimuiBrick) | Majirefy | MacNewPal engine port for TrimUI TG5040 / NX Redux (BYOD, no game data) | NextUI, NX Redux, PortMaster | v1.0.2 | 2026-11-26 | no licence (scripts) |
 | [NextUI Stones](https://github.com/kodabey/NextUI-Stones-Pak) | kodabey | A game of Go for Trimui Brick handhelds | NextUI | v1.0 | 2026-10-10 | MIT |
+| [NXT Retro 2048](https://github.com/SpringThong/NXT-Retro-2048) | SpringThong | 2048 for the Brick Pro and Smart Pro S stock OS, in Vietnamese; installs from the NXT Retro Launcher's store. | Stock OS | v1.0 | 2026-12-24 | MIT |
 | [Ocarina of Time 3D (Brick Pro)](https://github.com/Bigfjsh/OcarinaOfTime3D-BrickPro) | Bigfjsh | Unofficial Windows installer that builds the game folder from your own dump. No source in the repo. | Stock OS | R27.1 | 2026-12-18 | no licence (no source) |
 | [OpenRCT2 Pocket](https://github.com/keewhi/openrct2-pocket) | keewhi | RollerCoaster Tycoon 2 rebuilt to play like a handheld game. A controller-first OpenRCT2 build for Linux and Android devices. | NextUI, NX Redux | brick-explorer-proof1 | 2026-11-25 | GPL-3.0 |
 | [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble |  | - | - | 2026-12-24 | no licence |
+| [Pocket Native](https://github.com/whovian64/pocket-native) | whovian64 | Rebuilds Nintendo 3DS games from your own copies as native programs for Linux handhelds. Played by testers on the Brick, Brick Pro and Smart Pro; some games may crash there. | Stock OS, muOS | v0.7.5 | 2026-12-24 | GPL-3.0 |
 | [Portmaster](https://github.com/ben16w/minui-portmaster) | ben16w | A PortMaster Emu Pack for MinUI and NextUI that includes everything needed out of the box, no additional software required. | NextUI, MinUI, PortMaster | 2.15.0 | 2026-11-25 | MIT |
 | [PortMaster](https://github.com/PortsMaster/PortMaster-GUI) | PortsMaster | PortMaster: installs and launches game ports on most firmwares, the Brick's included. | PortMaster | 2026.12.16-1557 | 2026-12-16 | MIT |
 | [PortMaster ports](https://github.com/PortsMaster/PortMaster-New) | PortsMaster | New PortMaster repo | PortMaster | 2026-12-19_2234 | 2026-12-24 | MIT |

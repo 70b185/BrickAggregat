@@ -2,13 +2,14 @@
 
 Themes, overlays, shaders, fonts, LEDs.
 
-24 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+25 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Aesthetic Spruce](https://github.com/CatalyticArkun/aesthetic-spruce) | CatalyticArkun | On-device theme creator for spruceOS handhelds. Pick colours, gradient, font and layout on the device and it writes a ready-to-use PyUI theme. Unofficial port of Aesthetic by Jonathan Avila, not affiliated with either project. | spruce | nightly-20261109-109284e | 2026-11-08 | MIT |
 | [authentic shaders](https://github.com/pvaibhav/authentic-shaders) | pvaibhav | Authentic reflective-LCD shaders and bezel overlays for Game Boy, GBC and GBA on NextUI | NextUI | v1.0.0 | 2026-11-02 | GPL-3.0 |
 | [Bitline](https://github.com/vogaldo/Bitline) | vogaldo | Black pixel-art theme for KNULLI made for the Brick's 1024x768 screen. | KNULLI | v1.3.1 | 2026-12-16 | MIT (no source) |
+| [Ink for muOS](https://github.com/Dasqez/muos-ink) | Dasqez | Two printed-paper style themes for muOS 2612 with illustrated system folders; includes a 1024x768 version for the Brick. | muOS | v4.9.0 | 2026-12-24 | MIT |
 | [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions. | muOS | v1.3.0 | 2026-12-22 | MIT |
 | [nextui community overlays](https://github.com/LoveRetro/nextui-community-overlays) | LoveRetro | A collection of community-created overlays for various emulators. | NextUI | - | 2026-11-22 | no licence (no source) |
 | [NT Theme](https://github.com/nhuthangl24/NT-Theme) | nhuthangl24 | NT Theme Store & Custom Themes for TrimUI Brick Pro (Stock OS) | Stock OS | v1.3.4 | 2026-12-06 | no licence (no source) |
