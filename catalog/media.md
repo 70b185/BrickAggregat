@@ -13,7 +13,7 @@ Video, TV, readers, galleries.
 | [NXT Retro BookNest](https://github.com/SpringThong/NXT-Retro-BookNest) | SpringThong |  | Stock OS, NextUI, NX Redux, KNULLI | v1.5.1 | 2026-11-01 | no licence (no source) |
 | [NXT Retro BrickTok](https://github.com/SpringThong/NXT-Retro-BrickTok) | SpringThong |  | Stock OS, NX Redux, NextUI | v2.0 | 2026-12-04 | no licence (no source) |
 | [NXT Retro Tube](https://github.com/SpringThong/NXT-Retro-Tube) | SpringThong |  | Stock OS, NextUI, NX Redux, KNULLI, muOS | v2.9 | 2026-11-26 | no licence |
-| [Pietato](https://github.com/frogCaller/Pietato) | frogCaller | Media centre for the Raspberry Pi (TV, music, radio, photos, AirPlay) with a ready card image for the Brick Pro. | - | v1.3.1 | 2026-12-27 | MIT |
+| [Pietato](https://github.com/frogCaller/Pietato) | frogCaller | Media centre for the Raspberry Pi, PCs and the Brick Pro (ready card image): TV, music, radio, photos, AirPlay, games. Several units play the same music in step and work as an intercom. | - | v1.3.1 | 2026-12-27 | MIT |
 | [pocketplex](https://github.com/sleepdebt/pocketplex) | sleepdebt | Lightweight text-first Plex client for Linux retro handhelds | NextUI, KNULLI | - | 2026-10-28 | no licence |
 | [RASTER](https://github.com/waxfangs/raster) | waxfangs | Video processor that plays and distorts your own clips live on the Brick Pro. Early proof of concept. | Stock OS | v0.12.0-unit-2 | 2026-12-18 | no licence |
 | [SDLReader](https://github.com/Helaas/SDLReader-brick) | Helaas | A cross-platform document reader for PDF, CBZ, CBR, MOBI and EPUB files, built with SDL2 and MuPDF, supporting embedded devices like Trimui Brick and desktop platforms. | NextUI | v2.5.3 | 2026-12-22 | AGPL-3.0 |

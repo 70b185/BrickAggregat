@@ -674,3 +674,53 @@ ignore:
   reason: "short video of listed grosserd5 apps on the Smart Pro"
 - url: https://www.youtube.com/watch?v=WK7zCe4oRYo
   reason: "performance video from the author of the listed OZMA"
+- repo: https://github.com/vuhuytranngoc/Miyoo-Mini-Plus
+  reason: "BrickPad game collection ported to the Miyoo Mini Plus"
+- repo: https://github.com/LucasOMz/ZyperOS-Retroid-Pocket-5
+  reason: "ZyperOS port for the Retroid Pocket 5"
+- repo: https://github.com/noggy35-eng/EmuDrop
+  reason: "development copy of the listed EmuDrop"
+- repo: https://github.com/mind-daring/EmuDrop
+  reason: "fork of the listed EmuDrop without its own description"
+- repo: https://github.com/AyoKayyo/EmuDrop
+  reason: "fork of the listed EmuDrop without its own description"
+- repo: https://github.com/chuchudepom/DX_Theme_Music_Add-On
+  reason: "music for two general EmulationStation themes, not about the Brick"
+- repo: https://github.com/noggy35-eng/NoGGy-OS
+  reason: "KNULLI variant for the Smart Pro only"
+- repo: https://github.com/SpringThong/NXT-Retro-XXX
+  reason: "adult content"
+- repo: https://github.com/SpringThong/NXT-Retro-TV
+  reason: "TV and football streaming through add-ons whose sources are not named"
+- repo: https://github.com/Bigfjsh/SHAR-BrickPro-Mod
+  reason: "graphics mod for a game port that is not publicly available"
+- repo: https://github.com/magnoliy/impacto_trimui
+  reason: "engine build for the Smart Pro, no readable content"
+- repo: https://github.com/pocket-foundation/FBNeo
+  reason: "build sources of the listed PocketOS"
+- repo: https://github.com/pocket-foundation/flycast
+  reason: "build sources of the listed PocketOS"
+- repo: https://github.com/pocket-foundation/ppsspp
+  reason: "build sources of the listed PocketOS"
+- repo: https://github.com/pocket-foundation/FFmpeg
+  reason: "build sources of the listed PocketOS"
+- repo: https://github.com/pocket-foundation/SDL
+  reason: "build sources of the listed PocketOS"
+- repo: https://github.com/JuggyMcNutty/portmaster-streetsofrogue
+  reason: "needs two sticks; on TrimUI tried on the Smart Pro only"
+- repo: https://github.com/guiresende20/nfs4-tg5040
+  reason: "Smart Pro only"
+- repo: https://github.com/Juli199696/TrimCraft
+  reason: "Smart Pro only"
+- repo: https://github.com/LucasAlexandrou/NextUI-Game-Look-Pak
+  reason: "Anbernic H700 only"
+- url: https://www.youtube.com/watch?v=LVTwDtbFUkA
+  reason: "newer video of MY-DAW, which is in candidates.yml"
+- url: https://www.youtube.com/watch?v=c-Pxs5wgZ6I
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=eVP98NjKZhU
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=uZk6taz07wc
+  reason: "short video of the listed STECKFELD"
+- url: https://www.youtube.com/watch?v=A7oTvHwJaUU
+  reason: "performance video of the listed Brick Slicer"

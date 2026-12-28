@@ -122,6 +122,9 @@ rear port and USB audio support in the kernel; stable builds may not have it yet
   other side. On a Brick Pro with an iPad (2026-12-22) recording, sampling and MIDI in both directions worked without
   dropouts <code>[hw]</code> <a class="src" href="SOURCES.html#brickio-ipad">[brickio-ipad]</a>; the plain Brick is still to be tried.</p>
 </li>
+<li><strong>The same on the plain Brick, in D-TRK OS</strong>: a UAC2 module patched to a single isochronous endpoint plus a MIDI module
+  for 4.9.191 give stereo output at 44.1 kHz and MIDI both ways on the bottom port. The README states it for the TG3040
+  without a test record <code>[doc]</code> <a class="src" href="SOURCES.html#d-trk-os">[d-trk-os]</a>.</li>
 <li><strong>Why audio goes one way at a time</strong>: the port's controller driver gives a gadget one isochronous endpoint, which
   cannot send and receive at once. MIDI uses bulk endpoints and runs both ways beside the audio. One millisecond of
   audio has to fit into 1024 bytes: at 48 kHz up to 8 channels at 16 bit or 6 at 24 bit <code>[src]</code> <a class="src" href="SOURCES.html#brickio-ipad">[brickio-ipad]</a>.</li>

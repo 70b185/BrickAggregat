@@ -2,7 +2,7 @@
 
 Custom firmwares, launchers and frontends.
 
-59 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+60 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Custom firmwares, launchers and frontends.
 | [Brickby](https://github.com/MrTurcotte/Brickby) | MrTurcotte | Small gaming system for the Brick descended from ChaOS and TortOS, with a read-only system image, signed A/B updates and automatic recovery. Also plays music and audiobooks. | - | - | 2026-12-14 | no licence |
 | [BrickDeck OS](https://github.com/kawaczek/brik) | kawaczek |  | - | - | 2026-11-24 | no licence |
 | [BrickNext](https://github.com/retrotiv/BrickNEXT) | retrotiv |  | - | 6.1.0 | 2026-11-18 | other (scripts) |
-| [ChaOS](https://github.com/SkyWalker541/ChaOS) | SkyWalker541 | Firmware built on TortOS with shaders, overlays, cheats, PortMaster, RomM, music and audiobooks; one card works in the Brick, Brick Hammer and Brick Pro. | - | v2.9.6-test | 2026-12-26 | GPL-3.0 |
+| [ChaOS](https://github.com/SkyWalker541/ChaOS) | SkyWalker541 | Firmware built on TortOS with shaders, overlays, cheats, PortMaster, RomM, music, audiobooks and ebooks; Dreamcast in the pre-release. One card works in the Brick, Brick Hammer and Brick Pro. | - | v2.9.6-test | 2026-12-26 | GPL-3.0 |
 | [COBBui](https://github.com/SapphoPaige/COBBui) | SapphoPaige | Fork of ZyperOS with its own CRT shader, colour-accurate Game Boy Color and Advance modes and Nintendo DS controls. One system for 13 handhelds including the Brick, Brick Pro and Smart Pro. | - | - | 2026-12-22 | GPL-3.0 |
 | [Crystaline OS](https://github.com/bravenewaiworld/crystaline-os) | bravenewaiworld |  | - | - | 2026-11-18 | GPL-3.0 |
 | [fbui](https://github.com/movsb/fbui) | movsb | A TrimUI frontend alternative. | - | - | 2026-11-27 | no licence |
@@ -42,6 +42,7 @@ Custom firmwares, launchers and frontends.
 | [Pingo OS](https://github.com/luciano2000/pingo-os) | luciano2000 | Pingo OS by Retrogamer Brasil: distro Linux mínima para handhelds retrô (Anbernic RG35XX-H, RG40XX, TrimUI Brick) | - | v0.3.8-beta | 2026-12-26 | GPL-2.0 |
 | [plorpOS](https://github.com/thwonp/plorpOS) | thwonp | Small firmware for several handhelds including the Brick, Hammer and Brick Pro, with an emphasis on music. | - | archive/pokedaisy-parity-9506907 | 2026-12-19 | MIT |
 | [pocket-ui](https://github.com/robbyczgw-cla/pocket-ui) | robbyczgw-cla | pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped. | - | r36s-test-1 | 2026-12-26 | GPL-2.0 |
+| [PocketOS](https://github.com/pocket-foundation/pocket-os) | pocket-foundation | Free system for the Brick Pro only that starts from the card: games on more than 25 systems with rewind and PortMaster, music, videos, photos, books, a web companion for file transfer, and updates that fall back if they do not start. | - | v1.0.3 | 2026-12-28 | AGPL-3.0 |
 | [PortalOS](https://github.com/hagvalfar/PortalOS) | hagvalfar | Replaces the stock menu on the Brick, Smart Pro and Smart Pro S with a native console-style interface, music player and store; the Brick uses the PortalRetro layout. | - | v1.0.0 | 2026-12-23 | MIT |
 | [RaineyUI](https://github.com/usfjrain/RaineyUI) | usfjrain | Neon-arcade retro gaming frontend for TrimUI Brick/Smart Pro and Android | - | v0.3.0 | 2026-11-05 | no licence |
 | [Saran OS](https://github.com/SirSharanChakradhar/saran-os) | SirSharanChakradhar | Home screen, music player, control centre and everyday apps in Rust that start on top of the Brick's stock firmware from internal memory; removable. By the author of SaranPod. | - | store | 2026-12-28 | MIT |
@@ -53,7 +54,7 @@ Custom firmwares, launchers and frontends.
 | [spruceOS](https://github.com/spruceUI/spruceOS) | spruceUI | SD-card layer over the stock system for Miyoo, TrimUI and Anbernic devices, with its own PyUI frontend. | - | v4.7.0 | 2026-12-27 | MIT |
 | [TortOS](https://github.com/ericreinsmidt/TortOS) | ericreinsmidt | Custom firmware for games, music and audiobooks on the Brick and Brick Hammer, configured on the device itself. Built on plastron. | - | v2.4.0 | 2026-12-21 | GPL-3.0 |
 | [yasumuOS](https://github.com/t0mg/yasumuOS) | t0mg | Minimal launcher with parental controls (play time limits, web portal) for muOS. Names the Brick and Smart Pro as supported; tested on an Anbernic RG35XXSP. | muOS | v0.3.3 | 2026-12-23 | MIT |
-| [ZyperOS](https://github.com/tarikbc/ZyperOS) | tarikbc | Fast system for 13 handhelds from one project, including the Brick, Brick Pro and Smart Pro: box art, saves synced between devices, PortMaster ports, music, audiobooks and video. | - | starter-2026-12-22 | 2026-12-27 | GPL-3.0 |
+| [ZyperOS](https://github.com/tarikbc/ZyperOS) | tarikbc | Fast system for the Brick, Brick Pro, Smart Pro and many other handhelds from one project: box art, saves synced between devices, PortMaster ports, music, audiobooks and video. | - | starter-2026-12-22 | 2026-12-27 | GPL-3.0 |
 | [contrarian](https://github.com/ericreinsmidt/contrarian) | ericreinsmidt | A custom firmware for the TrimUI Brick that plays Contra, because what else is there? | - | v1.2 | 2026-08-21 | 0BSD |
 | [CrossMix-OS](https://github.com/cizia64/CrossMix-OS) | cizia64 | Extends the stock TrimUI interface with new emulators, apps and settings; started on the Smart Pro. | - | v1.3.0 | 2026-08-20 | GPL-3.0 |
 | [eros](https://github.com/ericreinsmidt/eros) | ericreinsmidt | A deliberately minimal firmware for the TrimUI Brick. Turn it on. Play. | - | v1.1 | 2026-07-16 | 0BSD |

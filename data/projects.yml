@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-25'
+checked: '2026-12-28'
 projects:
 - id: bricktodap
   name: BrickToDAP
@@ -2781,6 +2781,7 @@ projects:
     name: Dreamcast (Deadcast)
     categories:
     - Emulators
+  note: "Dreamcast emulator based on Flycast that renders with Vulkan straight to the screen. NextUI pak for the Brick; needs your own BIOS."
   added: '2026-11-24'
 - id: game-watch-mame
   name: Game & Watch (MAME)
@@ -2907,6 +2908,7 @@ projects:
   devices:
   - brick-pro
   - brick
+  note: "Skill for the Codex coding agent that backs up a card and then adjusts emulator settings, overlays and aspect ratios. In Chinese."
   added: '2026-11-24'
 - id: retroshader-lab
   name: retroshader lab
@@ -3800,12 +3802,10 @@ projects:
   category: music-play
   repo: https://github.com/brian-the-guy92/iPodMusic-TG5040-New
   runs_on:
-  - nextui
-  - minui
   - stock
   devices:
   - brick
-  - smart-pro
+  note: "Simple iPod-style player for local files (MP3, OGG, WAV, FLAC, MOD) as a stock OS app."
   added: '2026-11-24'
 - id: ambience
   name: Ambience
@@ -4372,8 +4372,7 @@ projects:
   - brick
   - brick-hammer
   - brick-pro
-  note: Firmware built on TortOS with shaders, overlays, cheats, PortMaster, RomM, music and audiobooks; one card works in
-    the Brick, Brick Hammer and Brick Pro.
+  note: "Firmware built on TortOS with shaders, overlays, cheats, PortMaster, RomM, music, audiobooks and ebooks; Dreamcast in the pre-release. One card works in the Brick, Brick Hammer and Brick Pro."
   added: '2026-11-24'
 - id: spruceos
   name: spruceOS
@@ -5495,7 +5494,7 @@ projects:
   - brick-pro
   - smart-pro
   added: '2026-11-24'
-  note: "Fast system for 13 handhelds from one project, including the Brick, Brick Pro and Smart Pro: box art, saves synced between devices, PortMaster ports, music, audiobooks and video."
+  note: "Fast system for the Brick, Brick Pro, Smart Pro and many other handhelds from one project: box art, saves synced between devices, PortMaster ports, music, audiobooks and video."
 - id: tubehero
   name: TubeHero
   author: CreatonDevelopment
@@ -6466,8 +6465,7 @@ projects:
   - knulli
   devices:
   - brick
-  note: 16-track tracker with its own synth engine, first built as ESP32/Teensy hardware; the Brick port runs on KNULLI,
-    opens the sound card through ALSA directly and can record from the built-in microphone.
+  note: "16-track tracker with its own synth engine, MIDI, mixer and live effects, first built as ESP32/Teensy hardware. For the Brick as a KNULLI port that can record from the microphone, or as D-TRK OS, its own card image with USB audio and Bluetooth MIDI."
   added: '2026-12-03'
 - id: powertunerbrick
   name: PowerTunerBrick
@@ -6641,6 +6639,7 @@ projects:
   devices:
   - brick
   added: '2026-12-07'
+  hidden: true  # repository gone, the app now lives in BrickHub (2026-12-28)
 - id: brickpad-vyalu
   name: BrickPad
   author: vyalu
@@ -6743,8 +6742,7 @@ projects:
   - portmaster
   devices:
   - brick-pro
-  note: Single-deck DJ player for the Brick Pro on KNULLI with hot cues, loops, tap tempo and Master Tempo time-stretching;
-    early milestone, no automatic BPM detection yet.
+  note: "Single-deck DJ player for the Brick Pro on KNULLI: eight hot cues, loops, beat jump, key shift, Master Tempo time-stretching, playlists and an equaliser for tuning a PA. Tap tempo instead of automatic BPM detection."
   added: '2026-12-11'
 - id: draconsynth
   name: "DraconSynth"
@@ -6815,7 +6813,7 @@ projects:
   - nextui
   devices:
   - brick-pro
-  note: "Two-lane sampler and break slicer with a sequencer and an 8-bit synth for the Brick Pro on NextUI. Plays melodies from MIDI files; songs can be packed and moved between cards. Releases only, no source in the repo."
+  note: "Two-lane sampler and break slicer with an 8-bit synth and a song builder that drafts by genre, for the Brick Pro on NextUI. Comes with 304 sounds, plays melodies from MIDI files; songs can be packed and moved between cards. Releases only, no source in the repo."
   added: '2026-12-22'
 - id: twill-move
   name: "Twill Move"
@@ -7404,7 +7402,7 @@ projects:
   runs_on: []
   devices:
   - brick-pro
-  note: "Media centre for the Raspberry Pi (TV, music, radio, photos, AirPlay) with a ready card image for the Brick Pro."
+  note: "Media centre for the Raspberry Pi, PCs and the Brick Pro (ready card image): TV, music, radio, photos, AirPlay, games. Several units play the same music in step and work as an intercom."
   added: '2026-12-22'
 - id: nextui-gw-mame-pak
   name: "Game & Watch (MAME) pak"
@@ -7533,20 +7531,20 @@ projects:
   added: '2026-12-22'
 - id: send-it
   name: "Send It – Alpine Downhill"
-  author: carma690
+  author: Bad Landing Games
   category: port
-  url: https://carma690.itch.io/send-it
+  url: https://badlanding.itch.io/send-it
   runs_on:
   - portmaster
   devices:
   - brick
-  note: "Paid."
+  note: "Mountain-bike downhill game with ten tracks; pay what you want."
   added: '2026-12-22'
 - id: krampus-one-too-many
   name: "Krampus: One Too Many"
-  author: carma690
+  author: Bad Landing Games
   category: port
-  url: https://carma690.itch.io/krampus
+  url: https://badlanding.itch.io/krampus
   runs_on:
   - portmaster
   devices:
@@ -7761,5 +7759,161 @@ projects:
   - stock
   devices:
   - brick-pro
-  note: "Puts alternative firmwares on a Behringer JT-4000 Micro over USB from the Brick Pro, with new ones fetched over Wi-Fi. Flashing replaces the synth's own firmware and may erase its presets; you need your own copy of the original to go back."
+  note: "Puts alternative firmwares on a Behringer JT-4000 Micro over USB from the Brick Pro and has a workshop for building your own instrument from parts. Flashing replaces the synth's own firmware and may erase its presets; you need your own copy of the original to go back."
   added: '2026-12-25'
+- id: darkbeet
+  name: "DarkBeet"
+  author: Dan Wade
+  category: music-make
+  repo: https://github.com/darkbeet-app/darkbeet
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "A dark techno groovebox: five tracks (two kicks, snare, hat, drone), 16 patterns, a song page, and effects played live on the analog sticks. All sound is synthesized, no samples; songs export as WAV. Tested on the Brick Pro with stock firmware. Free download, the source is not public."
+  added: '2026-12-28'
+- id: domtracker
+  name: "DomTracker"
+  author: domgalati
+  category: music-make
+  repo: https://github.com/domgalati/domtracker
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: "Eight-track tracker in the spirit of the M8 and LSDJ: Braids synth models, wave synth, NES and Game Boy sounds, sampler with slicing, clip launching, live loop effects and WAV or stem export. KNULLI on the Brick; also for Windows and Linux. Beta, working title."
+  added: '2026-12-28'
+- id: steckfeld
+  name: "STECKFELD"
+  author: grosserd5
+  category: music-make
+  url: https://shop.grosserd.com/l/steckfeld
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  - brick-pro
+  - smart-pro
+  note: "Modular synth patched with virtual cables: 47 modules on 18 slots, sampler, granular, sequencers, USB and Bluetooth MIDI, audio interface input. Large patches can overload the processor. KNULLI, paid, no public source."
+  links:
+    video: https://www.youtube.com/watch?v=XpsnN9xyFtw
+    Smart Pro edition: https://shop.grosserd.com/l/steckfeld-smartpro
+  added: '2026-12-28'
+- id: rain-fm
+  name: "Rain.FM"
+  author: ShortFuse Arcade
+  category: music-make
+  url: https://shortfuse-arcade.itch.io/rainfm
+  runs_on:
+  - portmaster
+  devices: []
+  note: "Rainy window whose drops play soft notes over a drone; four scenes and a sleep timer. PortMaster build tried on an Anbernic RG CubeXX with KNULLI only; the Brick is not named, so untested there. Free or pay what you want."
+  added: '2026-12-28'
+- id: mx5k-music-player
+  name: "MX5K Music Player"
+  author: orcinus313
+  category: music-play
+  repo: https://github.com/orcinus313/MX5K-Music-Player
+  runs_on:
+  - portmaster
+  - knulli
+  - muos
+  devices:
+  - brick
+  note: "Player for well-tagged local collections: FLAC, ALAC, Opus and more, ReplayGain, on-screen search, song transfer from a browser. A second edition plays each song at its own sample rate and through USB DACs. Tested on the Brick with KNULLI and muOS."
+  added: '2026-12-28'
+- id: pocket-os
+  name: "PocketOS"
+  author: pocket-foundation
+  category: os
+  repo: https://github.com/pocket-foundation/pocket-os
+  devices:
+  - brick-pro
+  note: "Free system for the Brick Pro only that starts from the card: games on more than 25 systems with rewind and PortMaster, music, videos, photos, books, a web companion for file transfer, and updates that fall back if they do not start."
+  added: '2026-12-28'
+- id: brickhub
+  name: "BrickHub"
+  author: kawaczek
+  category: app
+  repo: https://github.com/kawaczek/BrickHub
+  runs_on:
+  - knulli
+  devices:
+  - brick
+  note: "Store and launcher for the author's own 34 apps on KNULLI: radio tools (RTL-SDR, CC1101, MeshCore chat), GPS, LEDs, internet radio, clocks, weather and maps. The CC1101 apps need an ESP32-S3 board on USB. Now also the home of BrickMesh."
+  added: '2026-12-28'
+- id: nx-compat
+  name: "NX Compat"
+  author: triplepoint-one
+  category: app
+  repo: https://github.com/triplepoint-one/nxredux-compat-pak
+  runs_on:
+  - nx-redux
+  devices:
+  - brick-pro
+  note: "Lets paks made for NextUI find their folders on NX Redux; switched on and off with one press. Tested on a Brick Pro with NX Redux 2.5.1."
+  added: '2026-12-28'
+- id: deadcast-muos
+  name: "Deadcast for muOS"
+  author: Astra0207-png
+  category: emulator
+  repo: https://github.com/Astra0207-png/deadcast-muos
+  runs_on:
+  - muos
+  devices:
+  - brick-pro
+  note: "Package that runs the unmodified Dreamcast emulator Deadcast on muOS 2612, with button mapping and launch script. Tested on a Brick Pro only."
+  added: '2026-12-28'
+- id: brick-pro-j2me
+  name: "BRICK-PRO-J2ME"
+  author: HumPhryone
+  category: emulator
+  repo: https://github.com/HumPhryone/BRICK-PRO-J2ME
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "FreeJ2ME-Plus adapted to the Brick Pro stock OS: Java phone games start from the normal game list, with speed control and a value editor. In Chinese; no save states, not fully tested on the device yet."
+  added: '2026-12-28'
+- id: brickpad-games
+  name: "BrickPad (game collection)"
+  author: vibecodeshare
+  category: port
+  repo: https://github.com/vibecodeshare/brickpad-tg4040
+  runs_on:
+  - nextui
+  devices:
+  - brick-pro
+  note: "Offline collection of 967 small games by longmaba (puzzles and arcade) in a native engine for the Brick Pro on NextUI. In Vietnamese."
+  added: '2026-12-28'
+- id: pocketjs-targets
+  name: "PocketJS targets"
+  author: pocket-nexus
+  category: dev
+  repo: https://github.com/pocket-nexus/pocket-targets
+  devices:
+  - brick
+  note: "Hardware targets for PocketJS, a framework for small apps in JavaScript or TypeScript. The Brick target builds for NextUI, draws at 512x384 doubled, and installs over adb."
+  added: '2026-12-28'
+- id: foldlight
+  name: "Foldlight"
+  author: RosiePenguin
+  category: port
+  repo: https://github.com/RosiePenguin/Foldlight-Brick
+  runs_on:
+  - stock
+  devices:
+  - brick-pro
+  note: "3D box-pushing puzzle with light beams and 20 levels. Run on a Brick Pro with stock OS 1.1.2, where it installs over USB; no ready download, you build it from source. In Chinese."
+  added: '2026-12-28'
+- id: brick-minizart
+  name: "Brick Minizart"
+  author: gonecase
+  category: music-make
+  repo: https://github.com/gonecase/trimui-brick-music-composer
+  runs_on:
+  - stock
+  devices:
+  - brick
+  note: "Three small music practice apps for the Brick stock OS: a four-part choir sketcher, a sight-reading trainer, and a metronome with polyrhythms, South Indian talas and a drone. No ready download, you build them from source."
+  added: '2026-12-28'

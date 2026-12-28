@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-39 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+40 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Music, radio, podcast and audiobook players.
 | [Music Player](https://github.com/nborodikhin/nextui-music-player) | nborodikhin | Local music, internet radio and podcasts for NextUI (the Pak Store version). | NextUI | v1.20.0 | 2026-12-13 | MIT |
 | [Music Player (nlkcodenew)](https://github.com/nlkcodenew/Music-Player) | nlkcodenew | Self-contained music player for the Brick Pro stock OS: WAV/MP3/OGG/FLAC/OPUS, Google Drive streaming. | Stock OS, spruce | v1.21.9 | 2026-10-26 | MIT |
 | [Musicdisk – Module Player](https://github.com/evolver79/nextui-musicdisk-pak) | evolver79 | MOD/S3M/XM/IT module player with pattern view and per-channel scopes. NextUI. | NextUI | v0.2.0 | 2026-11-24 | MIT |
+| [MX5K Music Player](https://github.com/orcinus313/MX5K-Music-Player) | orcinus313 | Player for well-tagged local collections: FLAC, ALAC, Opus and more, ReplayGain, on-screen search, song transfer from a browser. A second edition plays each song at its own sample rate and through USB DACs. Tested on the Brick with KNULLI and muOS. | PortMaster, KNULLI, muOS | mx5kplayer-test1 | 2026-12-27 | MIT |
 | [Navidrome](https://github.com/AntonyKor/navidrome-client-pak) | AntonyKor | Navidrome/Subsonic client for NextUI. | NextUI | v0.1.0 | 2026-10-24 | no licence |
 | [NXT Retro Music](https://github.com/SpringThong/NXT-Retro-Music) | SpringThong | Player for local files and YouTube Music with bilingual lyrics, themes and USB DAC output. New versions are for the stock OS on the Brick Pro and Smart Pro S; the NextUI and NX Redux builds stay at 2.5.3. | Stock OS, NextUI, NX Redux | v3.0.1 | 2026-12-27 | GPL-3.0 |
 | [Rockbox Classic Revival](https://github.com/sharuru3501/rockbox-classic-revival-brick) | sharuru3501 | Rockbox + Classic Revival theme optimised for the TrimUI Brick (Knulli): 640x480, CJK fonts, perspective cover art | KNULLI, PortMaster | - | 2026-10-25 | other |
@@ -33,7 +34,7 @@ Music, radio, podcast and audiobook players.
 | [AirPlay Receiver](https://github.com/lamtranBKHN/TrimUI_Airplay_Receiver) | lamtranBKHN | AirPlay 1 receiver with output choice (speaker or USB audio) for the stock TrimUI system. | Stock OS, PortMaster | V1.0 | 2026-08-30 | no licence |
 | [Ambience](https://github.com/calmery/Ambience.pak) | calmery | Ambient-sound mixer: layered loops, presets, sleep timer. NextUI. | NextUI | v0.1.0 | 2026-06-19 | no licence |
 | [ClassicPod](https://github.com/thanhhaiwork1998/ClassicPod) | thanhhaiwork1998 | iPod-Classic-inspired music player for NextUI (TrimUI Brick Pro) | NextUI | v1.0.1 | 2026-08-27 | no licence (scripts) |
-| [iPod Music](https://github.com/brian-the-guy92/iPodMusic-TG5040-New) | brian-the-guy92 | A lightweight iPod-style music player for TrimUI Brick (TG5040) Stock OS | NextUI, MinUI, Stock OS | 1.0.0 | 2026-08-30 | MIT |
+| [iPod Music](https://github.com/brian-the-guy92/iPodMusic-TG5040-New) | brian-the-guy92 | Simple iPod-style player for local files (MP3, OGG, WAV, FLAC, MOD) as a stock OS app. | Stock OS | 1.0.0 | 2026-08-30 | MIT |
 | [KikoeruBrick](https://github.com/Shizzle904/KikoeruBrick) | Shizzle904 | Audio-work player for a kikoeru-express server on the LAN or offline, with synced subtitles. Stock OS. Archived; continued in BrickToDAP. | Stock OS | v1.6.0 | 2026-12-20 | GPL-3.0 |
 | [Mono](https://github.com/Berckan/mono) | Berckan | Music player for NextUI/MinUI: MP3, FLAC, OGG and WAV, equaliser, Bluetooth, Spotify Connect receiver, YouTube Music streaming and downloads. | NextUI, MinUI | v1.9.5 | 2026-08-12 | no licence |
 | [Music Player (TimeATronics)](https://github.com/TimeATronics/music_player) | TimeATronics | Lightweight music player with Bluetooth (bluealsa) output. | - | v1 | 2026-08-16 | MIT |

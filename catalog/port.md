@@ -2,7 +2,7 @@
 
 PortMaster, ports and original games.
 
-57 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+59 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@ PortMaster, ports and original games.
 | [Breakwater: Ghostline](https://github.com/jonasnkb/breakwater-ghostline) | jonasnkb | An offline first-person shooter for TrimUI Brick and Apple silicon Mac. Four maps, four modes, custom loadouts and up to seven bots. | Stock OS | v1.2.0 | 2026-12-12 | MIT |
 | [Brick Mines](https://github.com/wazyoshi-ux/BrickMines) | wazyoshi-ux | Minesweeper in seven board sizes. | NextUI | 1.0 | 2026-12-24 | no licence |
 | [Brick Snake](https://github.com/wazyoshi-ux/BrickSnake) | wazyoshi-ux | Snake with music and changing colours; built through GitHub Actions. | NextUI | v1.0.0 | 2026-12-24 | no licence |
+| [BrickPad (game collection)](https://github.com/vibecodeshare/brickpad-tg4040) | vibecodeshare | Offline collection of 967 small games by longmaba (puzzles and arcade) in a native engine for the Brick Pro on NextUI. In Vietnamese. | NextUI | v1.1.0 | 2026-12-28 | Apache-2.0 |
 | [Crossmix Puzzle Arcade](https://github.com/Hatdagger/Crossmix-Puzzle-Arcade) | Hatdagger |  | CrossMix | v0.10.0 | 2026-11-23 | no licence |
 | [Crystal Descent](https://github.com/wazyoshi-ux/BrickShaft) | wazyoshi-ux | Falling-platform arcade game; built through GitHub Actions. | NextUI | 1.0 | 2026-12-24 | no licence |
 | [Cuphead for NextUI](https://github.com/nightmoon-kill/portmaster-cuphead-For-NextUI) | nightmoon-kill | Cuphead (and The Delicious Last Course) for PortMaster handhelds. Bring your own GOG macOS copy; the port converts it on the handheld. No game files included. | NextUI, PortMaster | nextui-2026.10.31 | 2026-10-31 | MIT |
@@ -19,6 +20,7 @@ PortMaster, ports and original games.
 | [Diablo II: Resurrected (d2r-handheld)](https://github.com/yazzang-homelab/d2r-handheld) | yazzang-homelab | Compatibility runtime for the Switch version on muOS, verified on the Brick. You bring your own dumped game files. | muOS | - | 2026-12-28 | GPL-3.0 |
 | [Endless Sky](https://github.com/mandresve/EndlessSky-ARM-Port) | mandresve | PortMaster package of the space trading game with gamepad play and UI zoom, developed on the Brick Pro. | PortMaster, KNULLI, muOS | beta2 | 2026-12-16 | GPL-3.0 |
 | [FLIP WARS](https://github.com/ZootedandRebooted/FLIP-WARS) | ZootedandRebooted | Turn-based role-playing game about sampling and hip-hop production. | KNULLI | v0.9.7-practice-motion | 2026-12-13 | GPL-3.0 |
+| [Foldlight](https://github.com/RosiePenguin/Foldlight-Brick) | RosiePenguin | 3D box-pushing puzzle with light beams and 20 levels. Run on a Brick Pro with stock OS 1.1.2, where it installs over USB; no ready download, you build it from source. In Chinese. | Stock OS | - | 2026-12-27 | MIT |
 | [gemrb trimui brick](https://github.com/pogromishe-spec/gemrb-trimui-brick) | pogromishe-spec | GemRB (Planescape: Torment) port for TrimUI Brick handheld | muOS, PortMaster | - | 2026-10-24 | no licence |
 | [Gen1Recomp](https://github.com/carroarmato0/NextUI-Gen1Recomp-Pak) | carroarmato0 | Play Pokemon Red, Blue, Yellow and Silver -- and Gold, in beta -- natively on TrimUI handhelds using Gen1Recomp 0.3.51, with an optional experimental 3D voxel mod. Needs your own US cartridge dump. | NextUI | v0.4.5 | 2026-10-04 | MIT |
 | [GoldMiner Rebirth](https://github.com/zzxzzk115/GoldMiner-Rebirth) | zzxzzk115 | The classic game remake. Build for GameShell, Trimui (Smart Pro and Brick) and other LOVE2D compatible gaming handheld devices. Made with LÖVE(11.1). | PortMaster | DEMO-4 | 2026-12-06 | MIT |
@@ -52,12 +54,12 @@ PortMaster, ports and original games.
 | [Woof! for NextUI](https://github.com/Overflask/woof-nextui) | Overflask | Woof! V16.0.0 port for NextUI | NextUI | v1.0.0 | 2026-11-25 | no licence |
 | [Yesterday Mission](https://github.com/Tetsuya81/yesterday-mission) | Tetsuya81 | Japanese adventure game for learning English. | KNULLI | - | 2026-12-17 | no licence |
 | [horizonchase nextui brick](https://github.com/ManBear-tech/horizonchase-nextui-brick) | ManBear-tech | Horizon Chase 2.6.9 compatibility loader for TrimUI Brick running NextUI. PowerVR road fix, manual controls, 60 FPS target, and BYO-data installer. | NextUI, PortMaster | v1.2.2-brick.1 | 2026-08-27 | GPL-3.0 |
-| [Krampus: One Too Many](https://carma690.itch.io/krampus) | carma690 |  | PortMaster | - | - | no licence (no source) |
+| [Krampus: One Too Many](https://badlanding.itch.io/krampus) | Bad Landing Games |  | PortMaster | - | - | no licence (no source) |
 | [krkrsdl2 miyoo a30](https://github.com/weimingtom/krkrsdl2-miyoo-a30) | weimingtom | [WIP] krkrsdl2 MIYOO A30, TRIMUI SMART PRO, TRIMUI BRICK port for code hacking and kirikiri2 gbk non-commercial unencrypted games without xp3filter.tjs and patch.tjs support | - | v20250111 | 2026-08-28 | MIT |
 | [Merge Up Blast](https://codebeans.itch.io/merge-up-blast) | codebeans | Physics fruit-merge game, tagged for TrimUI on itch.io. | NextUI, KNULLI, spruce, Stock OS, CrossMix, PortMaster | - | - | no licence (no source) |
 | [One-Bite Sea](https://aquanaut-a.itch.io/one-bite-sea) | Aquanaut-A | Tested by the developer on the Brick Pro stock OS; the KNULLI builds for the Brick and Smart Pro are untested. Paid, free demo. | Stock OS, KNULLI, PortMaster | - | - | no licence (no source) |
 | [Porty McPortface](https://github.com/Helaas/nextui-PortyMcPortface-my355-pak) | Helaas | Install or update the PortMaster runtime into PORTS.pak. | NextUI, MinUI, spruce, PortMaster | v0.3.0 | 2026-07-16 | MIT |
-| [Send It – Alpine Downhill](https://carma690.itch.io/send-it) | carma690 | Paid. | PortMaster | - | - | no licence (no source) |
+| [Send It – Alpine Downhill](https://badlanding.itch.io/send-it) | Bad Landing Games | Mountain-bike downhill game with ten tracks; pay what you want. | PortMaster | - | - | no licence (no source) |
 | [sorr trimui knulli brick](https://github.com/thiagobucca/sorr-trimui-knulli-brick) | thiagobucca |  | KNULLI, PortMaster | - | 2026-08-29 | no licence (scripts) |
 | [SquareStormTrimui](https://github.com/JoaoPedroMarimon/SquareStormTrimui) | JoaoPedroMarimon |  | - | - | 2026-07-11 | no licence |
 | [Star Force](https://github.com/SkyWalker541/Star-Force) | SkyWalker541 | Arcade-style boss rush game pak with upgradable weapons, shields, and a retro-inspired soundtrack. Built by SkyWalker541 for the TrimUI Brick | NextUI | v2.0.0 | 2026-06-27 | no licence (scripts) |

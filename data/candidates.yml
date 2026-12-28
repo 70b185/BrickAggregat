@@ -52,17 +52,9 @@ projects:
   name: this game is my synth (sporemesh)
   note: probably the same app as HOP; video page not readable from the review session
   seen: '2026-12-11'
-- repo: https://github.com/RosiePenguin/Foldlight-Brick
-  name: "Foldlight"
-  note: "3D box-pushing puzzle for the Brick Pro stock OS; early version, build not yet tried on the device"
-  seen: '2026-12-22'
 - repo: https://github.com/audiodestrukt/freedj-3000
   name: "OpenDeck (FreeDJ-3000)"
   note: "DJ player with Pro DJ Link; the README gives Brick measurements, but there is no Brick package or instructions"
-  seen: '2026-12-22'
-- repo: https://github.com/gonecase/trimui-brick-music-composer
-  name: "Brick Minizart"
-  note: "music sketching apps planned for NextUI on the Brick; runs on the desktop only so far"
   seen: '2026-12-22'
 - repo: https://github.com/yazzang-homelab/yeoul
   name: "Yeoul"
@@ -100,3 +92,19 @@ projects:
   name: "M8EMU for the Brick"
   note: "port in progress, its README says there is no working release yet"
   seen: '2026-12-25'
+- repo: https://github.com/triplepoint-one/nxredux-mobile-extras
+  name: "NX Redux Mobile Extras"
+  note: "nine Android apps for the Brick Hammer Pro U, a different Android model; list once the index covers that device"
+  seen: '2026-12-28'
+- repo: https://github.com/triplepoint-one/hammer-boot-animation
+  name: "Hammer Boot Animation"
+  note: "boot animation picker for the Brick Hammer Pro U, a different Android model; list once the index covers that device"
+  seen: '2026-12-28'
+- repo: https://github.com/michaelleekemp/pocket-launcher-updates
+  name: "Pocket Launcher"
+  note: "update files for a launcher on top of NextUI; the launcher itself has no public download yet"
+  seen: '2026-12-28'
+- repo: https://github.com/nguyenphong88/minecraft-trimui-brick-pro
+  name: "BrickRust"
+  note: "block-building game for the Brick Pro stock OS; private development snapshot without a download, untested on the device"
+  seen: '2026-12-28'

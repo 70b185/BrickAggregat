@@ -2,7 +2,7 @@
 
 Stores, system tools, network, sync, ROM management and everything else on the device.
 
-158 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+159 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,9 +19,9 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Brick Studio](https://github.com/khanhson2979/brick-studio) | khanhson2979 | Turns a TrimUI Brick Pro into a live PC stats display over USB. Small screen. Bigger purpose. | NextUI | v1.0.1 | 2026-12-08 | MIT |
 | [brick-chrome (Japanese)](https://github.com/bey-jp/trimui-brick-chrome) | bey-jp | Japanese fork of trimui-brick-chrome with Japanese input and SMB mounts. | Stock OS | - | 2026-11-20 | MIT |
 | [brick-muse](https://github.com/jinyaolin/brick-muse) | jinyaolin | Turns the Brick Pro into a gadget for Meta's Muse assistant, with a pixel-art office on the screen, voice calls and a local API. Built and tested on one Brick Pro with stock firmware 1.1.1. | Stock OS | - | 2026-12-14 | Apache-2.0 |
+| [BrickHub](https://github.com/kawaczek/BrickHub) | kawaczek | Store and launcher for the author's own 34 apps on KNULLI: radio tools (RTL-SDR, CC1101, MeshCore chat), GPS, LEDs, internet radio, clocks, weather and maps. The CC1101 apps need an ESP32-S3 board on USB. Now also the home of BrickMesh. | KNULLI | v1.5.5 | 2026-12-28 | no licence |
 | [BrickLingo](https://bricklingo.t3st1cle.id.vn) | Lehoangf | Language lessons with listening and speaking practice for the Brick Pro. Tested on KNULLI and the stock OS; builds for other firmwares are experimental. The repo holds the website only. | KNULLI, Stock OS | - | 2026-12-22 | no licence (no source) |
 | [BrickMangaka](https://github.com/brainlessboy/BrickMangaka) | brainlessboy | Vector drawing app for manga pages on the Brick Pro stock OS with a Wacom One S tablet on the USB port. | Stock OS | v0.4.20 | 2026-12-24 | MIT |
-| [BrickMesh](https://github.com/kawaczek/BrickMesh) | kawaczek |  | KNULLI | - | 2026-12-13 | no licence |
 | [BrickPad](https://github.com/vyalu/brickpad) | vyalu |  | NextUI | v1.3.2 | 2026-12-06 | MIT |
 | [brickpro crash guard](https://github.com/TR2NLG/brickpro-crash-guard) | TR2NLG | Damage control for NextUI on the TrimUI Brick Pro | NextUI, MinUI, spruce, Stock OS | v1.1.0 | 2026-11-11 | MIT (scripts) |
 | [Camview Trimui](https://github.com/cadumnguyen/Camview-Trimui) | cadumnguyen |  | NextUI, MinUI, CrossMix | - | 2026-10-14 | no licence |
@@ -57,6 +57,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Netplay](https://github.com/sMainero/nextui-netplay-cable) | sMainero | Rewritten Netplay.pak to avoid drop-in patches, working with shims and stubs | NextUI | v3.2.5-cable | 2026-10-14 | MIT |
 | [next ui AItranslate](https://github.com/Drafffffff/next-ui-AItranslate) | Drafffffff | AI 游戏画面翻译，适用于运行 NextUI 的 TrimUI Brick；默认 MENU+X，DeepSeek。 | NextUI | v0.2.0 | 2026-10-10 | GPL-3.0 |
 | [nextui knulli savesync](https://github.com/sofamonster/nextui-knulli-savesync) | sofamonster | Bidirectional in-game save synchronization between TrimUI Brick (NextUI) and Anbernic RG28XX (Knulli) over SSH + rsync with on-device UI and rolling backups | NextUI, MinUI, KNULLI | - | 2026-11-15 | no licence (scripts) |
+| [NX Compat](https://github.com/triplepoint-one/nxredux-compat-pak) | triplepoint-one | Lets paks made for NextUI find their folders on NX Redux; switched on and off with one press. Tested on a Brick Pro with NX Redux 2.5.1. | NX Redux | v1.0.0 | 2026-12-28 | GPL-3.0 |
 | [NX Redux Patch (Russian)](https://github.com/byMr712/NXPatch-TrimuiBrickPro) | byMr712 | Патч NX Redux на портативную консоль Trimui Brick Pro, расширяющий прошивку. | NX Redux | v1.3 | 2026-12-18 | Apache-2.0 |
 | [NXT Retro Desk](https://github.com/SpringThong/NXT-Retro-Desk) | SpringThong |  | Stock OS, NX Redux, NextUI | v2.1 | 2026-12-07 | GPL-3.0 |
 | [NXT Retro GamePad](https://github.com/SpringThong/NXT-Retro-GamePad) | SpringThong |  | Stock OS, NX Redux | v2.8 | 2026-12-04 | no licence (no source) |

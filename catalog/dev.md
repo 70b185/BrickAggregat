@@ -2,7 +2,7 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-62 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+63 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -36,6 +36,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [nextui-app-sdk](https://github.com/4fuu/nextui-app-sdk) | 4fuu | Framework-agnostic app integration SDK for NextUI: app<->system cooperation contract (HOME overlay hosting, volume/brightness HUD, sleep/wake handshake, battery/status) over the devserv protocol. Independent of Apostrophe/borealis. | - | - | 2026-11-19 | MIT |
 | [NixOS on the TrimUI Brick](https://github.com/brittonr/trimui-brick-nixos) | brittonr | Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering. | - | - | 2026-12-03 | GPL-2.0 |
 | [plastron](https://github.com/ericreinsmidt/plastron) | ericreinsmidt | a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2 | - | brick-linux-4.9.191-base | 2026-12-01 | GPL-3.0 |
+| [PocketJS targets](https://github.com/pocket-nexus/pocket-targets) | pocket-nexus | Hardware targets for PocketJS, a framework for small apps in JavaScript or TypeScript. The Brick target builds for NextUI, draws at 512x384 doubled, and installs over adb. | - | v0.2.0 | 2026-12-28 | MIT |
 | [PocketLAB](https://github.com/saivishnu2299/pocketlab) | saivishnu2299 | Create mini apps for your Brick Pro with your coding agent. | - | v2.0.0 | 2026-12-17 | MIT |
 | [Rally Cross recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.2.0 | 2026-12-23 | other |
 | [Restart ADB](https://github.com/Pobega/adbd-restart-pak) | Pobega | NextUI tool pak that brings adb back on Anbernic H700 devices running BaseOS, without a reboot | - | v0.1.1 | 2026-10-16 | MIT (scripts) |

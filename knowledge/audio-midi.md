@@ -93,6 +93,9 @@ All `[hw]` in {tbr-audio}:
   of Linux 5.15 to the 4.9.191 kernel as modules, so the handheld is a class-compliant device without a driver on the
   other side. On a Brick Pro with an iPad (2026-12-22) recording, sampling and MIDI in both directions worked without
   dropouts `[hw]` {brickio-ipad}; the plain Brick is still to be tried.
+- **The same on the plain Brick, in D-TRK OS**: a UAC2 module patched to a single isochronous endpoint plus a MIDI module
+  for 4.9.191 give stereo output at 44.1 kHz and MIDI both ways on the bottom port. The README states it for the TG3040
+  without a test record `[doc]` {d-trk-os}.
 - **Why audio goes one way at a time**: the port's controller driver gives a gadget one isochronous endpoint, which
   cannot send and receive at once. MIDI uses bulk endpoints and runs both ways beside the audio. One millisecond of
   audio has to fit into 1024 bytes: at 48 kHz up to 8 channels at 16 bit or 6 at 24 bit `[src]` {brickio-ipad}.

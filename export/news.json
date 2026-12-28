@@ -79,6 +79,12 @@
  },
  {
   "date": "2026-12-28",
+  "id": "steckfeld",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
   "id": "startup-speeder-upper",
   "what": "release",
   "detail": "2.0.2"
@@ -103,9 +109,21 @@
  },
  {
   "date": "2026-12-28",
+  "id": "rain-fm",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
   "id": "project-aether",
   "what": "release",
   "detail": "v1.2"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "pocketjs-targets",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-28",
@@ -139,6 +157,12 @@
  },
  {
   "date": "2026-12-28",
+  "id": "pocket-os",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
   "id": "pingo-os",
   "what": "release",
   "detail": "v0.3.8-beta"
@@ -160,6 +184,18 @@
   "id": "nxt-retro-music",
   "what": "release",
   "detail": "v3.0.1"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "nx-compat",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "id": "mx5k-music-player",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-28",
@@ -241,6 +277,12 @@
  },
  {
   "date": "2026-12-28",
+  "id": "foldlight",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
   "id": "fez",
   "what": "release",
   "detail": "v1.0.5"
@@ -262,6 +304,24 @@
   "id": "dreamcast-deadcast",
   "what": "release",
   "detail": "1.3.6"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "domtracker",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "id": "deadcast-muos",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "id": "darkbeet",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-28",
@@ -295,6 +355,12 @@
  },
  {
   "date": "2026-12-28",
+  "id": "brickpad-games",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
   "id": "brickio",
   "what": "release",
   "detail": "v0.10.0"
@@ -310,6 +376,24 @@
   "id": "brickio",
   "what": "release",
   "detail": "v0.10.2"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "brickhub",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "id": "brick-pro-j2me",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "id": "brick-minizart",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-28",
@@ -1114,89 +1198,5 @@
   "id": "pruefstand",
   "what": "added",
   "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "project-aether",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "pressure",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "portmaster-new",
-  "what": "release",
-  "detail": "2026-12-19_2234"
- },
- {
-  "date": "2026-12-22",
-  "id": "portalos",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "polybrik-knulli",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v0.12.1-beta.7"
- },
- {
-  "date": "2026-12-22",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v0.12.1-beta.8"
- },
- {
-  "date": "2026-12-22",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v0.12.1-beta.9"
- },
- {
-  "date": "2026-12-22",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v1.0.0-beta.1"
- },
- {
-  "date": "2026-12-22",
-  "id": "pocket-terrain-ii",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "pietato",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "petri",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "pd-host",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-22",
-  "id": "ozma",
-  "what": "release",
-  "detail": "v0.9.8"
  }
 ]
