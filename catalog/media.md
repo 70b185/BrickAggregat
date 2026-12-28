@@ -2,19 +2,18 @@
 
 Video, TV, readers, galleries.
 
-27 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+27 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [BrickRead](https://github.com/yangwu0411/BrickRead) | yangwu0411 | E-book reader (EPUB, TXT, Markdown) based on Pixel Reader, with a cover shelf and auto-scroll. Separate packages for the Brick/Brick Pro and the Smart Pro S; tested on a Brick Pro. | Stock OS | v1.0.0-cubexx-knulli | 2026-12-06 | GPL-3.0 |
-| [Gallery Pak](https://github.com/josegonzalez/minui-gallery-pak) | josegonzalez | A MinUI app that starts a viewing Gallery for your Screenshots | NextUI, MinUI | 0.5.0 | 2026-09-27 | MIT (scripts) |
 | [Immich Sync](https://github.com/amn-96/nextui-immich-screenshot-sync) | amn-96 | Immich viewer and screenshot sync utility NextUI pak. | NextUI, muOS | v1.3.0 | 2026-10-29 | MIT |
-| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding | NextUI | v1.3.1 | 2026-12-05 | MIT |
+| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick and Smart Pro: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding | NextUI | v1.4.0 | 2026-12-26 | MIT |
 | [MPV for Trimui Brick](https://github.com/gabrie/MPV-for-Trimui-Brick) | gabrie | Standalone video Player supports DLNA for Trimui Brick original system | CrossMix, Stock OS | v1.0 | 2026-10-27 | GPL-3.0 |
 | [NXT Retro BookNest](https://github.com/SpringThong/NXT-Retro-BookNest) | SpringThong |  | Stock OS, NextUI, NX Redux, KNULLI | v1.5.1 | 2026-11-01 | no licence (no source) |
 | [NXT Retro BrickTok](https://github.com/SpringThong/NXT-Retro-BrickTok) | SpringThong |  | Stock OS, NX Redux, NextUI | v2.0 | 2026-12-04 | no licence (no source) |
 | [NXT Retro Tube](https://github.com/SpringThong/NXT-Retro-Tube) | SpringThong |  | Stock OS, NextUI, NX Redux, KNULLI, muOS | v2.9 | 2026-11-26 | no licence |
-| [Pietato](https://github.com/frogCaller/Pietato) | frogCaller | Media centre for the Raspberry Pi (TV, music, radio, photos, AirPlay) with a ready card image for the Brick Pro. | - | v1.3.1 | 2026-12-25 | MIT |
+| [Pietato](https://github.com/frogCaller/Pietato) | frogCaller | Media centre for the Raspberry Pi (TV, music, radio, photos, AirPlay) with a ready card image for the Brick Pro. | - | v1.3.1 | 2026-12-27 | MIT |
 | [pocketplex](https://github.com/sleepdebt/pocketplex) | sleepdebt | Lightweight text-first Plex client for Linux retro handhelds | NextUI, KNULLI | - | 2026-10-28 | no licence |
 | [RASTER](https://github.com/waxfangs/raster) | waxfangs | Video processor that plays and distorts your own clips live on the Brick Pro. Early proof of concept. | Stock OS | v0.12.0-unit-2 | 2026-12-18 | no licence |
 | [SDLReader](https://github.com/Helaas/SDLReader-brick) | Helaas | A cross-platform document reader for PDF, CBZ, CBR, MOBI and EPUB files, built with SDL2 and MuPDF, supporting embedded devices like Trimui Brick and desktop platforms. | NextUI | v2.5.3 | 2026-12-22 | AGPL-3.0 |
@@ -26,6 +25,7 @@ Video, TV, readers, galleries.
 | [wiliwili nextui](https://github.com/4fuu/wiliwili-nextui) | 4fuu | wiliwili (Bilibili client) adapted for NextUI on TrimUI Brick Pro / tg5040. Fork of xfangfang/wiliwili v1.6.0 (GPLv3). | NextUI | nextui-tg5040-v1.6.1 | 2026-11-22 | GPL-3.0 |
 | [ytc](https://github.com/christopher-roelofs/ytc) | christopher-roelofs | An anonymous/unauthenticated YouTube client | - | hwdec-v1 | 2026-10-27 | other |
 | [ZimTube](https://github.com/mxtmod-lab/ZimTube) | mxtmod-lab | Standalone YouTube client for TrimUI handhelds | - | v1.0.5 | 2026-10-01 | no licence |
+| [Gallery Pak](https://github.com/josegonzalez/minui-gallery-pak) | josegonzalez | A MinUI app that starts a viewing Gallery for your Screenshots | NextUI, MinUI | 0.5.0 | 2026-09-27 | MIT (scripts) |
 | [JellyfinBrick](https://github.com/Shizzle904/JellyfinBrick) | Shizzle904 | Jellyfin client for video and music with offline downloads. Stock OS. Archived; continued in BrickToDAP. | Stock OS | v1.2.0 | 2026-12-20 | GPL-3.0 |
 | [Media Player](https://github.com/josegonzalez/trimui-brick-media-player-pak) | josegonzalez | A TrimUI Brick app wrapping the built-in Media Player app for MinUI | NextUI, MinUI | 0.2.1 | 2026-06-18 | MIT (scripts) |
 | [NextFeed](https://github.com/ericreinsmidt/nextui-rss-reader) | ericreinsmidt | RSS/Atom feed reader for NextUI on TrimUI devices | NextUI | v1.3.0 | 2026-05-16 | MIT |

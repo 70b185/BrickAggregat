@@ -2,7 +2,7 @@
 
 Emulator paks and cores.
 
-62 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+62 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11,13 +11,13 @@ Emulator paks and cores.
 | [armGBA pak](https://github.com/bmpriest/nextui-arqgba-pak) | bmpriest | arqGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy | NextUI | v1.2.0 | 2026-12-07 | MIT |
 | [CrossMix OS DC](https://github.com/kantonin/CrossMix-OS_DC) | kantonin | Performance Launcher for Dreamcast flycast standalone | CrossMix | - | 2026-11-17 | no licence (scripts) |
 | [Discrete Integrated Circuit Emulator (DICE)](https://github.com/tsolfan/dice-libretro-nextui) | tsolfan | DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.  dice-libretro is a Libretro port of DICE, to run in RetroArch. | NextUI | v1.0.0 | 2026-11-05 | GPL-3.0 |
-| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.3.5 | 2026-12-23 | GPL-2.0 |
+| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | A performance-focused Dreamcast emulator with recomp support. | NextUI | 1.3.6 | 2026-12-27 | GPL-2.0 |
 | [Dreamcast (Flycast)](https://github.com/josegonzalez/minui-dreamcast-pak) | josegonzalez | A MinUI Emu pak for Dreamcast | NextUI, MinUI | 0.6.5 | 2026-10-22 | MIT (scripts) |
 | [Dreamcast (Flycastrophe)](https://github.com/Pobega/nextui-flycastrophe-pak) | Pobega | Sega Dreamcast (Flycastrophe) libretro Pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
 | [dsperate-lr](https://github.com/thwonp/dsperate-lr) | thwonp | libretro core around DSperate, the Nintendo DS emulator (plorpOS) | - | v4.6.0-lr.1 | 2026-12-14 | GPL-3.0 |
 | [EKA2L1 Handheld](https://github.com/aweigit/EKA2L1-Handheld) | aweigit | This is a port of EKA2L1 for the Linux platform, supporting aarch64 handhelds (Trimui Brick, Miyoo Flip) and x64 Ubuntu | - | v1.1 | 2026-12-05 | GPL-3.0 |
 | [Flycastrophe muOS Test](https://github.com/raiod/Flycastrophe-muOS_Test) | raiod | Flycastrophe Libretro Core for TrimUI Brick / muOS | muOS | - | 2026-11-24 | no licence (scripts) |
-| [Fun Drastic](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src) | Utility-Muffin-Research-Kitchen | Mirror of tenlevels' Fun Drastic source, donated for Leaf. Fun Drastic is tenlevels' work; PolyForm Noncommercial 1.0.0. | NextUI | - | 2026-12-20 | other |
+| [Fun Drastic](https://github.com/Utility-Muffin-Research-Kitchen/Fun-Drastic-src) | Utility-Muffin-Research-Kitchen | Mirror of tenlevels' Fun Drastic source, donated for Leaf. Fun Drastic is tenlevels' work; PolyForm Noncommercial 1.0.0. | NextUI | - | 2026-12-26 | other |
 | [Gamate](https://github.com/evolver79/nextui-gamate-pak) | evolver79 | Gamate (Bit Corporation, 1990) emulator pak for NextUI, with its own libretro core | NextUI | v1.0.0 | 2026-11-22 | MIT |
 | [Game & Watch (MAME)](https://github.com/usasha/nextui-gw-mame-pak) | usasha | Native standalone MAME 0.223 for Game & Watch on TrimUI Brick / Smart Pro (NextUI). G&W-only build with performance patches; bundled 56-game NextUI menu artwork (.media) and readable display names (map.txt). Requires your own MAME romset zips in Roms/Game & Watch MAME (GW_MAME)/ and matching MAME case-artwork zips in its .artwork/ subfolder. | NextUI | v0.2.0 | 2026-11-23 | no licence |
 | [Game & Watch (MAME) pak](https://github.com/nickticket2u/nextui-gw-mame-pak) | nickticket2u | Native MAME 0.223 reduced to the Game & Watch titles with faster LCD drawing, built from source as a NextUI pak. | NextUI | v0.2.0 | 2026-11-23 | no licence |

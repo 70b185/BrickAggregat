@@ -1,1 +1,504 @@
-[]
+[
+ {
+  "url": "https://github.com/vibecodeshare/brickpad-tg4040",
+  "title": "vibecodeshare/brickpad-tg4040",
+  "desc": "Native offline game console engine (C + SDL2 + GLES2 + NanoVG + QuickJS) for TRIMUI Brick Pro TG4040 / NextUI",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "nextui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/triplepoint-one/nxredux-compat-pak",
+  "title": "triplepoint-one/nxredux-compat-pak",
+  "desc": "Helps paks made for NextUI find their way around NX Redux, on the TrimUI Brick Pro",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "nextui",
+   "topic:trimui",
+   "topic:trimui-brick",
+   "topic:nextui",
+   "topic:minui"
+  ]
+ },
+ {
+  "url": "https://github.com/Astra0207-png/deadcast-muos",
+  "title": "Astra0207-png/deadcast-muos",
+  "desc": "One-click .muxzip package adapting Deadcast (Standalone Vulkan Dreamcast emulator) to muOS 2612 Supernova. Tested only on TrimUI Brick Pro.",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/pocket-nexus/pocket-targets",
+  "title": "pocket-nexus/pocket-targets",
+  "desc": "Standalone hardware targets, prebuilt generic runtimes, and zero-SDK repacking/flashing adapters for PocketJS.",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/domgalati/domtracker",
+  "title": "domgalati/domtracker",
+  "desc": "Open-source M8/LSDJ/Renoise-inspired music tracker in Rust for Linux desktop and ARM64 handhelds",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/kawaczek/BrickHub",
+  "title": "kawaczek/BrickHub",
+  "desc": "",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/vuhuytranngoc/Miyoo-Mini-Plus",
+  "title": "vuhuytranngoc/Miyoo-Mini-Plus",
+  "desc": "",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/HumPhryone/BRICK-PRO-J2ME",
+  "title": "HumPhryone/BRICK-PRO-J2ME",
+  "desc": "BRICK-PRO-J2ME release downloads",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/LucasOMz/ZyperOS-Retroid-Pocket-5",
+  "title": "LucasOMz/ZyperOS-Retroid-Pocket-5",
+  "desc": "",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/noggy35-eng/EmuDrop",
+  "title": "noggy35-eng/EmuDrop",
+  "desc": "A Perfect Game Roms downloader with screen scrapper built-in for Trimui Smart Pro / Trimui Brick",
+  "date": "2026-12-28",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/chuchudepom/DX_Theme_Music_Add-On",
+  "title": "chuchudepom/DX_Theme_Music_Add-On",
+  "desc": "Music add-on for Animatics-DX and Nomado-DX (Knulli, Batocera and Retobat).",
+  "date": "2026-12-28",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/noggy35-eng/NoGGy-OS",
+  "title": "noggy35-eng/NoGGy-OS",
+  "desc": "NoGGy OS: a faster, simpler system for the TrimUI Smart Pro, built on Knulli",
+  "date": "2026-12-28",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/triplepoint-one/nxredux-mobile-extras",
+  "title": "triplepoint-one/nxredux-mobile-extras",
+  "desc": "Nine apps for Android handhelds: music, lights, button shortcuts, racing, weather, news, books, a clock and a Wi-Fi test",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "topic:trimui"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=LVTwDtbFUkA",
+  "title": "Trimui Brick My DAW UPDATE 1.9 🔥 #producer #beats #trap #rap #beatmaking #traphiphop #beatmaker",
+  "desc": "channel HMG BEATS ",
+  "date": "2026-12-28",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick synth"
+  ]
+ },
+ {
+  "url": "https://github.com/nguyenphong88/minecraft-trimui-brick-pro",
+  "title": "nguyenphong88/minecraft-trimui-brick-pro",
+  "desc": "",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-XXX",
+  "title": "SpringThong/NXT-Retro-XXX",
+  "desc": "NXT Retro XXX · TrimUI Brick Pro & Smart Pro S · Stock ROM · 18+",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/darkbeet-app/darkbeet",
+  "title": "darkbeet-app/darkbeet",
+  "desc": "A dark techno groovebox for the TrimUI Brick Pro. Every sound is computed live.",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/Bigfjsh/SHAR-BrickPro-Mod",
+  "title": "Bigfjsh/SHAR-BrickPro-Mod",
+  "desc": "TSCartoon • Experimental cel-shading mod for an existing TrimUI Brick Pro SHAR port. No game files.",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/triplepoint-one/hammer-boot-animation",
+  "title": "triplepoint-one/hammer-boot-animation",
+  "desc": "Pick what your TrimUI Brick Hammer Pro U plays while it wakes up. Six animations, or your picture, no root",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "topic:trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/magnoliy/impacto_trimui",
+  "title": "magnoliy/impacto_trimui",
+  "desc": "impacto engine compiled on TSP sysroot",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/pocket-foundation/pocket-os",
+  "title": "pocket-foundation/pocket-os",
+  "desc": "",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/michaelleekemp/pocket-launcher-updates",
+  "title": "michaelleekemp/pocket-launcher-updates",
+  "desc": "Finished Pocket Launcher update files (noncommercial, personal project)",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/mind-daring/EmuDrop",
+  "title": "mind-daring/EmuDrop",
+  "desc": "A Perfect Game Roms downloader with screen scrapper built-in for Trimui Smart Pro / Trimui Brick",
+  "date": "2026-12-27",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/AyoKayyo/EmuDrop",
+  "title": "AyoKayyo/EmuDrop",
+  "desc": "A Perfect Game Roms downloader with screen scrapper built-in for Trimui Smart Pro / Trimui Brick",
+  "date": "2026-12-27",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/pocket-foundation/FBNeo",
+  "title": "pocket-foundation/FBNeo",
+  "desc": "FinalBurn Neo with the PocketOS changes for the TrimUI Brick Pro. Not affiliated with the original project.",
+  "date": "2026-12-27",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/pocket-foundation/flycast",
+  "title": "pocket-foundation/flycast",
+  "desc": "Flycast 2.7 with the PocketOS changes for the TrimUI Brick Pro. Not affiliated with the original project.",
+  "date": "2026-12-27",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/pocket-foundation/ppsspp",
+  "title": "pocket-foundation/ppsspp",
+  "desc": "PPSSPP 2.0.2 with the PocketOS changes for the TrimUI Brick Pro. Not affiliated with the original project.",
+  "date": "2026-12-27",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/pocket-foundation/FFmpeg",
+  "title": "pocket-foundation/FFmpeg",
+  "desc": "FFmpeg 4.4.4 with the PocketOS changes for the TrimUI Brick Pro. Not affiliated with the original project.",
+  "date": "2026-12-27",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/pocket-foundation/SDL",
+  "title": "pocket-foundation/SDL",
+  "desc": "SDL 2.28.5 with the PocketOS changes for the TrimUI Brick Pro. Not affiliated with the original project.",
+  "date": "2026-12-27",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/JuggyMcNutty/portmaster-streetsofrogue",
+  "title": "JuggyMcNutty/portmaster-streetsofrogue",
+  "desc": "Streets of Rogue for PortMaster handhelds. Bring your own Linux copy (GOG's installer or the Steam folder); the port converts it on the handheld. No game files included.",
+  "date": "2026-12-27",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "topic:trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/SpringThong/NXT-Retro-TV",
+  "title": "SpringThong/NXT-Retro-TV",
+  "desc": "NXT Retro TV cho TrimUI Brick Pro & Smart Pro S (Stock OS)",
+  "date": "2026-12-26",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/guiresende20/nfs4-tg5040",
+  "title": "guiresende20/nfs4-tg5040",
+  "desc": "Unofficial TrimUI Smart Pro (TG5040) port of NFS High Stakes for Windows, with an installer. Bring your own game copy.",
+  "date": "2026-12-26",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui",
+   "tg5040"
+  ]
+ },
+ {
+  "url": "https://github.com/Juli199696/TrimCraft",
+  "title": "Juli199696/TrimCraft",
+  "desc": "Native Minecraft Java launcher for TrimUI Smart Pro (muOS, ARM64/PowerVR): controller UI, official downloads, Java/Forge management, Core4ES GL3.3 hardware path",
+  "date": "2026-12-26",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/orcinus313/MX5K-Music-Player",
+  "title": "orcinus313/MX5K-Music-Player",
+  "desc": "",
+  "date": "2026-12-26",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://shortfuse-arcade.itch.io/rainfm",
+  "title": "Rain.FM",
+  "desc": "A rainy window at night, where the drops play notes.",
+  "date": "2026-12-26",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "itch.io tools/tag-portmaster"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=c-Pxs5wgZ6I",
+  "title": "New Learning experience Trimui Brick Pro Lets Go #producer #originalbeats #originalbeats #beats",
+  "desc": "channel HMG BEATS ",
+  "date": "2026-12-26",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick sequencer",
+   "YouTube: trimui brick pro music",
+   "YouTube: trimui brick midi"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=eVP98NjKZhU",
+  "title": "Trimui Brick Pro #producer #originalbeats #beatmaking #beats #musicproducer #traphiphop #beatmaker",
+  "desc": "channel HMG BEATS ",
+  "date": "2026-12-26",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick synth",
+   "YouTube: trimui brick pro music"
+  ]
+ },
+ {
+  "url": "https://github.com/LucasAlexandrou/NextUI-Game-Look-Pak",
+  "title": "LucasAlexandrou/NextUI-Game-Look-Pak",
+  "desc": "",
+  "date": "2026-12-25",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "nextui"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=uZk6taz07wc",
+  "title": "A modular synth on a handheld – STECKFELD #shorts",
+  "desc": "channel grosserd",
+  "date": "2026-12-25",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick sequencer",
+   "YouTube: trimui brick synth"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=XpsnN9xyFtw",
+  "title": "STECKFELD – a modular synth you patch with cables, on a handheld (TrimUI Brick / RG40XX H)",
+  "desc": "channel grosserd",
+  "date": "2026-12-25",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick synth",
+   "YouTube: trimui brick pro music",
+   "YouTube: trimui brick knulli app"
+  ]
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=A7oTvHwJaUU",
+  "title": "Brick Slicer | glitchy drum breaks and piano samples on a game device? | Strange Units TrimUI lofi",
+  "desc": "channel White Whisker Musica",
+  "date": "2026-12-24",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "YouTube: trimui brick synth"
+  ]
+ },
+ {
+  "url": "https://badlanding.itch.io/send-it",
+  "title": "Send It – Alpine Downhill",
+  "desc": "A flowing mountain-bike downhill through the Alps. Ride, jump, crash beautifully.",
+  "date": "2026-12-22",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "itch.io games/tag-trimui",
+   "itch.io games/tag-portmaster"
+  ]
+ },
+ {
+  "url": "https://badlanding.itch.io/krampus",
+  "title": "Krampus: One Too Many",
+  "desc": "Alpine folk horror. You are the Krampus – and one child too many walks among you.",
+  "date": "2026-12-20",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "itch.io games/tag-trimui"
+  ]
+ }
+]

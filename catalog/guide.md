@@ -2,7 +2,7 @@
 
 Guides, docs, installers and companion apps on a computer or phone.
 
-28 entries, generated 2026-12-25 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+28 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,9 +24,8 @@ Guides, docs, installers and companion apps on a computer or phone.
 | [TortOS Installer](https://github.com/ericreinsmidt/TortOS-Installer) | ericreinsmidt | Puts TortOS on a microSD card for the TrimUI Brick or the GKD Pixel 2 | - | v3.0.0 | 2026-12-20 | GPL-3.0 |
 | [TrimUI Brick 101](https://github.com/LinuxDroidMaster/TrimUI-Brick-101) | LinuxDroidMaster | The long-running beginner guide: firmwares, PortMaster, PICO-8, hacks, community links. | - | - | 2026-11-24 | no licence |
 | [trimui brick easy setup](https://github.com/Hkattelu/trimui-brick-easy-setup) | Hkattelu | One-command NextUI setup for the TrimUI Brick: installer scripts + guide that download NextUI and the emulator/tool paks onto an exFAT SD card. Bring your own ROMs. | - | - | 2026-11-28 | MIT |
-| [trimui brick skill](https://github.com/Sanssssssssssssssss/trimui-brick-skill) | Sanssssssssssssssss | Codex skill for TRIMUI Brick and Brick Pro: save protection, cheat matching, themes, shaders, and DS layouts. | - | - | 2026-12-21 | MIT |
+| [trimui brick skill](https://github.com/Sanssssssssssssssss/trimui-brick-skill) | Sanssssssssssssssss | Codex skill for TRIMUI Brick and Brick Pro: save protection, cheat matching, themes, shaders, and DS layouts. | - | - | 2026-12-28 | MIT |
 | [Trimui Smart Hub](https://github.com/ryuuzera/Trimui-Smart-Hub) | ryuuzera | Unofficial Trimui Software | - | alpha-0.0.2 | 2026-10-17 | no licence |
-| [TrimUIBrickPro StockOS Guide](https://github.com/toky0s/TrimUIBrickPro_StockOS_Guide) | toky0s |  | - | - | 2026-09-26 | no licence (no source) |
 | [ZyperOS Installer for Android](https://github.com/Jason3x/ZyperOS-Installer-Android) | Jason3x | Writes a ZyperOS card from an Android phone with a USB card reader and checks the image. | - | v1.1.0 | 2026-12-12 | GPL-3.0 |
 | [cartwright](https://github.com/chiotas/cartwright) | chiotas | Build the SD card of a modern retro handheld with Claude Code. TrimUI Brick Pro / NextUI verified, portable to any libretro handheld. | - | - | 2026-09-10 | MIT |
 | [KNULLI wiki](https://github.com/knulli-cfw/knulli.org) | knulli-cfw | Knulli Documentation website | - | - | 2026-08-16 | GPL-2.0 (scripts) |
@@ -34,3 +33,4 @@ Guides, docs, installers and companion apps on a computer or phone.
 | [retroshader lab](https://github.com/sinedied/retroshader-lab) | sinedied | Browser lab to build, test and export GLSL retro shader pipelines for NextUI | - | - | 2026-08-04 | GPL-3.0 |
 | [trimui brick pro nextui full setup guide](https://github.com/x4fingers/trimui-brick-pro-nextui-full-setup-guide) | x4fingers | My full setup guide on NextUI for TrimUI Brick Pro users | - | - | 2026-08-25 | no licence (no source) |
 | [TrimUI Uploader](https://github.com/slowhate/TrimUI_Uploader) | slowhate |  | - | Version_1.0.41 | 2026-09-15 | MIT |
+| [TrimUIBrickPro StockOS Guide](https://github.com/toky0s/TrimUIBrickPro_StockOS_Guide) | toky0s |  | - | - | 2026-09-26 | no licence (no source) |
