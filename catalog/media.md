@@ -8,7 +8,7 @@ Video, TV, readers, galleries.
 | --- | --- | --- | --- | --- | --- | --- |
 | [BrickRead](https://github.com/yangwu0411/BrickRead) | yangwu0411 | E-book reader (EPUB, TXT, Markdown) based on Pixel Reader, with a cover shelf and auto-scroll. Separate packages for the Brick/Brick Pro and the Smart Pro S; tested on a Brick Pro. | Stock OS | v1.0.0-cubexx-knulli | 2026-12-06 | GPL-3.0 |
 | [Immich Sync](https://github.com/amn-96/nextui-immich-screenshot-sync) | amn-96 | Immich viewer and screenshot sync utility NextUI pak. | NextUI, muOS | v1.3.0 | 2026-10-29 | MIT |
-| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Video player for NextUI on the TrimUI Brick, Smart Pro and Anbernic RGxx (H700) handhelds: films and series from the SD card or a Jellyfin server, with hardware H.264 and HEVC decoding on the TrimUIs | NextUI | v1.6.0 | 2026-12-30 | MIT |
+| [Kino – Video Player for SD Card and Jellyfin](https://github.com/evolver79/nextui-kino-pak) | evolver79 | Plays films and series from the card or a Jellyfin server, with cover grid, subtitles, picture scrubbing and downloads for playing without Wi-Fi. | NextUI | v1.6.0 | 2026-12-30 | MIT |
 | [MPV for Trimui Brick](https://github.com/gabrie/MPV-for-Trimui-Brick) | gabrie | Standalone video Player supports DLNA for Trimui Brick original system | CrossMix, Stock OS | v1.0 | 2026-10-27 | GPL-3.0 |
 | [NXT Retro BookNest](https://github.com/SpringThong/NXT-Retro-BookNest) | SpringThong |  | Stock OS, NextUI, NX Redux, KNULLI | v1.5.1 | 2026-11-01 | no licence (no source) |
 | [NXT Retro BrickTok](https://github.com/SpringThong/NXT-Retro-BrickTok) | SpringThong |  | Stock OS, NX Redux, NextUI | v2.0 | 2026-12-04 | no licence (no source) |

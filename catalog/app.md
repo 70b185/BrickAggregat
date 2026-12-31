@@ -2,7 +2,7 @@
 
 Stores, system tools, network, sync, ROM management and everything else on the device.
 
-159 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+161 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -46,6 +46,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [Handheld Home Assistant](https://github.com/marek-nereca/hhha) | marek-nereca | Handheld Home Assistant — a Rust + SDL2 remote control for Home Assistant on the TrimUI Brick (NextUI/MinUI) | NextUI, MinUI | - | 2026-12-05 | MIT |
 | [handheld-link-cores](https://github.com/bronzedragon/handheld-link-cores) | bronzedragon | Link-cable and local-wireless multiplayer for two retro handhelds over network: patched RetroArch cores for GB/GBC, GBA, DS, WonderSwan, Neo Geo Pocket and Game Gear, plus netplay fixes for MAME 2003-Plus, FBNeo, MSX and DOS. Prebuilt for aarch64 Linux (KNULLI). | KNULLI | - | 2026-10-29 | GPL-3.0 |
 | [HomeSwitch](https://github.com/NOMNLworks/HomeSwitch) | NOMNLworks | A lightweight HOME button utility for the TrimUI Brick Pro running NextUI. | NextUI | v0.4-beta | 2026-12-04 | MIT |
+| [Isaac Rebirth save fix](https://github.com/forzeyy/nextui-isaac-save-fix) | forzeyy | Alternative launcher for the PortMaster version of The Binding of Isaac: Rebirth that keeps saves and key bindings on NextUI. | NextUI | - | 2026-12-29 | no licence (scripts) |
 | [Itch.io Store](https://github.com/carroarmato0/NextUI-Itchio-Pak) | carroarmato0 | Browse and download GB/GBC games from Itch.io's GB Studio collection | NextUI, muOS | v1.1.1 | 2026-11-09 | MIT |
 | [JukaHubV2](https://github.com/jukaLang/JukaHubV2) | jukaLang | Juka Shell/ Operating System - For Trimui Smart Pro, Trimui Brick, Trimui Smart Pro S, and Trimui Hammer | Stock OS | JukaHub-20261231061133 | 2026-12-31 | AGPL-3.0 |
 | [LoLo](https://github.com/alejandroid80/LoLo) | alejandroid80 | Pequeño proyecto de asistente de IA en Español para la Trimui Brick | NextUI | - | 2026-11-20 | no licence |
@@ -81,6 +82,7 @@ Stores, system tools, network, sync, ROM management and everything else on the d
 | [retroshelf tracker](https://github.com/retroshelf-org/linux) | retroshelf-org | Sync NextUI play sessions to retroshelf | NextUI | v0.8.10 | 2026-12-29 | no licence (no source) |
 | [retsend](https://github.com/mxmgorin/retsend) | mxmgorin | LocalSend client that sends and receives files over Wi-Fi between the handheld and a phone or PC. Packages for most TrimUI firmwares. | NextUI, NX Redux, KNULLI, muOS, CrossMix, spruce, PortMaster | v1.0.0 | 2026-12-22 | GPL-3.0 |
 | [retsurf](https://github.com/mxmgorin/retsurf) | mxmgorin | Gamepad-first web browser for retro handhelds and beyond, built on Servo in Rust. Ad blocking, link hints, Game Mode. Runs on 128 MB RAM, Kindle, Android, Linux, Windows and macOS. | NextUI, NX Redux, CrossMix, spruce, PortMaster | v0.15.0 | 2026-12-29 | GPL-3.0 |
+| [RomM-Sync](https://github.com/multiratt/romm-sync) | multiratt | RomM client and RetroArch launcher that works offline and syncs saves and states. Made for ROCKNIX and Android; the NextUI, muOS and KNULLI packages are previews not tested on hardware. | NextUI, muOS, KNULLI | v0.10.12 | 2027-01-01 | no licence |
 | [Romoogle](https://github.com/mattcarvercom/romoogle) | mattcarvercom | Indexed ROM search for NextUI/MinUI handhelds. | NextUI, MinUI | v1.0.0 | 2026-10-20 | MIT |
 | [SafeOff](https://github.com/Bigfjsh/SafeOff) | Bigfjsh | Diagnoses unexpected reboots on the Brick Pro stock OS 1.1.1, keeps evidence between restarts and shuts down safely. Release candidate. | Stock OS | v0.8-cp06-rc9-loading | 2026-12-12 | MIT |
 | [Samba Sync](https://github.com/dalexanco/nextui-samba-sync) | dalexanco | Pull-sync folders from Samba/SMB shares onto the SD card, declared in one config file. | NextUI | v0.2.0 | 2026-12-04 | no licence |

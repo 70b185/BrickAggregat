@@ -724,3 +724,49 @@ ignore:
   reason: "short video of the listed STECKFELD"
 - url: https://www.youtube.com/watch?v=A7oTvHwJaUU
   reason: "performance video of the listed Brick Slicer"
+- repo: https://github.com/duck-px/duck-px
+  reason: "profile page of the author of the listed DuckPX"
+- repo: https://github.com/GrevaM/Choochootracker
+  reason: "fork of the listed ChooChooTracker without its own description"
+- repo: https://github.com/SpringThong/NXT-Retro-Themes
+  reason: "theme store content of the listed NXT Retro Launcher, loaded from inside it"
+- repo: https://github.com/t3ratech/handheld-link-cores
+  reason: "link-cable emulator cores shown on the Anbernic RG35XX Pro; the Brick is not a target"
+- repo: https://github.com/mortennajbjerg/trimui-gabriel-knight-3
+  reason: "Smart Pro S only"
+- repo: https://github.com/LYLf3ver/lylos
+  reason: "Smart Pro S only"
+- repo: https://github.com/michaelkleinhenz/retropod
+  reason: "TrimUI Model S only"
+- repo: https://github.com/JangYeongSil69420/dwarf-fortress-trimui-smart-pro
+  reason: "Smart Pro only"
+- repo: https://github.com/ROARPTHEGREAT/dxball-portmaster
+  reason: "PortMaster port tested on Anbernic only, does not name the Brick"
+- repo: https://github.com/plimitless-305/my-shelf
+  reason: "personal web page tracker; its Brick part is private"
+- url: https://shapple.itch.io/fps-japanese
+  reason: "game for the Anbernic RG40XX H and PC, does not name the Brick"
+- url: https://www.youtube.com/watch?v=HPhyDIPpzdg
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=4B5q8Z1HOc0
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=10ePmHl4ZTc
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=-4KIpkHi5wM
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=OSziC5f_T6g
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=HKcBCGLZJoQ
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=TS1WupYEN4w
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=gpFny0sy1q0
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=82iKLQ3Q2Ng
+  reason: "beat-making video, no app named"
+- url: https://www.youtube.com/watch?v=WalGVfQiNUA
+  reason: "second video of the listed EDC65 Sampler"
+- url: https://www.youtube.com/watch?v=UBhIk_N7wP8
+  reason: "video about M8 Headless, covered by the listed m8c entries"
+- url: https://www.youtube.com/watch?v=VKCrNIHKRQM
+  reason: "short video of the listed BOOMBA"

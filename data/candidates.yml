@@ -88,10 +88,6 @@ projects:
   name: "CUT-UP"
   note: "photo collage toy for the Brick Pro with a USB camera; only the picture engine exists so far, the app comes later"
   seen: '2026-12-25'
-- repo: https://github.com/stunlock90-sudo/m8emu-brick
-  name: "M8EMU for the Brick"
-  note: "port in progress, its README says there is no working release yet"
-  seen: '2026-12-25'
 - repo: https://github.com/triplepoint-one/nxredux-mobile-extras
   name: "NX Redux Mobile Extras"
   note: "nine Android apps for the Brick Hammer Pro U, a different Android model; list once the index covers that device"
@@ -108,3 +104,23 @@ projects:
   name: "BrickRust"
   note: "block-building game for the Brick Pro stock OS; private development snapshot without a download, untested on the device"
   seen: '2026-12-28'
+- repo: https://github.com/sydilaxe/Trimui-VXTport-dev
+  name: "VXT for the Brick Pro"
+  note: "port of the Roland V-Synth XT emulator to muOS on the Brick Pro; nothing has run on a device yet"
+  seen: '2026-12-31'
+- repo: https://github.com/nchapman/retroflux-boot
+  name: "Retroflux Boot"
+  note: "boot and update shell for the Retroflux frontend; for development only, its README says not to install it yet"
+  seen: '2026-12-31'
+- repo: https://github.com/suminhthanh/brickwatch-releases
+  name: "BrickWatch"
+  note: "signed release files for the Brick Pro on NextUI; no word on what the app does, source is private"
+  seen: '2026-12-31'
+- repo: https://github.com/KristopherTadlock/thimsy-firmware
+  name: "Thimsy firmware"
+  note: "vendor firmware packs for an Android installer; the Brick is on the list, but no pack is published yet"
+  seen: '2026-12-31'
+- url: https://www.youtube.com/watch?v=Xy3IrGfEsnY
+  name: "XRONOS on the Brick Pro (Comarnescu Bogdan)"
+  note: "music app or beat called XRONOS; no download page found, video page not readable from the review session"
+  seen: '2026-12-31'

@@ -127,9 +127,27 @@
  },
  {
   "date": "2026-12-31",
+  "id": "trackerpals",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
   "id": "syncthing",
   "what": "release",
   "detail": "0.11.0"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "switchboard",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "stochos",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-31",
@@ -169,6 +187,18 @@
  },
  {
   "date": "2026-12-31",
+  "id": "romm-sync",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "roam-fm1",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
   "id": "retsurf",
   "what": "release",
   "detail": "v0.15.0"
@@ -190,6 +220,12 @@
   "id": "retroshelf",
   "what": "release",
   "detail": "v0.8.10"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "reson",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-31",
@@ -235,6 +271,18 @@
  },
  {
   "date": "2026-12-31",
+  "id": "pocket-native-nextui",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "pneuma",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
   "id": "nxt-retro-launcher",
   "what": "release",
   "detail": "nxt-themes"
@@ -256,6 +304,12 @@
   "id": "muos-neoretro",
   "what": "release",
   "detail": "v1.4.0"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "lilith",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-31",
@@ -289,6 +343,36 @@
  },
  {
   "date": "2026-12-31",
+  "id": "isaac-save-fix",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "into-the-breach",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "hy-cripta",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "homeboy",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "helitone",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
   "id": "gizlet-os",
   "what": "release",
   "detail": "v0.41.0"
@@ -307,6 +391,12 @@
  },
  {
   "date": "2026-12-31",
+  "id": "fm1-smart-pro",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
   "id": "fez",
   "what": "release",
   "detail": "v1.0.8"
@@ -322,6 +412,24 @@
   "id": "fez",
   "what": "release",
   "detail": "v1.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "encore",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "edc65-sampler",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "duckpx",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-31",
@@ -367,9 +475,21 @@
  },
  {
   "date": "2026-12-31",
+  "id": "bs4",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
   "id": "bricktodap",
   "what": "release",
   "detail": "v0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "bricktable",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-31",
@@ -439,9 +559,27 @@
  },
  {
   "date": "2026-12-31",
+  "id": "brick-mason",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
   "id": "br34kspam",
   "what": "release",
   "detail": "v0.3.32"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "boomba",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "id": "bhrikk",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2026-12-31",
@@ -1060,143 +1198,5 @@
   "id": "trimhack",
   "what": "release",
   "detail": "v0.6.1"
- },
- {
-  "date": "2026-12-25",
-  "id": "trimhack",
-  "what": "release",
-  "detail": "v0.6.2"
- },
- {
-  "date": "2026-12-25",
-  "id": "tiinolebrick",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-25",
-  "id": "thortracker",
-  "what": "release",
-  "detail": "v1.4.0"
- },
- {
-  "date": "2026-12-25",
-  "id": "startup-speeder-upper",
-  "what": "release",
-  "detail": "2.0.0"
- },
- {
-  "date": "2026-12-25",
-  "id": "startup-speeder-upper",
-  "what": "release",
-  "detail": "2.0.1"
- },
- {
-  "date": "2026-12-25",
-  "id": "startide",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-25",
-  "id": "sp1-quartet",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-25",
-  "id": "slotlike",
-  "what": "release",
-  "detail": "v2.0.7"
- },
- {
-  "date": "2026-12-25",
-  "id": "slot-brick-luka-sj",
-  "what": "release",
-  "detail": "v1.16.0.4"
- },
- {
-  "date": "2026-12-25",
-  "id": "raster",
-  "what": "release",
-  "detail": "v0.12.0-unit-2"
- },
- {
-  "date": "2026-12-25",
-  "id": "psp-deadstation-portable",
-  "what": "release",
-  "detail": "1.4.3"
- },
- {
-  "date": "2026-12-25",
-  "id": "prolink-lights",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-25",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "brick-parts-1.0.1"
- },
- {
-  "date": "2026-12-25",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "v1.0.1-android.1"
- },
- {
-  "date": "2026-12-25",
-  "id": "pocket-ui",
-  "what": "release",
-  "detail": "usage-2"
- },
- {
-  "date": "2026-12-25",
-  "id": "pocket-native",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-25",
-  "id": "playstation-deadstation-1",
-  "what": "release",
-  "detail": "1.1.0"
- },
- {
-  "date": "2026-12-25",
-  "id": "playstation-deadstation-1",
-  "what": "release",
-  "detail": "1.1.1"
- },
- {
-  "date": "2026-12-25",
-  "id": "playstation-deadstation-1",
-  "what": "release",
-  "detail": "1.2.0"
- },
- {
-  "date": "2026-12-25",
-  "id": "pietato",
-  "what": "release",
-  "detail": "v1.3.1"
- },
- {
-  "date": "2026-12-25",
-  "id": "nxt-retro-tube",
-  "what": "release",
-  "detail": "v2.9"
- },
- {
-  "date": "2026-12-25",
-  "id": "nxt-retro-music",
-  "what": "release",
-  "detail": "v2.6.1"
- },
- {
-  "date": "2026-12-25",
-  "id": "nxt-retro-music",
-  "what": "release",
-  "detail": "v2.7"
  }
 ]
