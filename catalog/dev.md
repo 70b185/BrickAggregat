@@ -2,16 +2,16 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-63 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+63 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
-| [A133 mainline port](https://github.com/leow149/trimui-a133-mainline-port) | leow149 | Mainline Linux and U-Boot for the A133 (written for the Smart Pro, same SoC as the Brick). | - | - | 2026-11-23 | GPL-2.0 |
+| [A133 mainline port](https://github.com/leow149/trimui-a133-mainline-port) | leow149 | Mainline Linux and U-Boot for the A133 (written for the Smart Pro, same SoC as the Brick). | - | - | 2026-12-30 | GPL-2.0 |
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
-| [brick-sdk](https://github.com/vuksavic/brick-sdk) | vuksavic | Starter kit for native NextUI apps on the Brick: GLES2 drawing, gamepad, PCM audio, an on-screen keyboard, and screen mirroring to a computer over USB. Tested on the Brick only. | - | - | 2026-12-20 | MIT |
+| [brick-sdk](https://github.com/vuksavic/brick-sdk) | vuksavic | Starter kit for native NextUI apps on the Brick: GLES2 drawing, gamepad, PCM audio, an on-screen keyboard, and screen mirroring to a computer over USB. Tested on the Brick only. | - | - | 2026-12-29 | MIT |
 | [brick-ui](https://github.com/Clinteastman/brick-ui) | Clinteastman | Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks. | KNULLI | v0.7.2 | 2026-12-07 | MIT |
-| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync in the sydilaxe apps on muOS: direct ALSA access, real-time threads, full duplex, hot-plug, and kernel modules that make the bottom port a USB audio and MIDI device for an iPad (shown on a Brick Pro). NextUI support is not yet run on a Brick. | - | v0.10.2 | 2026-12-26 | GPL-3.0 |
+| [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync in the sydilaxe apps on muOS: direct ALSA access, real-time threads, full duplex, hot-plug, and kernel modules that make the bottom port a USB audio and MIDI device for an iPad (shown on a Brick Pro). NextUI support is not yet run on a Brick. | - | v0.13.0 | 2026-12-29 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |
 | [Catastrophe](https://github.com/Utility-Muffin-Research-Kitchen/Catastrophe) | Utility-Muffin-Research-Kitchen |  | - | - | 2026-12-27 | MIT |
 | [Deadcast recomp SDK](https://github.com/tyrannotorus/emulator-dreamcast-deadcast-recomp-sdk) | tyrannotorus | SDK used while developing the Deadcast NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | - | 2026-12-09 | GPL-2.0 |
@@ -26,7 +26,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [inkcell](https://github.com/mcereal/inkcell) | mcereal | C17 UI toolkit for d-pad-first small screens, drawing to a framebuffer or a desktop window. | - | - | 2026-11-30 | MIT |
 | [inkstand](https://github.com/mcereal/inkstand) | mcereal |  | - | - | 2026-11-30 | MIT |
 | [knulli-vm](https://github.com/patois/knulli-vm) | patois | Runs apps built for the Brick on KNULLI (e.g. GrainBrick) on an Apple Silicon Mac inside the real KNULLI userspace. | - | - | 2026-11-19 | no licence |
-| [libpmhwdec](https://github.com/Knifethrower/pmhwdec) | Knifethrower | Hardware H.264/HEVC/VP8 decoding on the Allwinner video engine for PortMaster handhelds. | - | - | 2026-12-12 | LGPL-2.1 |
+| [libpmhwdec](https://github.com/Knifethrower/pmhwdec) | Knifethrower | Hardware H.264/HEVC/VP8 decoding on the Allwinner video engine for PortMaster handhelds. | - | - | 2026-12-28 | LGPL-2.1 |
 | [minui keyboard](https://github.com/josegonzalez/minui-keyboard) | josegonzalez | On-screen keyboard for shell-based paks. | - | 0.11.0 | 2026-10-23 | MIT |
 | [minui list](https://github.com/josegonzalez/minui-list) | josegonzalez | Scrollable list for shell-based paks. | - | 0.16.0 | 2026-10-23 | MIT |
 | [minui presenter](https://github.com/josegonzalez/minui-presenter) | josegonzalez | Message and presentation screens for shell-based paks. | - | 0.14.0 | 2026-10-23 | MIT |
@@ -36,7 +36,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [nextui-app-sdk](https://github.com/4fuu/nextui-app-sdk) | 4fuu | Framework-agnostic app integration SDK for NextUI: app<->system cooperation contract (HOME overlay hosting, volume/brightness HUD, sleep/wake handshake, battery/status) over the devserv protocol. Independent of Apostrophe/borealis. | - | - | 2026-11-19 | MIT |
 | [NixOS on the TrimUI Brick](https://github.com/brittonr/trimui-brick-nixos) | brittonr | Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering. | - | - | 2026-12-03 | GPL-2.0 |
 | [plastron](https://github.com/ericreinsmidt/plastron) | ericreinsmidt | a minimal Linux for handhelds, the system under TortOS on the TrimUI Brick and GKD Pixel 2 | - | brick-linux-4.9.191-base | 2026-12-01 | GPL-3.0 |
-| [PocketJS targets](https://github.com/pocket-nexus/pocket-targets) | pocket-nexus | Hardware targets for PocketJS, a framework for small apps in JavaScript or TypeScript. The Brick target builds for NextUI, draws at 512x384 doubled, and installs over adb. | - | v0.2.0 | 2026-12-28 | MIT |
+| [PocketJS targets](https://github.com/pocket-nexus/pocket-targets) | pocket-nexus | Hardware targets for PocketJS, a framework for small apps in JavaScript or TypeScript. The Brick target builds for NextUI, draws at 512x384 doubled, and installs over adb. | - | v0.3.0-rc.0 | 2026-12-30 | MIT |
 | [PocketLAB](https://github.com/saivishnu2299/pocketlab) | saivishnu2299 | Create mini apps for your Brick Pro with your coding agent. | - | v2.0.0 | 2026-12-17 | MIT |
 | [Rally Cross recomp (Deadstation)](https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross) | tyrannotorus | Recompiled game module used while developing the Deadstation 1 NextUI pak; not an emulator and not usable on its own (author's correction, Discussion #1). | - | 1.2.0 | 2026-12-23 | other |
 | [Restart ADB](https://github.com/Pobega/adbd-restart-pak) | Pobega | NextUI tool pak that brings adb back on Anbernic H700 devices running BaseOS, without a reboot | - | v0.1.1 | 2026-10-16 | MIT (scripts) |

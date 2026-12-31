@@ -2,7 +2,7 @@
 
 Emulator paks and cores.
 
-64 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+64 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11,9 +11,9 @@ Emulator paks and cores.
 | [armGBA pak](https://github.com/bmpriest/nextui-arqgba-pak) | bmpriest | arqGBA by Magnominus packaged for NextUI: Game Boy Advance emulator built as a full recompiler, targeting speed and accuracy | NextUI | v1.2.0 | 2026-12-07 | MIT |
 | [BRICK-PRO-J2ME](https://github.com/HumPhryone/BRICK-PRO-J2ME) | HumPhryone | FreeJ2ME-Plus adapted to the Brick Pro stock OS: Java phone games start from the normal game list, with speed control and a value editor. In Chinese; no save states, not fully tested on the device yet. | Stock OS | v0.5.1 | 2026-12-28 | GPL-3.0 |
 | [CrossMix OS DC](https://github.com/kantonin/CrossMix-OS_DC) | kantonin | Performance Launcher for Dreamcast flycast standalone | CrossMix | - | 2026-11-17 | no licence (scripts) |
-| [Deadcast for muOS](https://github.com/Astra0207-png/deadcast-muos) | Astra0207-png | Package that runs the unmodified Dreamcast emulator Deadcast on muOS 2612, with button mapping and launch script. Tested on a Brick Pro only. | muOS | 1.0.0 | 2026-12-27 | no licence |
+| [Deadcast for muOS](https://github.com/Astra0207-png/deadcast-muos) | Astra0207-png | Package that runs the unmodified Dreamcast emulator Deadcast on muOS 2612, with button mapping and launch script. Tested on a Brick Pro only. | muOS | Releases | 2026-12-29 | no licence |
 | [Discrete Integrated Circuit Emulator (DICE)](https://github.com/tsolfan/dice-libretro-nextui) | tsolfan | DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.  dice-libretro is a Libretro port of DICE, to run in RetroArch. | NextUI | v1.0.0 | 2026-11-05 | GPL-3.0 |
-| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | Dreamcast emulator based on Flycast that renders with Vulkan straight to the screen. NextUI pak for the Brick; needs your own BIOS. | NextUI | 1.3.6 | 2026-12-27 | GPL-2.0 |
+| [Dreamcast (Deadcast)](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | tyrannotorus | Dreamcast emulator based on Flycast that renders with Vulkan straight to the screen. NextUI pak for the Brick; needs your own BIOS. | NextUI | 1.3.7 | 2026-12-30 | GPL-2.0 |
 | [Dreamcast (Flycast)](https://github.com/josegonzalez/minui-dreamcast-pak) | josegonzalez | A MinUI Emu pak for Dreamcast | NextUI, MinUI | 0.6.5 | 2026-10-22 | MIT (scripts) |
 | [Dreamcast (Flycastrophe)](https://github.com/Pobega/nextui-flycastrophe-pak) | Pobega | Sega Dreamcast (Flycastrophe) libretro Pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
 | [dsperate-lr](https://github.com/thwonp/dsperate-lr) | thwonp | libretro core around DSperate, the Nintendo DS emulator (plorpOS) | - | v4.6.0-lr.1 | 2026-12-14 | GPL-3.0 |
@@ -37,8 +37,8 @@ Emulator paks and cores.
 | [Nintendo 64 (armN64)](https://github.com/Pobega/nextui-armn64-pak) | Pobega | armN64 (Nintendo 64) emulator pak for NextUI | NextUI | 0.1.0 | 2026-12-02 | GPL-2.0 (scripts) |
 | [Nintendo 64 (mupen64plus)](https://github.com/josegonzalez/minui-n64-pak) | josegonzalez | A MinUI Emu pak for N64 | NextUI, MinUI | 0.9.0 | 2026-10-23 | MIT |
 | [Nintendo 64 (ParaLLEl N64)](https://github.com/Pobega/nextui-parallel-n64-pak) | Pobega | Nintendo 64 (ParaLLEl N64) GLES3 libretro pak for NextUI | NextUI | 0.1.0 | 2026-12-01 | GPL-2.0 (scripts) |
-| [Nintendo DS (DraStic)](https://github.com/josegonzalez/minui-nintendo-ds-pak) | josegonzalez | A MinUI Emu Pak for Nintendo DS | NextUI, MinUI | 0.15.3 | 2026-12-17 | MIT (scripts) |
-| [Nintendo DS (DSperate)](https://github.com/josegonzalez/minui-nintendo-dsperate-pak) | josegonzalez | Runs DSperate in standalone mode for the specified rom | NextUI, MinUI | 0.3.0 | 2026-12-17 | MIT |
+| [Nintendo DS (DraStic)](https://github.com/josegonzalez/minui-nintendo-ds-pak) | josegonzalez | A MinUI Emu Pak for Nintendo DS | NextUI, MinUI | 0.15.3 | 2026-12-30 | MIT (scripts) |
+| [Nintendo DS (DSperate)](https://github.com/josegonzalez/minui-nintendo-dsperate-pak) | josegonzalez | Runs DSperate in standalone mode for the specified rom | NextUI, MinUI | 0.3.0 | 2026-12-30 | MIT |
 | [PICO-8](https://github.com/josegonzalez/minui-pico-8-pak) | josegonzalez | A pak wrapping PICO-8, a fantasy video game console | NextUI, MinUI | 0.13.0 | 2026-10-24 | MIT |
 | [Playstation (Deadstation 1)](https://github.com/tyrannotorus/emulator-deadstation-1) | tyrannotorus | Deadstation - A PS1 emulator for Trimui Brick / Hammer | NextUI | 1.2.0 | 2026-12-24 | GPL-2.0 |
 | [PPSSPP](https://github.com/ben16w/minui-psp) | ben16w | A MinUI and NextUI Emu Pak for PSP, wrapping the standalone PPSSPP emulator. | NextUI, MinUI | 7.0.0 | 2026-11-25 | MIT (scripts) |

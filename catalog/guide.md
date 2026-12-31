@@ -2,11 +2,10 @@
 
 Guides, docs, installers and companion apps on a computer or phone.
 
-28 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+28 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
-| [brickdrop](https://github.com/jitdor/brickdrop) | jitdor | Native macOS ROM importer and metadata cleaner for the TRIMUI Brick Pro | - | v1.2.1 | 2026-09-29 | MIT |
 | [BRIXEQ manual (Spanish)](https://github.com/alejandroid80/brixeq-manual) | alejandroid80 |  | - | - | 2026-11-17 | no licence (no source) |
 | [ChaOS Installer](https://github.com/SkyWalker541/ChaOS-Installer) | SkyWalker541 |  | - | v1.1.1 | 2026-12-17 | GPL-3.0 |
 | [Dronage Terminal manual (Spanish)](https://github.com/alejandroid80/dronage-terminal-manual) | alejandroid80 |  | - | - | 2026-11-15 | no licence (no source) |
@@ -27,6 +26,7 @@ Guides, docs, installers and companion apps on a computer or phone.
 | [trimui brick skill](https://github.com/Sanssssssssssssssss/trimui-brick-skill) | Sanssssssssssssssss | Skill for the Codex coding agent that backs up a card and then adjusts emulator settings, overlays and aspect ratios. In Chinese. | - | - | 2026-12-28 | MIT |
 | [Trimui Smart Hub](https://github.com/ryuuzera/Trimui-Smart-Hub) | ryuuzera | Unofficial Trimui Software | - | alpha-0.0.2 | 2026-10-17 | no licence |
 | [ZyperOS Installer for Android](https://github.com/Jason3x/ZyperOS-Installer-Android) | Jason3x | Writes a ZyperOS card from an Android phone with a USB card reader and checks the image. | - | v1.1.0 | 2026-12-12 | GPL-3.0 |
+| [brickdrop](https://github.com/jitdor/brickdrop) | jitdor | Native macOS ROM importer and metadata cleaner for the TRIMUI Brick Pro | - | v1.2.1 | 2026-09-29 | MIT |
 | [cartwright](https://github.com/chiotas/cartwright) | chiotas | Build the SD card of a modern retro handheld with Claude Code. TrimUI Brick Pro / NextUI verified, portable to any libretro handheld. | - | - | 2026-09-10 | MIT |
 | [KNULLI wiki](https://github.com/knulli-cfw/knulli.org) | knulli-cfw | Knulli Documentation website | - | - | 2026-08-16 | GPL-2.0 (scripts) |
 | [minui easy installer](https://github.com/jellydn/minui-easy-installer) | jellydn | The easiest way to install and manage MinUI on retro handheld devices. | - | v0.3.0 | 2026-08-13 | MIT |

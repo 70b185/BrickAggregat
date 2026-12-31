@@ -2,7 +2,7 @@
 
 Themes, overlays, shaders, fonts, LEDs.
 
-25 entries, generated 2026-12-28 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+25 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,11 +10,11 @@ Themes, overlays, shaders, fonts, LEDs.
 | [authentic shaders](https://github.com/pvaibhav/authentic-shaders) | pvaibhav | Authentic reflective-LCD shaders and bezel overlays for Game Boy, GBC and GBA on NextUI | NextUI | v1.0.0 | 2026-11-02 | GPL-3.0 |
 | [Bitline](https://github.com/vogaldo/Bitline) | vogaldo | Black pixel-art theme for KNULLI made for the Brick's 1024x768 screen. | KNULLI | v1.3.1 | 2026-12-16 | MIT (no source) |
 | [Ink for muOS](https://github.com/Dasqez/muos-ink) | Dasqez | Two printed-paper style themes for muOS 2612 with illustrated system folders; includes a 1024x768 version for the Brick. | muOS | v4.9.0 | 2026-12-24 | MIT |
-| [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions. | muOS | v1.3.2 | 2026-12-26 | MIT |
+| [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions. | muOS | v1.4.0 | 2026-12-31 | MIT |
 | [nextui community overlays](https://github.com/LoveRetro/nextui-community-overlays) | LoveRetro | A collection of community-created overlays for various emulators. | NextUI | - | 2026-11-22 | no licence (no source) |
 | [NT Theme](https://github.com/nhuthangl24/NT-Theme) | nhuthangl24 | NT Theme Store & Custom Themes for TrimUI Brick Pro (Stock OS) | Stock OS | v1.3.4 | 2026-12-06 | no licence (no source) |
 | [PT SkyWalker541 shader](https://github.com/SkyWalker541/PT-SkyWalker541) | SkyWalker541 | A rebuild of my pixel transparency shader, focused on low-power devices. | NextUI | v2.1.0 | 2026-12-06 | MIT |
-| [PyUI Themes](https://github.com/spruceUI/PyUI-Themes) | spruceUI | A collection of community-authored themes compatible with PyUI-based OSes | spruce | 1 | 2026-12-09 | no licence |
+| [PyUI Themes](https://github.com/spruceUI/PyUI-Themes) | spruceUI | A collection of community-authored themes compatible with PyUI-based OSes | spruce | 1 | 2026-12-30 | no licence |
 | [Status LED](https://github.com/apommel/nextui-status-led-pak) | apommel | NextUI Pak to control a device status LED (currently Miyoo Flip only) | NextUI | v1.0.0 | 2026-10-24 | MIT |
 | [StockMix better APP icons](https://github.com/djaysan/StockMix-better-APP-icons) | djaysan | App icons that fits better with the dark thems of StockMix for the Trimui Brick | CrossMix, Stock OS | v1.0.8 | 2026-12-18 | no licence (no source) |
 | [TrimUI Cover Studio](https://github.com/Bigfjsh/trimui-cover-studio) | Bigfjsh | Browser tool that turns a picture into port covers and app icons sized for the Brick Pro stock OS; works offline. | Stock OS | - | 2026-12-17 | no licence |
