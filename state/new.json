@@ -1,1 +1,145 @@
-[]
+[
+ {
+  "url": "https://github.com/nerkgeek/trimui-toolkit",
+  "title": "nerkgeek/trimui-toolkit",
+  "desc": "",
+  "date": "2027-01-01",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/ShreyM29/Anon_Gamma_OS",
+  "title": "ShreyM29/Anon_Gamma_OS",
+  "desc": "An Android based operating system for the Trimui Smart Pro, built on GammaOS Core",
+  "date": "2027-01-01",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/TheLoneStar033/isaac-rebirth-crossmix-fix",
+  "title": "TheLoneStar033/isaac-rebirth-crossmix-fix",
+  "desc": "Fix for The Binding of Isaac: Rebirth (PortMaster) on TrimUI Smart Pro running CrossMix OS – launches, no crash, working controls.",
+  "date": "2027-01-01",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/multiratt/ma-sync",
+  "title": "multiratt/ma-sync",
+  "desc": "Offline-first Music Assistant & Sendspin client for ROCKNIX, Knulli, ArkOS, muOS, NextUI, Anbernic Stock, and Onion OS handhelds",
+  "date": "2027-01-01",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "nextui"
+  ]
+ },
+ {
+  "url": "https://github.com/alejandroid80/slup-daw",
+  "title": "alejandroid80/slup-daw",
+  "desc": "DAW libre en el navegador con el motor de SLUP · A free DAW in the browser: 4/8/16 tracks, synths, drum kits, VST3 bridge",
+  "date": "2027-01-01",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/alejandroid80/slup",
+  "title": "alejandroid80/slup",
+  "desc": "SLUP: a four-track groovebox for the TrimUI Brick (NextUI), based on SLOOP",
+  "date": "2027-01-01",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)",
+   "nextui (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/jostoll91-bit/boxkeeper",
+  "title": "jostoll91-bit/boxkeeper",
+  "desc": "Boxkeeper is a Pokémon storage and save editor for the Mac and for Linux handhelds (Anbernic and others running Knulli). Keep Pokémon from all your games in one vault, move them between saves, edit them, and keep a backup of every save it touches. It is built on PKHeX.Core, and in spirit is PKSM for devices PKSM doesn't run on.",
+  "date": "2027-01-01",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "knulli (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/sinayblumin/m8c-trimui-brick-pro-knulli",
+  "title": "sinayblumin/m8c-trimui-brick-pro-knulli",
+  "desc": "Dirtywave M8 Headless display (m8c) for the TrimUI Brick Pro on Knulli: Pro controls, crisp 3x picture, drift-corrected audio",
+  "date": "2026-12-31",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "trimui brick (README)"
+  ]
+ },
+ {
+  "url": "https://github.com/evolver79/nextui-development-skill",
+  "title": "evolver79/nextui-development-skill",
+  "desc": "Agent Skill for making paks and native apps for NextUI on TrimUI Brick / Smart Pro and Anbernic H700 handhelds",
+  "date": "2026-12-31",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui brick",
+   "trimui",
+   "nextui",
+   "trimui brick (README)",
+   "nextui pak (README)",
+   "topic:trimui",
+   "topic:trimui-brick",
+   "topic:nextui"
+  ]
+ },
+ {
+  "url": "https://github.com/seanseah/sorr-crossmix-portmaster",
+  "title": "seanseah/sorr-crossmix-portmaster",
+  "desc": "PortMaster launch script (SoRR.sh) for running Streets of Rage Remake on CrossMix OS (TrimUI Smart Pro). Fixes paths and LD_LIBRARY_PATH segfaults.",
+  "date": "2026-12-31",
+  "fork": false,
+  "links": [],
+  "found_by": [
+   "trimui"
+  ]
+ },
+ {
+  "url": "https://github.com/kalaan62/nextui-pak-store-french-translation",
+  "title": "kalaan62/nextui-pak-store-french-translation",
+  "desc": "Pak Store but in french",
+  "date": "2026-12-31",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "nextui (forks)"
+  ]
+ },
+ {
+  "url": "https://github.com/noerdk/fm1-emu",
+  "title": "noerdk/fm1-emu",
+  "desc": "Fork of fm1-emu: faster core, AArch64 translating engine and a TrimUI Brick (KNULLI) port with USB MIDI and audio",
+  "date": "2026-12-30",
+  "fork": true,
+  "links": [],
+  "found_by": [
+   "trimui brick (forks)",
+   "knulli (forks)"
+  ]
+ }
+]

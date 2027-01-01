@@ -2,14 +2,14 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-63 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+63 entries, generated 2027-01-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [A133 mainline port](https://github.com/leow149/trimui-a133-mainline-port) | leow149 | Mainline Linux and U-Boot for the A133 (written for the Smart Pro, same SoC as the Brick). | - | - | 2026-12-30 | GPL-2.0 |
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
-| [brick-sdk](https://github.com/vuksavic/brick-sdk) | vuksavic | Starter kit for native NextUI apps on the Brick: drawing, gamepad, PCM audio, LEDs, an on-screen keyboard, and screen mirroring to a computer over USB. Comes with finished apps such as a notepad, a MeshCore client and a terminal. Tested on the Brick only. | - | - | 2026-12-29 | MIT |
+| [brick-sdk](https://github.com/vuksavic/brick-sdk) | vuksavic | Starter kit for native NextUI apps on the Brick: drawing, gamepad, PCM audio, LEDs, an on-screen keyboard, and screen mirroring to a computer over USB. Comes with finished apps such as a notepad, a MeshCore client and a terminal. Tested on the Brick only. | - | - | 2026-12-31 | MIT |
 | [brick-ui](https://github.com/Clinteastman/brick-ui) | Clinteastman | Shared pygame UI library for Brick apps on KNULLI: common screen parts, buttons and switchable display looks. | KNULLI | v0.7.2 | 2026-12-07 | MIT |
 | [brickio](https://github.com/sydilaxe/Brickio-dev) | sydilaxe | Shared C library for USB audio, MIDI and sync in the sydilaxe apps on muOS: direct ALSA access, real-time threads, full duplex, several interfaces joined as one, and kernel modules that make the bottom port a USB audio and MIDI device for an iPad (shown on a Brick Pro). | - | v0.13.0 | 2026-12-29 | GPL-3.0 |
 | [BrickOS](https://github.com/hugorosario/BrickOS) | hugorosario | Open-source reimplementation of the Brick's stock binaries. | - | v0.1.5 | 2026-10-20 | Apache-2.0 |

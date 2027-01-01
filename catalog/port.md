@@ -2,7 +2,7 @@
 
 PortMaster, ports and original games.
 
-61 entries, generated 2026-12-31 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+61 entries, generated 2027-01-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ PortMaster, ports and original games.
 | [Diablo II: Resurrected (d2r-handheld)](https://github.com/yazzang-homelab/d2r-handheld) | yazzang-homelab | Compatibility runtime for the Switch version on muOS, verified on the Brick. You bring your own dumped game files. | muOS | - | 2026-12-28 | GPL-3.0 |
 | [Endless Sky](https://github.com/mandresve/EndlessSky-ARM-Port) | mandresve | PortMaster package of the space trading game with gamepad play and UI zoom, developed on the Brick Pro. | PortMaster, KNULLI, muOS | beta2 | 2026-12-16 | GPL-3.0 |
 | [FLIP WARS](https://github.com/ZootedandRebooted/FLIP-WARS) | ZootedandRebooted | Turn-based role-playing game about sampling and hip-hop production. | KNULLI | v0.9.7-practice-motion | 2026-12-13 | GPL-3.0 |
-| [Foldlight](https://github.com/RosiePenguin/Foldlight-Brick) | RosiePenguin | 3D box-pushing puzzle with light beams and 20 levels. Run on a Brick Pro with stock OS 1.1.2, where it installs over USB; no ready download, you build it from source. In Chinese. | Stock OS | - | 2026-12-27 | MIT |
+| [Foldlight](https://github.com/RosiePenguin/Foldlight-Brick) | RosiePenguin | 3D box-pushing puzzle with light beams and 20 levels. Run on a Brick Pro with stock OS 1.1.2, where it installs over USB; no ready download, you build it from source. In Chinese. | Stock OS | - | 2027-01-01 | MIT |
 | [gemrb trimui brick](https://github.com/pogromishe-spec/gemrb-trimui-brick) | pogromishe-spec | GemRB (Planescape: Torment) port for TrimUI Brick handheld | muOS, PortMaster | - | 2026-10-24 | no licence |
 | [Gen1Recomp](https://github.com/carroarmato0/NextUI-Gen1Recomp-Pak) | carroarmato0 | Play Pokemon Red, Blue, Yellow and Silver -- and Gold, in beta -- natively on TrimUI handhelds using Gen1Recomp 0.3.51, with an optional experimental 3D voxel mod. Needs your own US cartridge dump. | NextUI | v0.4.5 | 2026-10-04 | MIT |
 | [GoldMiner Rebirth](https://github.com/zzxzzk115/GoldMiner-Rebirth) | zzxzzk115 | The classic game remake. Build for GameShell, Trimui (Smart Pro and Brick) and other LOVE2D compatible gaming handheld devices. Made with LÖVE(11.1). | PortMaster | DEMO-4 | 2026-12-06 | MIT |
@@ -35,7 +35,7 @@ PortMaster, ports and original games.
 | [NXT Retro 2048](https://github.com/SpringThong/NXT-Retro-2048) | SpringThong | 2048 for the Brick Pro and Smart Pro S stock OS, in Vietnamese; installs from the NXT Retro Launcher's store. | Stock OS | v1.0 | 2026-12-24 | MIT |
 | [Ocarina of Time 3D (Brick Pro)](https://github.com/Bigfjsh/OcarinaOfTime3D-BrickPro) | Bigfjsh | Unofficial Windows installer that builds the game folder from your own dump. No source in the repo. | Stock OS | R27.1 | 2026-12-18 | no licence (no source) |
 | [OpenRCT2 Pocket](https://github.com/keewhi/openrct2-pocket) | keewhi | RollerCoaster Tycoon 2 rebuilt to play like a handheld game. A controller-first OpenRCT2 build for Linux and Android devices. | NextUI, NX Redux | brick-explorer-proof1 | 2026-11-25 | GPL-3.0 |
-| [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble | Recursive 3D box-pushing puzzle with 21 levels and a built-in level workshop; a computer graphics course project built for the Brick Pro. In Chinese. | - | - | 2026-12-31 | no licence |
+| [ParaBrick 3D](https://github.com/RanderDouble/ParaBrick3D) | RanderDouble | Recursive 3D box-pushing puzzle with 21 levels and a built-in level workshop; a computer graphics course project built for the Brick Pro. In Chinese. | - | - | 2027-01-01 | no licence |
 | [Pocket Native](https://github.com/whovian64/pocket-native) | whovian64 | Rebuilds Nintendo 3DS games from your own copies as native programs for Linux handhelds. Played by testers on the Brick, Brick Pro and Smart Pro; some games may crash there. | Stock OS, muOS | v0.7.5 | 2026-12-24 | GPL-3.0 |
 | [Pocket Native for NextUI](https://github.com/evolver79/nextui-pocket-native-pak) | evolver79 | Pak that opens the separately installed Pocket Native (recompiled 3DS games) from NextUI and works around a memory problem on the Brick. A few games played on a Brick, the Smart Pro is untested. | NextUI | v0.1.1 | 2026-12-30 | MIT |
 | [Portmaster](https://github.com/ben16w/minui-portmaster) | ben16w | A PortMaster Emu Pack for MinUI and NextUI that includes everything needed out of the box, no additional software required. | NextUI, MinUI, PortMaster | 2.15.0 | 2026-11-25 | MIT |
