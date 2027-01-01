@@ -31,7 +31,7 @@
 #
 # `checked` is the date of the last update run (docs/UPDATING.md).
 
-checked: '2026-12-31'
+checked: '2027-01-01'
 projects:
 - id: bricktodap
   name: BrickToDAP
@@ -4373,7 +4373,7 @@ projects:
   - brick
   - brick-hammer
   - brick-pro
-  note: "Firmware built on TortOS with shaders, overlays, cheats, PortMaster, RomM, music, audiobooks and ebooks; Dreamcast in the pre-release. One card works in the Brick, Brick Hammer and Brick Pro."
+  note: "Firmware built on TortOS with shaders, overlays, cheats, PortMaster, Dreamcast, RomM, music, audiobooks and ebooks. One card works in the Brick, Brick Hammer and Brick Pro."
   added: '2026-11-24'
 - id: spruceos
   name: spruceOS
@@ -7788,7 +7788,7 @@ projects:
   - knulli
   devices:
   - brick
-  note: "Eight-track tracker in the spirit of the M8 and LSDJ: Braids synth models, analog-style synth, NES and Game Boy sounds, sampler with automatic slicing, clip launching, live loop effects and WAV or stem export. KNULLI on the Brick; also for Windows, macOS and Linux. Beta, working title."
+  note: "Eight-track tracker in the spirit of the M8 and LSDJ: Braids, Plaits and Rings synth models, analog-style synth, NES and Game Boy sounds, sampler with automatic slicing, clip launching, live effects, MOD import and stem export. KNULLI on the Brick; also for desktop computers. Beta."
   added: '2026-12-28'
 - id: steckfeld
   name: "STECKFELD"
@@ -8042,7 +8042,7 @@ projects:
   - stock
   devices:
   - brick-pro
-  note: "Wavetable synth for live playing with an Arturia MiniLab 3 on USB: two oscillators, 16 voices, effects, arpeggiator, chord pads, MIDI phrases and Serum-format table import. In Italian."
+  note: "Wavetable synth for live playing with an Arturia MiniLab 3 on USB: two oscillators, 16 voices, effects, arpeggiator, chord pads, MIDI phrases and WAV wavetable import. The pads can also be played with the buttons alone."
   added: '2026-12-31'
 - id: lilith
   name: "LILITH"
@@ -8053,7 +8053,7 @@ projects:
   - muos
   devices:
   - brick-pro
-  note: "Platform with its own small music programs that load over Wi-Fi: APSIS (24-engine synth), METONIC (five-track loops), TAGSAM (sampler) and ROTA (music player). muOS on the Brick Pro; also runs in the browser."
+  note: "Platform with its own small music programs that load over Wi-Fi: APSIS (26-engine synth), METONIC (five-track loops), TAGSAM (sampler), MALLEUS (drum machine) and ROTA (music player). muOS on the Brick Pro; also runs in the browser."
   added: '2026-12-31'
 - id: roam-fm1
   name: "Roam-FM1"
@@ -8127,7 +8127,7 @@ projects:
   - stock
   devices:
   - brick-pro
-  note: "Player for tracker modules, Amiga formats, C64 SID and console chip music, also from zip files, with scrolling patterns, channel meters, visualizers and playlists. Brick Pro stock OS; you build the package from source."
+  note: "Player for tracker modules, Amiga formats, C64 SID and console chip music, also from zip files, with scrolling patterns, channel meters, visualizers, search and playlists. App for the Brick Pro's stock OS."
   added: '2026-12-31'
 - id: duckpx
   name: "DuckPX"
@@ -8207,3 +8207,71 @@ projects:
   - brick
   note: "RomM client and RetroArch launcher that works offline and syncs saves and states. Made for ROCKNIX and Android; the NextUI, muOS and KNULLI packages are previews not tested on hardware."
   added: '2026-12-31'
+- id: slup
+  name: "SLUP"
+  author: alejandroid80
+  category: music-make
+  repo: https://github.com/alejandroid80/slup
+  runs_on:
+  - nextui
+  devices:
+  - brick
+  note: "Four-track groovebox ported from SLOOP, the free firmware for the M-VAVE FM-1, and redrawn for the Brick: three synth tracks, a drum machine, twelve engines, song mode and your own samples. NextUI; USB MIDI input is untested, no USB audio."
+  links:
+    website: https://alejandroid80.github.io/slup-daw/
+  added: '2027-01-01'
+- id: vxt-brick-pro
+  name: "VXT for the TrimUI Brick Pro"
+  author: sydilaxe
+  category: music-make
+  repo: https://github.com/sydilaxe/Trimui-VXTport-dev
+  runs_on:
+  - muos
+  devices:
+  - brick-pro
+  note: "Port of the Roland V-Synth XT emulator vxt to muOS, with USB audio and MIDI. Plays on a Brick Pro, but the heaviest patches drop out. Needs Roland's own system update file; source only, no release yet."
+  added: '2027-01-01'
+- id: m8c-brick-pro-knulli
+  name: "m8c for the Brick Pro (KNULLI)"
+  author: sinayblumin
+  category: music-make
+  repo: https://github.com/sinayblumin/m8c-trimui-brick-pro-knulli
+  runs_on:
+  - knulli
+  devices:
+  - brick-pro
+  note: "m8c (Dirtywave M8 Headless display) for the Brick Pro on KNULLI, with the sticks mapped and the audio drift corrected; Teensy on the top USB-C port. Also explains a fix for \"Unknown error 255\" in the KNULLIK build. Tried on one Brick Pro."
+  added: '2027-01-01'
+- id: ma-sync
+  name: "MA-Sync"
+  author: multiratt
+  category: music-play
+  repo: https://github.com/multiratt/ma-sync
+  runs_on:
+  - nextui
+  - muos
+  - knulli
+  devices: []
+  note: "Music Assistant and Sendspin client that caches tracks for offline use and plays music from the card. Made for ROCKNIX; the NextUI, muOS and KNULLI packages are previews, and no TrimUI model is named as tested."
+  added: '2027-01-01'
+- id: trimui-brick-audio-midi
+  name: "Audio and MIDI for the TrimUI Brick"
+  author: ttreu
+  category: dev
+  repo: https://github.com/ttreu/trimui-brick-audio-midi
+  devices:
+  - brick
+  note: "Test app and write-up for using a USB sound card on the top port and a MIDI keyboard on the bottom port at the same time, on stock firmware without a hub. Switches the bottom port to host mode by itself. Tested on one Brick."
+  added: '2027-01-01'
+- id: nextui-development-skill
+  name: "NextUI development skill"
+  author: evolver79
+  category: dev
+  repo: https://github.com/evolver79/nextui-development-skill
+  devices:
+  - brick
+  - brick-hammer
+  - brick-pro
+  - smart-pro
+  note: "Skill that teaches coding agents to build, test and publish NextUI paks and native apps, with templates and readable reference pages. Measured on the Brick and an Anbernic RG35XX H; other models from NextUI's source."
+  added: '2027-01-01'

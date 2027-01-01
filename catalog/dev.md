@@ -2,11 +2,12 @@
 
 Toolchains, SDKs, UI libraries, kernels, research notes.
 
-63 entries, generated 2027-01-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+65 entries, generated 2027-01-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [A133 mainline port](https://github.com/leow149/trimui-a133-mainline-port) | leow149 | Mainline Linux and U-Boot for the A133 (written for the Smart Pro, same SoC as the Brick). | - | - | 2026-12-30 | GPL-2.0 |
+| [Audio and MIDI for the TrimUI Brick](https://github.com/ttreu/trimui-brick-audio-midi) | ttreu | Test app and write-up for using a USB sound card on the top port and a MIDI keyboard on the bottom port at the same time, on stock firmware without a hub. Switches the bottom port to host mode by itself. Tested on one Brick. | - | - | 2027-01-01 | MIT |
 | [bevy trimui](https://github.com/raptium/bevy-trimui) | raptium | Native Bevy tools for TRIMUI handhelds. Brick Pro reference device; AI-generated, use at your own risk. | - | - | 2026-12-07 | MIT |
 | [Brick kernel](https://github.com/jkingston/trimui-brick-kernel) | jkingston | Linux kernel tree for the Brick. | - | v7.3-rc7 | 2026-11-07 | GPL-2.0 |
 | [brick-sdk](https://github.com/vuksavic/brick-sdk) | vuksavic | Starter kit for native NextUI apps on the Brick: drawing, gamepad, PCM audio, LEDs, an on-screen keyboard, and screen mirroring to a computer over USB. Comes with finished apps such as a notepad, a MeshCore client and a terminal. Tested on the Brick only. | - | - | 2026-12-31 | MIT |
@@ -32,6 +33,7 @@ Toolchains, SDKs, UI libraries, kernels, research notes.
 | [minui presenter](https://github.com/josegonzalez/minui-presenter) | josegonzalez | Message and presentation screens for shell-based paks. | - | 0.14.0 | 2026-10-23 | MIT |
 | [MinUI Zero kernel source](https://github.com/Zero-Labs-CFW/zero-kernel-source) | Zero-Labs-CFW | GPL source of the Linux 4.9 kernel that MinUI Zero ships, with patches, config and build scripts. | - | ship10 | 2026-11-25 | GPL-2.0 (no source) |
 | [N64Bench](https://github.com/Pobega/nextui-n64-bench-pak) | Pobega | Automated Nintendo 64 benchmark Tool Pak for NextUI (tg5040, tg5050, h700) | - | 0.3.0 | 2026-12-02 | GPL-2.0 |
+| [NextUI development skill](https://github.com/evolver79/nextui-development-skill) | evolver79 | Skill that teaches coding agents to build, test and publish NextUI paks and native apps, with templates and readable reference pages. Measured on the Brick and an Anbernic RG35XX H; other models from NextUI's source. | - | - | 2027-01-01 | MIT |
 | [NextUI minput forked](https://github.com/GERALTdTATUI/NextUI-minput-forked) | GERALTdTATUI | Custom version of NextUI's native input monitor (aka NextUI hardware tester) that enables Joystick monitoring on Trimui Smart PRO | - | V1.0 | 2026-11-08 | other |
 | [nextui-app-sdk](https://github.com/4fuu/nextui-app-sdk) | 4fuu | Framework-agnostic app integration SDK for NextUI: app<->system cooperation contract (HOME overlay hosting, volume/brightness HUD, sleep/wake handshake, battery/status) over the devserv protocol. Independent of Apostrophe/borealis. | - | - | 2026-11-19 | MIT |
 | [NixOS on the TrimUI Brick](https://github.com/brittonr/trimui-brick-nixos) | brittonr | Experimental NixOS SD-card image with notes on the Brick boot chain and its reverse engineering. | - | - | 2026-12-03 | GPL-2.0 |

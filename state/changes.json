@@ -6651,5 +6651,125 @@
   "id": "romm-sync",
   "what": "release",
   "detail": "v0.11.0"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20270101161810"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20270101161823"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20270101172847"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "pr0-retroconsole",
+  "what": "release",
+  "detail": "v0.4.13"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "chaos",
+  "what": "commits",
+  "detail": "last commit 2027-01-01"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "spruceos",
+  "what": "commits",
+  "detail": "last commit 2027-01-01"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "argon",
+  "what": "commits",
+  "detail": "last commit 2027-01-01"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "optional-data-1"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "muos-neoretro",
+  "what": "commits",
+  "detail": "last commit 2027-01-01"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "fm1-emu-brick",
+  "what": "release",
+  "detail": "v1.2.3"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "saran-os",
+  "what": "release",
+  "detail": "v1.2.9"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "gizlet-os",
+  "what": "release",
+  "detail": "v0.43.8"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "gizlet-os",
+  "what": "release",
+  "detail": "v0.43.9"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "gizlet-os",
+  "what": "release",
+  "detail": "v0.43.10"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "domtracker",
+  "what": "commits",
+  "detail": "last commit 2027-01-01"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mx5k-music-player",
+  "what": "release",
+  "detail": "dx150-0.9.7"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mx5k-music-player",
+  "what": "release",
+  "detail": "dx150-0.9.8"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "pocket-os",
+  "what": "release",
+  "detail": "v1.0.5"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "bricktable",
+  "what": "licence",
+  "detail": "None -> GPL-3.0"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "romm-sync",
+  "what": "release",
+  "detail": "v0.11.1"
  }
 ]

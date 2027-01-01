@@ -7,6 +7,12 @@
  },
  {
   "date": "2027-01-01",
+  "id": "vxt-brick-pro",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2027-01-01",
   "id": "twill-studio",
   "what": "release",
   "detail": "v0.13.0"
@@ -19,9 +25,21 @@
  },
  {
   "date": "2027-01-01",
+  "id": "trimui-brick-audio-midi",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2027-01-01",
   "id": "trackerpals",
   "what": "release",
   "detail": "v2027.01.01"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "slup",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2027-01-01",
@@ -31,9 +49,27 @@
  },
  {
   "date": "2027-01-01",
+  "id": "saran-os",
+  "what": "release",
+  "detail": "v1.2.9"
+ },
+ {
+  "date": "2027-01-01",
   "id": "romm-sync",
   "what": "release",
   "detail": "v0.11.0"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "romm-sync",
+  "what": "release",
+  "detail": "v0.11.1"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "pr0-retroconsole",
+  "what": "release",
+  "detail": "v0.4.13"
  },
  {
   "date": "2027-01-01",
@@ -49,9 +85,21 @@
  },
  {
   "date": "2027-01-01",
+  "id": "pocket-ui",
+  "what": "release",
+  "detail": "optional-data-1"
+ },
+ {
+  "date": "2027-01-01",
   "id": "pocket-terrain-ii",
   "what": "release",
   "detail": "v2.7.0"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "pocket-os",
+  "what": "release",
+  "detail": "v1.0.5"
  },
  {
   "date": "2027-01-01",
@@ -76,6 +124,36 @@
   "id": "plorpos",
   "what": "release",
   "detail": "plorpos-v2.1.2"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "nextui-development-skill",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mx5k-music-player",
+  "what": "release",
+  "detail": "dx150-0.9.7"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "mx5k-music-player",
+  "what": "release",
+  "detail": "dx150-0.9.8"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "ma-sync",
+  "what": "added",
+  "detail": ""
+ },
+ {
+  "date": "2027-01-01",
+  "id": "m8c-brick-pro-knulli",
+  "what": "added",
+  "detail": ""
  },
  {
   "date": "2027-01-01",
@@ -109,6 +187,24 @@
  },
  {
   "date": "2027-01-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20270101161810"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20270101161823"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "jukahubv2",
+  "what": "release",
+  "detail": "JukaHub-20270101172847"
+ },
+ {
+  "date": "2027-01-01",
   "id": "helitone",
   "what": "release",
   "detail": "kit-0.3.0"
@@ -139,6 +235,30 @@
  },
  {
   "date": "2027-01-01",
+  "id": "gizlet-os",
+  "what": "release",
+  "detail": "v0.43.8"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "gizlet-os",
+  "what": "release",
+  "detail": "v0.43.9"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "gizlet-os",
+  "what": "release",
+  "detail": "v0.43.10"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "fm1-emu-brick",
+  "what": "release",
+  "detail": "v1.2.3"
+ },
+ {
+  "date": "2027-01-01",
   "id": "fez",
   "what": "release",
   "detail": "v1.1.1"
@@ -166,6 +286,12 @@
   "id": "domtracker",
   "what": "release",
   "detail": "v0.9.0-beta.8"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "bricktable",
+  "what": "licence",
+  "detail": "None -> GPL-3.0"
  },
  {
   "date": "2027-01-01",
@@ -1072,131 +1198,5 @@
   "id": "foldlight",
   "what": "added",
   "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "fez",
-  "what": "release",
-  "detail": "v1.0.5"
- },
- {
-  "date": "2026-12-28",
-  "id": "fez",
-  "what": "release",
-  "detail": "v1.0.6"
- },
- {
-  "date": "2026-12-28",
-  "id": "fez",
-  "what": "release",
-  "detail": "v1.0.7"
- },
- {
-  "date": "2026-12-28",
-  "id": "dreamcast-deadcast",
-  "what": "release",
-  "detail": "1.3.6"
- },
- {
-  "date": "2026-12-28",
-  "id": "domtracker",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "deadcast-muos",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "darkbeet",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "d-trk",
-  "what": "release",
-  "detail": "v2.5.0"
- },
- {
-  "date": "2026-12-28",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.9.4"
- },
- {
-  "date": "2026-12-28",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.9.5-test"
- },
- {
-  "date": "2026-12-28",
-  "id": "chaos",
-  "what": "release",
-  "detail": "v2.9.6-test"
- },
- {
-  "date": "2026-12-28",
-  "id": "bricktodap",
-  "what": "release",
-  "detail": "v0.1.6"
- },
- {
-  "date": "2026-12-28",
-  "id": "brickpad-games",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "brickio",
-  "what": "release",
-  "detail": "v0.10.0"
- },
- {
-  "date": "2026-12-28",
-  "id": "brickio",
-  "what": "release",
-  "detail": "v0.10.1"
- },
- {
-  "date": "2026-12-28",
-  "id": "brickio",
-  "what": "release",
-  "detail": "v0.10.2"
- },
- {
-  "date": "2026-12-28",
-  "id": "brickhub",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "brick-pro-j2me",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "brick-minizart",
-  "what": "added",
-  "detail": ""
- },
- {
-  "date": "2026-12-28",
-  "id": "br34kspam",
-  "what": "release",
-  "detail": "v0.3.25"
- },
- {
-  "date": "2026-12-28",
-  "id": "br34kspam",
-  "what": "release",
-  "detail": "v0.3.28"
  }
 ]

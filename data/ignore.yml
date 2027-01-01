@@ -770,3 +770,23 @@ ignore:
   reason: "video about M8 Headless, covered by the listed m8c entries"
 - url: https://www.youtube.com/watch?v=VKCrNIHKRQM
   reason: "short video of the listed BOOMBA"
+- repo: https://github.com/Marko0ze/brick-pro-cloud-backups
+  reason: "web page and privacy policy of a personal backup setup, no software"
+- repo: https://github.com/ShreyM29/Anon_Gamma_OS
+  reason: "Smart Pro only"
+- repo: https://github.com/TheLoneStar033/isaac-rebirth-crossmix-fix
+  reason: "launcher fix for the Smart Pro only"
+- repo: https://github.com/seanseah/sorr-crossmix-portmaster
+  reason: "launch script for the Smart Pro only"
+- repo: https://github.com/alejandroid80/slup-daw
+  reason: "music program for the desktop browser; linked from the listed SLUP"
+- repo: https://github.com/jostoll91-bit/boxkeeper
+  reason: "fork; Boxkeeper is tested on Anbernic only and does not name the Brick"
+- repo: https://github.com/kalaan62/nextui-pak-store-french-translation
+  reason: "first French translation fork of the listed Pak Store, otherwise unchanged"
+- repo: https://github.com/nerkgeek/trimui-toolkit
+  reason: "Smart Pro S only"
+- repo: https://github.com/noerdk/fm1-emu
+  reason: "former home of the listed FM-1 for the TrimUI Brick, releases moved to noerdk/fm1-brick"
+- repo: https://github.com/vgajeski-718/polybrik-nextui
+  reason: "PolyBrik fork for the Smart Pro S only"

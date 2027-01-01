@@ -104,10 +104,6 @@ projects:
   name: "BrickRust"
   note: "block-building game for the Brick Pro stock OS; private development snapshot without a download, untested on the device"
   seen: '2026-12-28'
-- repo: https://github.com/sydilaxe/Trimui-VXTport-dev
-  name: "VXT for the Brick Pro"
-  note: "port of the Roland V-Synth XT emulator to muOS on the Brick Pro; nothing has run on a device yet"
-  seen: '2026-12-31'
 - repo: https://github.com/nchapman/retroflux-boot
   name: "Retroflux Boot"
   note: "boot and update shell for the Retroflux frontend; for development only, its README says not to install it yet"

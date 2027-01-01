@@ -10,7 +10,7 @@ Themes, overlays, shaders, fonts, LEDs.
 | [authentic shaders](https://github.com/pvaibhav/authentic-shaders) | pvaibhav | Authentic reflective-LCD shaders and bezel overlays for Game Boy, GBC and GBA on NextUI | NextUI | v1.0.0 | 2026-11-02 | GPL-3.0 |
 | [Bitline](https://github.com/vogaldo/Bitline) | vogaldo | Black pixel-art theme for KNULLI made for the Brick's 1024x768 screen. | KNULLI | v1.3.1 | 2026-12-16 | MIT (no source) |
 | [Ink for muOS](https://github.com/Dasqez/muos-ink) | Dasqez | Two printed-paper style themes for muOS 2612 with illustrated system folders; includes a 1024x768 version for the Brick. | muOS | v4.9.0 | 2026-12-24 | MIT |
-| [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions. | muOS | v1.4.0 | 2026-12-31 | MIT |
+| [NeoRetro](https://github.com/websanya/muos-neoretro) | websanya | A light and a dark theme for muOS handhelds, each with layouts for five screen resolutions. | muOS | v1.4.0 | 2027-01-01 | MIT |
 | [nextui community overlays](https://github.com/LoveRetro/nextui-community-overlays) | LoveRetro | A collection of community-created overlays for various emulators. | NextUI | - | 2026-11-22 | no licence (no source) |
 | [NT Theme](https://github.com/nhuthangl24/NT-Theme) | nhuthangl24 | NT Theme Store & Custom Themes for TrimUI Brick Pro (Stock OS) | Stock OS | v1.3.4 | 2026-12-06 | no licence (no source) |
 | [PT SkyWalker541 shader](https://github.com/SkyWalker541/PT-SkyWalker541) | SkyWalker541 | A rebuild of my pixel transparency shader, focused on low-power devices. | NextUI | v2.1.0 | 2026-12-06 | MIT |

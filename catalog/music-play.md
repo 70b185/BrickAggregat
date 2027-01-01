@@ -2,7 +2,7 @@
 
 Music, radio, podcast and audiobook players.
 
-42 entries, generated 2027-01-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
+43 entries, generated 2027-01-01 from `data/projects.yml`. Licence as found in the repo; *no source* = the repo holds releases or docs only.
 
 | Project | Author | What | Runs on | Version | Last commit | Licence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15,16 +15,17 @@ Music, radio, podcast and audiobook players.
 | [Cassette Brick](https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI) | Bigfjsh | Cassette-style music player for the Brick Pro stock OS that also works as a Bluetooth receiver. Releases only, no source in the repo. | Stock OS | v0.12.4 | 2026-12-15 | no licence (no source) |
 | [Helitone](https://github.com/hydra07/helitone) | hydra07 | Music player with synced lyrics, online songs, radio, podcasts, AirPlay, equaliser and USB DAC output. Beta, tried on a Brick with NX Redux; NextUI and the other models only on a computer. | NX Redux, NextUI | v0.9.2 | 2027-01-01 | other |
 | [Kasseta](https://github.com/Vikmat01/Kasseta) | Vikmat01 | Cassette/CD-style music player for NextUI: scans the whole card, tag library, covers. | NextUI | 1.0 | 2026-11-01 | MIT |
+| [MA-Sync](https://github.com/multiratt/ma-sync) | multiratt | Music Assistant and Sendspin client that caches tracks for offline use and plays music from the card. Made for ROCKNIX; the NextUI, muOS and KNULLI packages are previews, and no TrimUI model is named as tested. | NextUI, muOS, KNULLI | v0.6.1 | 2027-01-01 | no licence |
 | [Music Player](https://github.com/nborodikhin/nextui-music-player) | nborodikhin | Local music, internet radio and podcasts for NextUI (the Pak Store version). | NextUI | v1.20.0 | 2026-12-13 | MIT |
 | [Music Player (nlkcodenew)](https://github.com/nlkcodenew/Music-Player) | nlkcodenew | Self-contained music player for the Brick Pro stock OS: WAV/MP3/OGG/FLAC/OPUS, Google Drive streaming. | Stock OS, spruce | v1.21.9 | 2026-10-26 | MIT |
 | [Musicdisk – Module Player](https://github.com/evolver79/nextui-musicdisk-pak) | evolver79 | MOD/S3M/XM/IT module player with pattern view and per-channel scopes. NextUI. | NextUI | v0.2.0 | 2026-11-24 | MIT |
-| [MX5K Music Player](https://github.com/orcinus313/MX5K-Music-Player) | orcinus313 | Player for well-tagged local collections: FLAC, ALAC, Opus and more, ReplayGain, on-screen search, song transfer from a browser. A second edition plays each song at its own sample rate and through USB DACs. Tested on the Brick with KNULLI and muOS. | PortMaster, KNULLI, muOS | mx5kplayer-test1 | 2026-12-27 | MIT |
+| [MX5K Music Player](https://github.com/orcinus313/MX5K-Music-Player) | orcinus313 | Player for well-tagged local collections: FLAC, ALAC, Opus and more, ReplayGain, on-screen search, song transfer from a browser. A second edition plays each song at its own sample rate and through USB DACs. Tested on the Brick with KNULLI and muOS. | PortMaster, KNULLI, muOS | dx150-0.9.8 | 2026-12-27 | MIT |
 | [Navidrome](https://github.com/AntonyKor/navidrome-client-pak) | AntonyKor | Navidrome/Subsonic client for NextUI. | NextUI | v0.1.0 | 2026-10-24 | no licence |
 | [NXT Retro Music](https://github.com/SpringThong/NXT-Retro-Music) | SpringThong | Player for local files and YouTube Music with bilingual lyrics, themes and USB DAC output. New versions are for the stock OS on the Brick Pro and Smart Pro S; the NextUI and NX Redux builds stay at 2.5.3. | Stock OS, NextUI, NX Redux | v3.0.1 | 2026-12-27 | GPL-3.0 |
 | [Rockbox Classic Revival](https://github.com/sharuru3501/rockbox-classic-revival-brick) | sharuru3501 | Rockbox + Classic Revival theme optimised for the TrimUI Brick (Knulli): 640x480, CJK fonts, perspective cover art | KNULLI, PortMaster | - | 2026-10-25 | other |
 | [StoryBoy](https://github.com/abhi5794/StoryBoy) | abhi5794 | Audiobook player for SBC game consoles like the Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TRIMUI Brick/Hammer, and TRIMUI Smart Pro/S | NextUI, spruce | - | 2026-11-08 | GPL-3.0 |
 | [Tape Deck](https://github.com/Clinteastman/brick-tapedeck) | Clinteastman | Cassette-deck style remote and player for a Music Assistant server, with the LEDs following the album art. KNULLI port, tested on a Brick Pro. | KNULLI | v1.3.0 | 2026-12-09 | MIT |
-| [TrackerPals](https://github.com/tianyuG/trackerpals) | tianyuG | Player for tracker modules, Amiga formats, C64 SID and console chip music, also from zip files, with scrolling patterns, channel meters, visualizers and playlists. Brick Pro stock OS; you build the package from source. | Stock OS | v2027.01.01 | 2026-12-31 | no licence |
+| [TrackerPals](https://github.com/tianyuG/trackerpals) | tianyuG | Player for tracker modules, Amiga formats, C64 SID and console chip music, also from zip files, with scrolling patterns, channel meters, visualizers, search and playlists. App for the Brick Pro's stock OS. | Stock OS | v2027.01.01 | 2026-12-31 | no licence |
 | [Trimpod Classic](https://github.com/tyrannotorus/c-trimui-trimpod-classic-pak) | tyrannotorus | iPod Classic style player with MilkDrop visualisations; USB-C and Bluetooth audio. | NextUI | v1.1.3 | 2026-12-18 | no licence |
 | [TrimUI Music Player & Scrobbler](https://github.com/ExpandedPlum/trimui-brick-music-player-with-scrobbling-pak) | ExpandedPlum | A TrimUI Brick app wrapping the built-in Music Player app for MinUI - Trying to add LastFM scrobbling | NextUI, MinUI | 0.4.2 | 2026-10-11 | MIT (scripts) |
 | [Truepod](https://github.com/duyquang6/truepod) | duyquang6 | Bit-perfect hi-res player for the Brick Pro (tested to 88.2 kHz). | spruce, Stock OS | v2026.10.03 | 2026-10-03 | other (no source) |

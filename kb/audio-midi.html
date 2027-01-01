@@ -110,11 +110,20 @@ rear port and USB audio support in the kernel; stable builds may not have it yet
   How is listed in <a href="open-questions.html">open-questions.md</a>.</li>
 <li>On the Brick Pro stock kernel too: USB audio and MIDI host drivers and the ALSA sequencer are there, a USB MIDI or
   UAC2 gadget and <code>snd-aloop</code> are not <code>[doc]</code> <a class="src" href="SOURCES.html#brickpro-skill">[brickpro-skill]</a>.</li>
-<li>
-<p>On KNULLI (kernel 4.9.191) m8-headless-trimui loads UAC2 gadget modules it builds itself and turns the bottom
+<li>On KNULLI (kernel 4.9.191) m8-headless-trimui loads UAC2 gadget modules it builds itself and turns the bottom
   port into a USB sound card, but <strong>one direction at a time</strong>: a capture module (computer or phone into the Brick) or a
   playback module (Brick out to the computer), never both. KNULLI's own USB Mode setting has to be off first, and a
-  plain wall charger on that port carries no data <code>[doc]</code> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a>.</p>
+  plain wall charger on that port carries no data <code>[doc]</code> <a class="src" href="SOURCES.html#m8-headless-trimui">[m8-headless-trimui]</a>.</li>
+<li><strong>The bottom port can be a second host on the plain Brick</strong>: on stock firmware 1.1.1, writing <code>usb_host</code> to
+  <code>/sys/devices/platform/soc/usbc0/otg_role</code> as root starts the port's host drivers and its 5 V supply; <code>usb_device</code> goes
+  back to charging, and a restart does too. A MIDI keyboard at the bottom and a USB sound card on top worked at the same
+  time without a hub (one Brick, 2027-01-01) <code>[hw]</code> <a class="src" href="SOURCES.html#ttreu-audio-midi">[ttreu-audio-midi]</a>. Never connect a charger or a computer while the
+  port is in host mode, and do not read the files beside <code>otg_role</code>: reading them can already switch the port <code>[doc]</code>
+  <a class="src" href="SOURCES.html#ttreu-audio-midi">[ttreu-audio-midi]</a>. Brick Pro and other firmwares are untested.</li>
+<li>
+<p><strong>Left and right swapped</strong>: when the Brick starts with a USB sound card plugged in, that card becomes card 0 and the
+  built-in chip card 1 with its <code>DAC Swap</code> switch on, which swaps the channels on the speakers and the headphone jack.
+  Turning the switch off fixes it until the next restart <code>[hw]</code> <a class="src" href="SOURCES.html#ttreu-audio-midi">[ttreu-audio-midi]</a>.</p>
 </li>
 <li>
 <p><strong>An iPad or computer on the bottom port, on muOS</strong>: brickio ports the USB Audio Class 2 and MIDI gadget functions

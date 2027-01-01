@@ -88,6 +88,15 @@ All `[hw]` in {tbr-audio}:
   port into a USB sound card, but **one direction at a time**: a capture module (computer or phone into the Brick) or a
   playback module (Brick out to the computer), never both. KNULLI's own USB Mode setting has to be off first, and a
   plain wall charger on that port carries no data `[doc]` {m8-headless-trimui}.
+- **The bottom port can be a second host on the plain Brick**: on stock firmware 1.1.1, writing `usb_host` to
+  `/sys/devices/platform/soc/usbc0/otg_role` as root starts the port's host drivers and its 5 V supply; `usb_device` goes
+  back to charging, and a restart does too. A MIDI keyboard at the bottom and a USB sound card on top worked at the same
+  time without a hub (one Brick, 2027-01-01) `[hw]` {ttreu-audio-midi}. Never connect a charger or a computer while the
+  port is in host mode, and do not read the files beside `otg_role`: reading them can already switch the port `[doc]`
+  {ttreu-audio-midi}. Brick Pro and other firmwares are untested.
+- **Left and right swapped**: when the Brick starts with a USB sound card plugged in, that card becomes card 0 and the
+  built-in chip card 1 with its `DAC Swap` switch on, which swaps the channels on the speakers and the headphone jack.
+  Turning the switch off fixes it until the next restart `[hw]` {ttreu-audio-midi}.
 
 - **An iPad or computer on the bottom port, on muOS**: brickio ports the USB Audio Class 2 and MIDI gadget functions
   of Linux 5.15 to the 4.9.191 kernel as modules, so the handheld is a class-compliant device without a driver on the
